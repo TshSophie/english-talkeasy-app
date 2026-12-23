@@ -1,0 +1,2415 @@
+{
+  "episode": 76,
+  "title": "How to Use Go in English English Conversation Practice",
+  "audio": "audio/ep76.m4a",
+  "sentences": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "en": "Hello! Welcome back to Talk Nora.",
+      "zh": "你好！欢迎回到《Talk Nora》节目。"
+    },
+    {
+      "start": 3.5,
+      "end": 4.6,
+      "en": "Hi, everyone.",
+      "zh": "大家好。"
+    },
+    {
+      "start": 4.6,
+      "end": 7.2,
+      "en": "I'm Emma, and this is Jack.",
+      "zh": "我是艾玛，这位是杰克。"
+    },
+    {
+      "start": 7.2,
+      "end": 11.5,
+      "en": "We make videos to help you speak English every day.",
+      "zh": "我们制作视频，帮助大家每天练习英语口语。"
+    },
+    {
+      "start": 11.5,
+      "end": 17.0,
+      "en": "Yes! Please like this video and subscribe to our channel. It helps us so much.",
+      "zh": "没错！请点赞本视频并订阅我们的频道，这对我们帮助很大。"
+    },
+    {
+      "start": 17.0,
+      "end": 25.0,
+      "en": "Today, we are talking about how to use GO in English, past, present, and future.",
+      "zh": "今天，我们要讲的是英语中动词 go 的用法，包括过去、现在和将来时。"
+    },
+    {
+      "start": 25.0,
+      "end": 29.5,
+      "en": "We will practice listening, learn useful phrases, and have a fun conversation.",
+      "zh": "我们将练习听力，学习实用短语，并进行一段有趣的对话。"
+    },
+    {
+      "start": 29.5,
+      "end": 30.7,
+      "en": "Are you ready?",
+      "zh": "准备好了吗？"
+    },
+    {
+      "start": 30.7,
+      "end": 32.5,
+      "en": "Let's begin!",
+      "zh": "我们开始吧！"
+    },
+    {
+      "start": 32.5,
+      "end": 35.0,
+      "en": "So, Jack, what did you do earlier?",
+      "zh": "那么，杰克，你刚才做了什么？"
+    },
+    {
+      "start": 35.0,
+      "end": 37.8,
+      "en": "Oh, I went to the market. I needed some fruit.",
+      "zh": "哦，我去了一趟市场。我需要买些水果。"
+    },
+    {
+      "start": 37.8,
+      "end": 41.0,
+      "en": "You went to the market? That's perfect!",
+      "zh": "你去市场了？太巧了！"
+    },
+    {
+      "start": 41.0,
+      "end": 42.9,
+      "en": "It is? Why?",
+      "zh": "是吗？为什么这么说？"
+    },
+    {
+      "start": 42.9,
+      "end": 46.8,
+      "en": "Because today, our lesson is all about the verb go.",
+      "zh": "因为今天我们的课程就是专门讲动词 go 的。"
+    },
+    {
+      "start": 46.8,
+      "end": 50.8,
+      "en": "Like, I go, I went, I will go.",
+      "zh": "比如，I go（我去），I went（我去了），I will go（我将要去）。"
+    },
+    {
+      "start": 50.8,
+      "end": 54.1,
+      "en": "Ah, the word go. I use it every day.",
+      "zh": "啊，go 这个词。我每天都在用。"
+    },
+    {
+      "start": 54.1,
+      "end": 57.7,
+      "en": "But sometimes the past is… goid?",
+      "zh": "但有时候它的过去式……是 goid？"
+    },
+    {
+      "start": 57.7,
+      "end": 58.9,
+      "en": "No, that's wrong.",
+      "zh": "不，那是错的。"
+    },
+    {
+      "start": 58.9,
+      "end": 61.5,
+      "en": "It's a tricky one, but don't worry.",
+      "zh": "它有点 tricky（棘手/容易混淆），但别担心。"
+    },
+    {
+      "start": 61.5,
+      "end": 67.3,
+      "en": "Today, we will look at many, many examples of go in the past, present, and future.",
+      "zh": "今天，我们将看很多 go 在过去、现在和将来时的例句。"
+    },
+    {
+      "start": 67.3,
+      "end": 69.4,
+      "en": "Okay, I am ready to go.",
+      "zh": "好的，我准备好出发了。"
+    },
+    {
+      "start": 69.4,
+      "end": 72.1,
+      "en": "See? You're already using it.",
+      "zh": "看？你已经在使用它了。"
+    },
+    {
+      "start": 72.1,
+      "end": 74.4,
+      "en": "Let's start with the basics, Jack.",
+      "zh": "让我们从基础开始，杰克。"
+    },
+    {
+      "start": 74.4,
+      "end": 78.6,
+      "en": "The verb go is about movement from one place to another.",
+      "zh": "动词 go 表示从一个地方移动到另一个地方。"
+    },
+    {
+      "start": 78.6,
+      "end": 80.1,
+      "en": "We use it all the time.",
+      "zh": "我们无时无刻不在使用它。"
+    },
+    {
+      "start": 80.1,
+      "end": 82.8,
+      "en": "So tell me, where do you go every day?",
+      "zh": "那么告诉我，你每天都去哪里？"
+    },
+    {
+      "start": 82.8,
+      "end": 85.4,
+      "en": "Well, every day I go to work.",
+      "zh": "嗯，我每天去上班。"
+    },
+    {
+      "start": 85.4,
+      "end": 88.0,
+      "en": "I also go to the supermarket sometimes.",
+      "zh": "我也偶尔去超市。"
+    },
+    {
+      "start": 88.0,
+      "end": 89.76,
+      "en": "And in the evening, I go home.",
+      "zh": "晚上，我就回家。"
+    },
+    {
+      "start": 89.76,
+      "end": 90.72,
+      "en": "Perfect.",
+      "zh": "完美。"
+    },
+    {
+      "start": 90.72,
+      "end": 94.92,
+      "en": "Present tense, I go, you go, we go.",
+      "zh": "一般现在时：我去，你去，我们去。"
+    },
+    {
+      "start": 94.92,
+      "end": 96.84,
+      "en": "Now, what about yesterday?",
+      "zh": "那么，昨天呢？"
+    },
+    {
+      "start": 96.84,
+      "end": 98.6,
+      "en": "Did you go to work yesterday?",
+      "zh": "你昨天去上班了吗？"
+    },
+    {
+      "start": 98.6,
+      "end": 101.4,
+      "en": "Yes, I went to work yesterday.",
+      "zh": "是的，我昨天去上班了。"
+    },
+    {
+      "start": 101.4,
+      "end": 103.76,
+      "en": "But after work, I didn't go home right away.",
+      "zh": "但下班后，我没有立刻回家。"
+    },
+    {
+      "start": 103.76,
+      "end": 105.72,
+      "en": "I went to a cafe with my friend.",
+      "zh": "我和朋友去了咖啡馆。"
+    },
+    {
+      "start": 105.72,
+      "end": 106.72,
+      "en": "Excellent.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 106.72,
+      "end": 110.0,
+      "en": "So the past tense of go is went.",
+      "zh": "所以 go 的过去式是 went。"
+    },
+    {
+      "start": 110.0,
+      "end": 113.52,
+      "en": "I go today, but I went yesterday.",
+      "zh": "今天我 go，昨天我 went。"
+    },
+    {
+      "start": 113.52,
+      "end": 116.88,
+      "en": "It's an irregular verb, so it doesn't become go'd.",
+      "zh": "它是不规则动词，所以不会变成 go'd。"
+    },
+    {
+      "start": 116.88,
+      "end": 123.92,
+      "en": "Right. Goat sounds funny. I went. So last weekend, I went to the mountains. It was beautiful.",
+      "zh": "对。Goat 听起来很好笑。我 went。所以上个周末，我去爬山了。风景很美。"
+    },
+    {
+      "start": 123.92,
+      "end": 128.88,
+      "en": "That sounds lovely. And what about the future? Where will you go next weekend?",
+      "zh": "听起来很棒。那将来呢？下个周末你会去哪里？"
+    },
+    {
+      "start": 130.56,
+      "end": 136.8,
+      "en": "Next weekend, I will go to my parents' house. Or maybe I will go to the beach if the weather is good.",
+      "zh": "下个周末，我会去我父母家。如果天气好，我也可能会去海滩。"
+    },
+    {
+      "start": 136.8,
+      "end": 144.56,
+      "en": "Great. Future tense will go. Now, let's think about other uses. Go isn't just for places.",
+      "zh": "很好。将来时 will go。现在，让我们想想其他用法。Go 不只是用于地点。"
+    },
+    {
+      "start": 144.56,
+      "end": 149.28,
+      "en": "we use it for activities too. For example, what do you do for fun?",
+      "zh": "我们也用它来表示活动。例如，你平时做什么娱乐活动？"
+    },
+    {
+      "start": 149.28,
+      "end": 154.24,
+      "en": "I go swimming. I go running. Sometimes we go shopping together.",
+      "zh": "我去游泳。我去跑步。有时我们一起购物。"
+    },
+    {
+      "start": 154.24,
+      "end": 159.28,
+      "en": "Yes, go swimming, go running, go shopping. We use go with an",
+      "zh": "对，go swimming，go running，go shopping。我们使用 go 加上"
+    },
+    {
+      "start": 159.28,
+      "end": 164.4,
+      "en": "ING verb for many activities. In the past, you would say,",
+      "zh": "动词的 ing 形式来表示许多活动。在过去，你会说，"
+    },
+    {
+      "start": 164.4,
+      "end": 168.56,
+      "en": "Last Saturday, I went swimming. And you went shopping.",
+      "zh": "上周六，我去游泳了。你也去购物了。"
+    },
+    {
+      "start": 168.56,
+      "end": 173.28,
+      "en": "I did! And for the future? This summer, we will go hiking.",
+      "zh": "没错！那将来呢？今年夏天，我们将去徒步旅行。"
+    },
+    {
+      "start": 173.28,
+      "end": 174.98,
+      "en": "I want to go camping too.",
+      "zh": "我也想去露营。"
+    },
+    {
+      "start": 174.98,
+      "end": 175.98,
+      "en": "Wonderful.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 175.98,
+      "end": 179.66,
+      "en": "Now, there's another very common way we use go.",
+      "zh": "现在，还有另一种我们常用 go 的方式。"
+    },
+    {
+      "start": 179.66,
+      "end": 185.62,
+      "en": "We use it with to for a purpose, like I go to bed at 11 p.m.",
+      "zh": "我们用它加 to 来表示目的，比如我晚上 11 点上床睡觉。"
+    },
+    {
+      "start": 185.62,
+      "end": 189.74,
+      "en": "It's not just movement to a bed, it's the action of sleeping.",
+      "zh": "这不仅仅是移动到床上，而是睡觉这个动作。"
+    },
+    {
+      "start": 189.74,
+      "end": 191.7,
+      "en": "Oh, I see.",
+      "zh": "哦，我明白了。"
+    },
+    {
+      "start": 191.7,
+      "end": 195.1,
+      "en": "So I go to work, that's my purpose, to work.",
+      "zh": "所以我去上班，我的目的是工作。"
+    },
+    {
+      "start": 195.1,
+      "end": 199.22,
+      "en": "I go to school to learn, I go to the doctor to feel better.",
+      "zh": "我去学校是为了学习，我去看医生是为了感觉好点。"
+    },
+    {
+      "start": 199.22,
+      "end": 200.22,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 200.22,
+      "end": 203.02,
+      "en": "Let's try past and future with that.",
+      "zh": "让我们试着用过去时和将来时练习一下。"
+    },
+    {
+      "start": 203.02,
+      "end": 205.74,
+      "en": "Jack, what time did you go to bed last night?",
+      "zh": "杰克，你昨晚几点上的床？"
+    },
+    {
+      "start": 205.74,
+      "end": 209.66,
+      "en": "I went to bed very late last night, maybe at 1 a.m.",
+      "zh": "我昨晚很晚才上床，大概凌晨 1 点。"
+    },
+    {
+      "start": 209.66,
+      "end": 211.22,
+      "en": "I was watching a movie.",
+      "zh": "我在看电影。"
+    },
+    {
+      "start": 211.22,
+      "end": 212.96,
+      "en": "Oh, Jack, that's too late.",
+      "zh": "哦，杰克，那太晚了。"
+    },
+    {
+      "start": 212.96,
+      "end": 215.9,
+      "en": "So what time will you go to bed tonight?",
+      "zh": "那你今晚几点上床？"
+    },
+    {
+      "start": 215.9,
+      "end": 218.8,
+      "en": "Tonight I will go to bed early, I promise.",
+      "zh": "今晚我会早点上床，我保证。"
+    },
+    {
+      "start": 218.8,
+      "end": 220.34,
+      "en": "Maybe at 10 p.m.",
+      "zh": "也许晚上 10 点。"
+    },
+    {
+      "start": 220.34,
+      "end": 222.78,
+      "en": "Good, let's check your understanding.",
+      "zh": "好，我们来检查一下你的理解。"
+    },
+    {
+      "start": 222.78,
+      "end": 225.82,
+      "en": "I'll say a sentence and you tell me if it's past,",
+      "zh": "我说一个句子，你告诉我它是过去时、"
+    },
+    {
+      "start": 225.82,
+      "end": 227.58,
+      "en": "present, or future.",
+      "zh": "现在时还是将来时。"
+    },
+    {
+      "start": 227.58,
+      "end": 228.54,
+      "en": "Ready?",
+      "zh": "准备好了吗？"
+    },
+    {
+      "start": 228.54,
+      "end": 231.06,
+      "en": "She goes to the gym every Monday.",
+      "zh": "她每个星期一都去健身房。"
+    },
+    {
+      "start": 231.06,
+      "end": 231.94,
+      "en": "That's present.",
+      "zh": "这是现在时。"
+    },
+    {
+      "start": 231.94,
+      "end": 234.0,
+      "en": "Every Monday is a habit.",
+      "zh": "每个星期一表示一种习惯。"
+    },
+    {
+      "start": 234.0,
+      "end": 235.04,
+      "en": "Correct.",
+      "zh": "正确。"
+    },
+    {
+      "start": 235.04,
+      "end": 237.28,
+      "en": "They went to a concert last week.",
+      "zh": "他们上周去听了一场音乐会。"
+    },
+    {
+      "start": 237.28,
+      "end": 238.28,
+      "en": "That's past.",
+      "zh": "那是过去。"
+    },
+    {
+      "start": 238.28,
+      "end": 239.96,
+      "en": "Last week is finished.",
+      "zh": "上周已经结束了。"
+    },
+    {
+      "start": 239.96,
+      "end": 241.0,
+      "en": "Good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 241.0,
+      "end": 243.96,
+      "en": "My brother will go to university next year.",
+      "zh": "我哥哥明年要去上大学。"
+    },
+    {
+      "start": 243.96,
+      "end": 244.88,
+      "en": "Future.",
+      "zh": "那是将来。"
+    },
+    {
+      "start": 244.88,
+      "end": 246.8,
+      "en": "Next year hasn't happened yet.",
+      "zh": "明年还没到来。"
+    },
+    {
+      "start": 246.8,
+      "end": 248.84,
+      "en": "You're doing so well.",
+      "zh": "你做得很好。"
+    },
+    {
+      "start": 248.84,
+      "end": 251.36,
+      "en": "Now, let's talk about questions.",
+      "zh": "现在，我们来谈谈提问。"
+    },
+    {
+      "start": 251.36,
+      "end": 254.2,
+      "en": "How do we ask about someone's routine?",
+      "zh": "我们该怎么询问某人的日常习惯呢？"
+    },
+    {
+      "start": 254.2,
+      "end": 257.32,
+      "en": "Jack, ask me where I go on Fridays.",
+      "zh": "杰克，问我周五通常去哪里。"
+    },
+    {
+      "start": 257.32,
+      "end": 258.28,
+      "en": "Okay.",
+      "zh": "好的。"
+    },
+    {
+      "start": 258.28,
+      "end": 260.84,
+      "en": "Emma, where do you go on Fridays?",
+      "zh": "艾玛，你周五通常去哪里？"
+    },
+    {
+      "start": 260.84,
+      "end": 267.84,
+      "en": "I go to an art class. It's very fun. Now, ask me about last Friday. Use the past.",
+      "zh": "我去上美术课。非常有趣。现在，问我上周五的事。用过去时。"
+    },
+    {
+      "start": 267.84,
+      "end": 269.84,
+      "en": "Where did you go last Friday?",
+      "zh": "你上周五去了哪里？"
+    },
+    {
+      "start": 269.84,
+      "end": 277.84,
+      "en": "Last Friday, I went to the art class, and then I went out for dinner. Now, ask me about my plans. Use the future.",
+      "zh": "上周五，我去上了美术课，然后出去吃了晚饭。现在，问我接下来的计划。用将来时。"
+    },
+    {
+      "start": 277.84,
+      "end": 279.84,
+      "en": "Where will you go next Friday?",
+      "zh": "你下周五要去哪里？"
+    },
+    {
+      "start": 279.84,
+      "end": 287.84,
+      "en": "Next Friday, I will probably go to the art class again, but maybe after, we will go see a movie. Would you like to come?",
+      "zh": "下周五，我可能还会去上美术课，但之后也许我们会去看电影。你想一起来吗？"
+    },
+    {
+      "start": 287.84,
+      "end": 291.44,
+      "en": "Yes, I would love to go see a movie. See, I used GO.",
+      "zh": "是的，我很乐意去看电影。看，我用了 GO。"
+    },
+    {
+      "start": 291.44,
+      "end": 298.74,
+      "en": "You did! Now, a little test. Sometimes, people confuse GO and COME.",
+      "zh": "没错！现在，做个小测试。有时候，人们会混淆 GO 和 COME。"
+    },
+    {
+      "start": 298.74,
+      "end": 302.64,
+      "en": "GO is for movement away from where the speaker is.",
+      "zh": "GO 表示离开说话人所在位置的移动。"
+    },
+    {
+      "start": 302.64,
+      "end": 305.94,
+      "en": "COME is movement toward the speaker.",
+      "zh": "COME 表示朝向说话人位置的移动。"
+    },
+    {
+      "start": 305.94,
+      "end": 308.34,
+      "en": "So, if I am at home, I say,",
+      "zh": "所以，如果我在家里，我会说，"
+    },
+    {
+      "start": 308.34,
+      "end": 310.94,
+      "en": "Jack, please come to my home.",
+      "zh": "杰克，请来我家。"
+    },
+    {
+      "start": 310.94,
+      "end": 313.14,
+      "en": "But if I am at the park, I say,",
+      "zh": "但如果我在公园，我会说，"
+    },
+    {
+      "start": 313.14,
+      "end": 315.24,
+      "en": "I will go to your home later.",
+      "zh": "我待会儿去你家。"
+    },
+    {
+      "start": 315.24,
+      "end": 322.24,
+      "en": "Hmm. So if I am talking to you on the phone and I am at the store, I say, I will come",
+      "zh": "嗯。所以，如果我在商店里和你通电话，我会说，我会过来"
+    },
+    {
+      "start": 322.24,
+      "end": 323.84,
+      "en": "to your house soon?",
+      "zh": "你家吗？"
+    },
+    {
+      "start": 323.84,
+      "end": 330.28,
+      "en": "Almost. If you are at the store and you are moving to my house, you say, I will go to",
+      "zh": "差不多。如果你在商店，正往我家走，你会说，我会去"
+    },
+    {
+      "start": 330.28,
+      "end": 335.9,
+      "en": "your house soon, because you are not with me yet. You say, come when you are already",
+      "zh": "你家，因为你还没和我在一起。当你已经和我在一起，"
+    },
+    {
+      "start": 335.9,
+      "end": 340.68,
+      "en": "with me, or when you are imagining being with me. It's a little tricky.",
+      "zh": "或者想象和我在一起时，你会说，过来。这有点 tricky（微妙）。"
+    },
+    {
+      "start": 340.68,
+      "end": 343.88,
+      "en": "Okay, I think I need to go over that again later.",
+      "zh": "好的，我想我待会儿得再复习一遍。"
+    },
+    {
+      "start": 343.88,
+      "end": 350.48,
+      "en": "That's a good plan. Let's practice one more important thing. Go with adjectives.",
+      "zh": "好主意。我们再练习一个重要用法：go 加形容词。"
+    },
+    {
+      "start": 350.48,
+      "end": 358.88,
+      "en": "We say, go crazy, go bad, go quiet. For example, milk can go bad. A party can go quiet.",
+      "zh": "我们会说，go crazy（发疯），go bad（变质），go quiet（安静下来）。比如，牛奶会变质。派对会安静下来。"
+    },
+    {
+      "start": 358.88,
+      "end": 365.44,
+      "en": "If my football team wins, I go crazy. And bananas? They go brown very fast.",
+      "zh": "如果我的足球队赢了，我会高兴得发疯。那香蕉呢？它们很快会变褐。"
+    },
+    {
+      "start": 365.44,
+      "end": 372.28,
+      "en": "Perfect examples. Let's make a little story using past, present, and future with go. I'll",
+      "zh": "很棒的例子。我们用 go 的过去式、现在式和将来式编个小故事。我"
+    },
+    {
+      "start": 372.28,
+      "end": 375.28,
+      "en": "Every morning, I go to the kitchen.",
+      "zh": "每天早上，我去厨房。"
+    },
+    {
+      "start": 375.28,
+      "end": 378.28,
+      "en": "Yesterday, I went to the kitchen and made coffee.",
+      "zh": "昨天，我去厨房煮了咖啡。"
+    },
+    {
+      "start": 378.28,
+      "end": 382.28,
+      "en": "Tomorrow, I will go to the kitchen and make pancakes.",
+      "zh": "明天，我会去厨房做煎饼。"
+    },
+    {
+      "start": 382.28,
+      "end": 384.28,
+      "en": "Every Saturday, we go to the market.",
+      "zh": "每个星期六，我们去市场。"
+    },
+    {
+      "start": 384.28,
+      "end": 388.28,
+      "en": "Last Saturday, we went to the market and bought fish.",
+      "zh": "上个星期六，我们去市场买了鱼。"
+    },
+    {
+      "start": 388.28,
+      "end": 391.28,
+      "en": "Next Saturday, we will go to the market again.",
+      "zh": "下个星期六，我们会再去市场。"
+    },
+    {
+      "start": 391.28,
+      "end": 393.28,
+      "en": "Maybe we will go early.",
+      "zh": "也许我们会早点去。"
+    },
+    {
+      "start": 393.28,
+      "end": 396.28,
+      "en": "Excellent teamwork, Jack. You're really getting it.",
+      "zh": "配合得真棒，杰克。你真的掌握了。"
+    },
+    {
+      "start": 396.28,
+      "end": 404.76,
+      "en": "getting it. The key is to listen for go, went, and will go in real conversations. It's everywhere.",
+      "zh": "掌握了。关键是在真实对话中留意 go、went 和 will go。它们无处不在。"
+    },
+    {
+      "start": 404.76,
+      "end": 409.64,
+      "en": "This helps a lot. I went from confused to less confused.",
+      "zh": "这很有帮助。我从困惑变得不那么困惑了。"
+    },
+    {
+      "start": 409.64,
+      "end": 416.68,
+      "en": "You went from confused to understanding. Big progress. Let's take what we learned and use it",
+      "zh": "你从困惑变成了理解。进步很大。让我们把学到的知识用到"
+    },
+    {
+      "start": 416.68,
+      "end": 424.12,
+      "en": "in some essential phrases next. Now, let's learn some very common and useful phrases with the word",
+      "zh": "接下来的一些常用短语中。现在，我们来学习一些非常常见且实用的包含"
+    },
+    {
+      "start": 424.12,
+      "end": 430.36,
+      "en": "go. These are little blocks of English we use all the time. Jack, can you think of one?",
+      "zh": "go 的短语。这些是我们经常使用的小块英语表达。杰克，你能想到一个吗？"
+    },
+    {
+      "start": 430.36,
+      "end": 437.96,
+      "en": "Of course. The most important one at the end of the day. Go home. I am tired. I want to go home.",
+      "zh": "当然。最重要的是结尾的 go home（回家）。我累了，我想回家。"
+    },
+    {
+      "start": 437.96,
+      "end": 444.68,
+      "en": "That's a perfect start. Go home. We use it for the place where we live. Present. I go home at",
+      "zh": "这是个完美的开始。回家。我们用它来表示居住的地方。现在时：我晚上六点回家。"
+    },
+    {
+      "start": 444.68,
+      "end": 452.68,
+      "en": "six p.m. Past. Yesterday, I went home early. Future. Tomorrow, I will go home after the lesson.",
+      "zh": "过去时：昨天我早点回家了。将来时：明天课后我会回家。"
+    },
+    {
+      "start": 452.68,
+      "end": 459.56,
+      "en": "Easy. Another one is go out. It means to leave your house to do something fun. Let's go out tonight.",
+      "zh": "简单。另一个是“go out”。它的意思是离开家去做些有趣的事。我们今晚出去吧。"
+    },
+    {
+      "start": 459.56,
+      "end": 466.92,
+      "en": "Yes, and it can have another meaning, right? If two people are dating, we say they go out,",
+      "zh": "对，它还有另一个意思，对吧？如果两个人在约会，我们会说他们“go out”，"
+    },
+    {
+      "start": 466.92,
+      "end": 474.52,
+      "en": "like Jack and Emma go out. We go out. We went out for pizza last week. We will go out again on Saturday.",
+      "zh": "比如杰克和艾玛在约会。我们出去过。上周我们去吃了披萨。周六我们会再出去。"
+    },
+    {
+      "start": 474.52,
+      "end": 483.48,
+      "en": "Exactly. Now, a similar one, go on. This means to continue. If I stop talking, you can say,",
+      "zh": "没错。现在，一个类似的短语，“go on”。它的意思是继续。如果我停下来，你可以说，"
+    },
+    {
+      "start": 483.48,
+      "end": 490.44,
+      "en": "go on, please. Tell me more. Or the movie went on for three hours. It continued for a long time.",
+      "zh": "请继续。告诉我更多。或者这部电影放映了三个小时。它持续了很长时间。"
+    },
+    {
+      "start": 490.44,
+      "end": 498.36,
+      "en": "Perfect. Another essential phrase is go back. This means to return to a place. I forgot my keys.",
+      "zh": "完美。另一个必不可少的短语是“go back”。它的意思是回到某个地方。我忘了带钥匙。"
+    },
+    {
+      "start": 498.36,
+      "end": 503.32,
+      "en": "I need to go back to the office. In the past, I went back to the restaurant because I left",
+      "zh": "我得回办公室。过去时：我回了餐厅，因为我把它落在那儿了。"
+    },
+    {
+      "start": 503.32,
+      "end": 508.68,
+      "en": "my wallet there. That was a bad day. Oh no, but you got it back. For the future,",
+      "zh": "那是糟糕的一天。哦不，但你把它找回来了。将来时，"
+    },
+    {
+      "start": 509.32,
+      "end": 516.68,
+      "en": "after this video, I will go back to my computer. Got it. What about go for a, like go for a walk?",
+      "zh": "看完这个视频后，我会回到电脑前。明白了。那“go for a”呢，比如“go for a walk”？"
+    },
+    {
+      "start": 516.68,
+      "end": 523.56,
+      "en": "Excellent. Go for a walk, go for a run, go for a drive. It means to do that activity,",
+      "zh": "很好。“go for a walk”、“go for a run”、“go for a drive”。它的意思是进行那项活动，"
+    },
+    {
+      "start": 523.56,
+      "end": 528.2,
+      "en": "usually for enjoyment or exercise. I go for a walk every morning.",
+      "zh": "通常是为了娱乐或锻炼。我每天早上去散步。"
+    },
+    {
+      "start": 528.2,
+      "end": 532.08,
+      "en": "past, she went for a long drive in the countryside.",
+      "zh": "过去时：她在乡间进行了一次长途驾车游。"
+    },
+    {
+      "start": 532.08,
+      "end": 534.68,
+      "en": "Future, we will go for a swim later.",
+      "zh": "将来时：我们待会儿去游泳。"
+    },
+    {
+      "start": 534.68,
+      "end": 535.72,
+      "en": "Beautiful.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 535.72,
+      "end": 539.48,
+      "en": "Now a very encouraging phrase, go for it.",
+      "zh": "现在是一个非常鼓励人的短语，“go for it”。"
+    },
+    {
+      "start": 539.48,
+      "end": 540.6,
+      "en": "What does that mean, Jack?",
+      "zh": "那是什么意思，杰克？"
+    },
+    {
+      "start": 540.6,
+      "end": 543.08,
+      "en": "It means try it or do it.",
+      "zh": "它的意思是试试看或去做吧。"
+    },
+    {
+      "start": 543.08,
+      "end": 545.08,
+      "en": "If I am nervous about speaking English,",
+      "zh": "如果我对说英语感到紧张，"
+    },
+    {
+      "start": 545.08,
+      "end": 547.6,
+      "en": "you say, go for it, Jack, you can do it.",
+      "zh": "你会说，加油，杰克，你能行的。"
+    },
+    {
+      "start": 547.6,
+      "end": 551.34,
+      "en": "That's right, I say that to you all the time, go for it.",
+      "zh": "没错，我总是对你说这句话：加油。"
+    },
+    {
+      "start": 551.34,
+      "end": 553.48,
+      "en": "Next, go online.",
+      "zh": "接下来，“go online”。"
+    },
+    {
+      "start": 553.48,
+      "end": 555.4,
+      "en": "That means to use the internet.",
+      "zh": "它的意思是使用互联网。"
+    },
+    {
+      "start": 555.4,
+      "end": 557.64,
+      "en": "I go online to check the news.",
+      "zh": "我上网查看新闻。"
+    },
+    {
+      "start": 557.64,
+      "end": 559.76,
+      "en": "He went online to buy a ticket.",
+      "zh": "他上网买了一张票。"
+    },
+    {
+      "start": 559.76,
+      "end": 561.8,
+      "en": "I will go online to study later.",
+      "zh": "我待会儿会上网学习。"
+    },
+    {
+      "start": 561.8,
+      "end": 564.8,
+      "en": "You're using all the tenses so well.",
+      "zh": "你把各种时态都用得这么好。"
+    },
+    {
+      "start": 564.8,
+      "end": 569.04,
+      "en": "Now some very common go phrases are with I-N-G.",
+      "zh": "现在来看一些非常常见的 go 加动词-ing 形式的短语。"
+    },
+    {
+      "start": 569.04,
+      "end": 573.24,
+      "en": "We say, go shopping, go swimming, go running.",
+      "zh": "我们说 go shopping（去购物），go swimming（去游泳），go running（去跑步）。"
+    },
+    {
+      "start": 573.24,
+      "end": 574.92,
+      "en": "They are fixed phrases.",
+      "zh": "它们是固定搭配。"
+    },
+    {
+      "start": 574.92,
+      "end": 577.62,
+      "en": "So every Saturday, we go grocery shopping.",
+      "zh": "所以每个星期六，我们都去超市采购。"
+    },
+    {
+      "start": 577.62,
+      "end": 580.08,
+      "en": "Last weekend, I went swimming at the lake.",
+      "zh": "上个周末，我去湖边游泳了。"
+    },
+    {
+      "start": 580.08,
+      "end": 582.56,
+      "en": "Next summer, I will go hiking in the mountains.",
+      "zh": "明年夏天，我要去山里徒步旅行。"
+    },
+    {
+      "start": 582.56,
+      "end": 584.16,
+      "en": "Perfect examples.",
+      "zh": "完美的例子。"
+    },
+    {
+      "start": 584.16,
+      "end": 586.88,
+      "en": "Now some phrases with go to.",
+      "zh": "现在来看一些 go to 的短语。"
+    },
+    {
+      "start": 586.88,
+      "end": 590.48,
+      "en": "Go to a party, go to the doctor, go to bed.",
+      "zh": "去参加派对，去看医生，去睡觉。"
+    },
+    {
+      "start": 590.48,
+      "end": 592.64,
+      "en": "These are for specific purposes.",
+      "zh": "这些短语表示特定的目的。"
+    },
+    {
+      "start": 592.64,
+      "end": 595.0,
+      "en": "I go to the dentist twice a year.",
+      "zh": "我每年去看两次牙医。"
+    },
+    {
+      "start": 595.0,
+      "end": 598.44,
+      "en": "Past, I went to a great concert last month.",
+      "zh": "过去时：上个月我去听了一场很棒的音乐会。"
+    },
+    {
+      "start": 598.44,
+      "end": 601.72,
+      "en": "Future, I will go to my sister's wedding next year.",
+      "zh": "将来时：明年我要去参加我姐姐的婚礼。"
+    },
+    {
+      "start": 601.72,
+      "end": 602.72,
+      "en": "Wonderful.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 602.72,
+      "end": 606.56,
+      "en": "Now some phrases where go means become.",
+      "zh": "现在来看一些 go 表示“变得”的短语。"
+    },
+    {
+      "start": 606.56,
+      "end": 609.0,
+      "en": "For example, go crazy.",
+      "zh": "比如 go crazy（发疯/激动）。"
+    },
+    {
+      "start": 609.0,
+      "end": 610.84,
+      "en": "It doesn't mean you are really crazy.",
+      "zh": "它并不意味着你真的疯了。"
+    },
+    {
+      "start": 610.84,
+      "end": 614.52,
+      "en": "It means to become very excited or a little wild.",
+      "zh": "它的意思是变得非常兴奋或有点疯狂。"
+    },
+    {
+      "start": 614.52,
+      "end": 617.8,
+      "en": "Like at a football match, when my team scores, I go crazy.",
+      "zh": "就像在足球比赛时，我的球队进球了，我就会激动不已。"
+    },
+    {
+      "start": 617.8,
+      "end": 619.24,
+      "en": "I shout and jump.",
+      "zh": "我会大喊大叫，还会跳起来。"
+    },
+    {
+      "start": 619.24,
+      "end": 620.64,
+      "en": "Yes, you do.",
+      "zh": "是的，你确实会这样。"
+    },
+    {
+      "start": 620.64,
+      "end": 621.64,
+      "en": "And the past?",
+      "zh": "那过去时呢？"
+    },
+    {
+      "start": 621.64,
+      "end": 625.04,
+      "en": "When we watched the match last week, I went crazy when they won.",
+      "zh": "上周看比赛时，他们赢了，我激动坏了。"
+    },
+    {
+      "start": 625.04,
+      "end": 627.4,
+      "en": "Another one is go well.",
+      "zh": "另一个是 go well。"
+    },
+    {
+      "start": 627.4,
+      "end": 629.48,
+      "en": "We use this for events or plans.",
+      "zh": "我们用它来描述活动或计划。"
+    },
+    {
+      "start": 629.48,
+      "end": 631.48,
+      "en": "I hope your interview goes well.",
+      "zh": "希望你的面试顺利。"
+    },
+    {
+      "start": 631.48,
+      "end": 633.4,
+      "en": "Past, my exam went well.",
+      "zh": "过去时：我的考试很顺利。"
+    },
+    {
+      "start": 633.4,
+      "end": 634.4,
+      "en": "I'm happy.",
+      "zh": "我很高兴。"
+    },
+    {
+      "start": 634.4,
+      "end": 637.44,
+      "en": "Future, I hope the picnic goes well tomorrow.",
+      "zh": "将来时：希望明天的野餐一切顺利。"
+    },
+    {
+      "start": 637.44,
+      "end": 640.32,
+      "en": "The opposite is go wrong.",
+      "zh": "它的反义词是 go wrong。"
+    },
+    {
+      "start": 640.32,
+      "end": 647.04,
+      "en": "went wrong with my plan. Or go bad for food. The milk went bad because it was old. Exactly.",
+      "zh": "计划出了差错。或者食物变质用 go bad。牛奶因为放久了变质了。没错。"
+    },
+    {
+      "start": 647.04,
+      "end": 653.44,
+      "en": "Now an important one for travel. Go away. It means to leave for a holiday or trip. We",
+      "zh": "现在说一个旅行中常用的。Go away。意思是离开去度假或旅行。我们"
+    },
+    {
+      "start": 653.44,
+      "end": 658.68,
+      "en": "are going away for the weekend. Past. They went away to the beach last summer. Future.",
+      "zh": "周末要出去一趟。过去时：去年夏天他们去海滩度假了。将来时："
+    },
+    {
+      "start": 658.68,
+      "end": 665.16,
+      "en": "We will go away in December. Good. Another is go ahead. This means it is okay to start",
+      "zh": "我们十二月会出去一趟。好。另一个是 go ahead。意思是允许开始"
+    },
+    {
+      "start": 665.16,
+      "end": 671.4,
+      "en": "or to move in front of someone. You can go ahead and start eating. Or you go ahead, I'll follow you.",
+      "zh": "或者从某人前面经过。你可以先开始吃。或者你走前面，我跟着你。"
+    },
+    {
+      "start": 671.4,
+      "end": 675.0,
+      "en": "So if I ask, can I use the bathroom? You say, go ahead.",
+      "zh": "所以如果我问，我能用一下洗手间吗？你说，请便。"
+    },
+    {
+      "start": 675.0,
+      "end": 681.96,
+      "en": "Yes. Now a very useful one for problems, go away. But this time it means to disappear.",
+      "zh": "对。现在说一个解决问题时很有用的表达，go away。但这次意思是消失。"
+    },
+    {
+      "start": 682.6,
+      "end": 685.32,
+      "en": "I have a headache. I hope it goes away soon.",
+      "zh": "我头疼。希望它很快消失。"
+    },
+    {
+      "start": 685.32,
+      "end": 689.56,
+      "en": "Past. My fear of speaking English went away after I practiced more.",
+      "zh": "过去时：我多说英语的恐惧感在多加练习后消失了。"
+    },
+    {
+      "start": 689.56,
+      "end": 692.28,
+      "en": "That's a great example, Jack. I'm so proud of you.",
+      "zh": "这是个很好的例子，杰克。我为你感到骄傲。"
+    },
+    {
+      "start": 692.28,
+      "end": 700.84,
+      "en": "you. Okay, a few more important ones. Go up and go down. These mean increase and decrease.",
+      "zh": "你。好，再来几个重要的。Go up 和 go down。意思是增加和减少。"
+    },
+    {
+      "start": 700.84,
+      "end": 707.8,
+      "en": "The price of coffee always goes up. Present. The temperature went down last night. Past.",
+      "zh": "咖啡的价格总是上涨。现在时：昨晚气温下降了。过去时："
+    },
+    {
+      "start": 707.8,
+      "end": 714.52,
+      "en": "I think my English level will go up with your help. Future. I think so too. And go with.",
+      "zh": "我觉得在你的帮助下，我的英语水平会提高。将来时：我也这么认为。还有 go with。"
+    },
+    {
+      "start": 714.52,
+      "end": 719.9,
+      "en": "This means to match or be good together. Does this shirt go with these pants? I think the",
+      "zh": "意思是搭配或相配。这件衬衫和这条裤子搭吗？我觉得"
+    },
+    {
+      "start": 719.9,
+      "end": 722.18,
+      "en": "The red wine goes with the meat.",
+      "zh": "红酒和肉很搭。"
+    },
+    {
+      "start": 722.18,
+      "end": 723.18,
+      "en": "That's what people say.",
+      "zh": "人们就是这么说的。"
+    },
+    {
+      "start": 723.18,
+      "end": 724.18,
+      "en": "They do.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 724.18,
+      "end": 727.94,
+      "en": "Finally, a very kind phrase, go without.",
+      "zh": "最后，一个非常实用的短语：go without。"
+    },
+    {
+      "start": 727.94,
+      "end": 731.5,
+      "en": "This means to not have something you usually have.",
+      "zh": "它的意思是：没有你通常拥有的东西。"
+    },
+    {
+      "start": 731.5,
+      "end": 733.78,
+      "en": "Sometimes we choose to, sometimes we have to.",
+      "zh": "有时是我们自愿选择，有时则是不得不。"
+    },
+    {
+      "start": 733.78,
+      "end": 737.5,
+      "en": "I can go without television, but I can't go without coffee.",
+      "zh": "我可以不看电视，但我不能不喝咖啡。"
+    },
+    {
+      "start": 737.5,
+      "end": 738.5,
+      "en": "That's you, Emma.",
+      "zh": "这就是你，艾玛。"
+    },
+    {
+      "start": 738.5,
+      "end": 739.5,
+      "en": "It's true.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 739.5,
+      "end": 741.9,
+      "en": "I went without coffee once, and I was very tired.",
+      "zh": "我有一次没喝咖啡，结果非常累。"
+    },
+    {
+      "start": 741.9,
+      "end": 744.14,
+      "en": "I will never go without it again.",
+      "zh": "我以后再也不会不喝咖啡了。"
+    },
+    {
+      "start": 744.14,
+      "end": 747.1,
+      "en": "That was a lot of phrases, but they are all so useful.",
+      "zh": "刚才讲了不少短语，但它们都非常实用。"
+    },
+    {
+      "start": 747.1,
+      "end": 748.28,
+      "en": "We hear them every day.",
+      "zh": "我们每天都会听到它们。"
+    },
+    {
+      "start": 748.28,
+      "end": 753.88,
+      "en": "We do, and the best way to learn them is to hear them in our conversation, just like this.",
+      "zh": "没错，学习它们的最好方式就是在对话中听到它们，就像现在这样。"
+    },
+    {
+      "start": 753.88,
+      "end": 755.88,
+      "en": "You did a fantastic job, Jack.",
+      "zh": "杰克，你做得太棒了。"
+    },
+    {
+      "start": 755.88,
+      "end": 762.0,
+      "en": "I hear people say go off a lot, like, my alarm goes off at seven, but I also heard the milk",
+      "zh": "我经常听到人们说 go off，比如我的闹钟七点 go off，但我也听到牛奶 go off。"
+    },
+    {
+      "start": 762.0,
+      "end": 763.0,
+      "en": "went off.",
+      "zh": "有点搞混了。"
+    },
+    {
+      "start": 763.0,
+      "end": 764.64,
+      "en": "I'm a little confused.",
+      "zh": "杰克，这是个很好的问题。"
+    },
+    {
+      "start": 764.64,
+      "end": 766.36,
+      "en": "That's a great question, Jack.",
+      "zh": "Go off 有几个常见的意思。"
+    },
+    {
+      "start": 766.36,
+      "end": 768.48,
+      "en": "Go off has a few common meanings.",
+      "zh": "第一个意思是开始发出巨大的噪音，比如闹钟或火警。"
+    },
+    {
+      "start": 768.48,
+      "end": 773.4,
+      "en": "The first one is to start making a loud noise, like an alarm or a fire alarm.",
+      "zh": "闹钟每天早上七点都会响。"
+    },
+    {
+      "start": 773.4,
+      "end": 776.48,
+      "en": "The alarm goes off every morning at seven.",
+      "zh": "哦，明白了。"
+    },
+    {
+      "start": 776.48,
+      "end": 777.48,
+      "en": "Oh, okay.",
+      "zh": "所以过去式就是，昨天大楼里的火警响了。"
+    },
+    {
+      "start": 777.48,
+      "end": 781.6,
+      "en": "So past tense, the fire alarm went off in the building yesterday.",
+      "zh": "将来时，我的手机闹钟五分钟后会响。"
+    },
+    {
+      "start": 781.6,
+      "end": 785.12,
+      "en": "Future, my phone alarm will go off in five minutes.",
+      "zh": "完美。"
+    },
+    {
+      "start": 785.12,
+      "end": 786.12,
+      "en": "Perfect.",
+      "zh": "现在说第二个意思，对于食物或饮料，go off 表示变质了。"
+    },
+    {
+      "start": 786.12,
+      "end": 791.64,
+      "en": "Now the second meaning for food or drink, to go off means it becomes bad.",
+      "zh": "不再适合食用或饮用了。"
+    },
+    {
+      "start": 791.64,
+      "end": 793.64,
+      "en": "Not good to eat or drink anymore.",
+      "zh": "现在吃东西或喝东西都不太好了。"
+    },
+    {
+      "start": 793.64,
+      "end": 797.84,
+      "en": "It's similar to go bad, but we often say go off for milk.",
+      "zh": "它和变质类似，但我们经常用 go off 来形容牛奶变质。"
+    },
+    {
+      "start": 797.84,
+      "end": 800.92,
+      "en": "Ah, so I can say this juice went off.",
+      "zh": "啊，所以我可以说这果汁变质了。"
+    },
+    {
+      "start": 800.92,
+      "end": 801.92,
+      "en": "Don't drink it.",
+      "zh": "别喝它。"
+    },
+    {
+      "start": 801.92,
+      "end": 802.92,
+      "en": "Is that right?",
+      "zh": "是这样吗？"
+    },
+    {
+      "start": 802.92,
+      "end": 803.92,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 803.92,
+      "end": 805.86,
+      "en": "Another meaning is for an event.",
+      "zh": "另一个意思是用于活动。"
+    },
+    {
+      "start": 805.86,
+      "end": 810.72,
+      "en": "If a party or a meeting goes off well, it means it is successful.",
+      "zh": "如果派对或会议 go off well，意思是它很成功。"
+    },
+    {
+      "start": 810.72,
+      "end": 812.08,
+      "en": "It happens in a good way.",
+      "zh": "它进行得很顺利。"
+    },
+    {
+      "start": 812.08,
+      "end": 815.28,
+      "en": "So I hope our party goes off well tonight.",
+      "zh": "所以我希望今晚我们的派对能顺利进行。"
+    },
+    {
+      "start": 815.28,
+      "end": 818.4,
+      "en": "And past, the wedding went off without any problems.",
+      "zh": "还有过去式，婚礼进行得毫无问题。"
+    },
+    {
+      "start": 818.4,
+      "end": 819.4,
+      "en": "Wonderful.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 819.4,
+      "end": 820.52,
+      "en": "You understand.",
+      "zh": "你理解了。"
+    },
+    {
+      "start": 820.52,
+      "end": 821.84,
+      "en": "Let's look at another.",
+      "zh": "我们来看另一个。"
+    },
+    {
+      "start": 821.84,
+      "end": 823.2,
+      "en": "Go over.",
+      "zh": "Go over。"
+    },
+    {
+      "start": 823.2,
+      "end": 825.04,
+      "en": "What do you think that means?",
+      "zh": "你觉得它是什么意思？"
+    },
+    {
+      "start": 825.04,
+      "end": 826.04,
+      "en": "Hmm.",
+      "zh": "嗯。"
+    },
+    {
+      "start": 826.04,
+      "end": 827.04,
+      "en": "Go over.",
+      "zh": "Go over。"
+    },
+    {
+      "start": 827.04,
+      "end": 832.36,
+      "en": "I think it means to review or check something carefully, like let's go over the plan one",
+      "zh": "我认为它的意思是仔细复习或检查某事，比如让我们再检查一遍计划。"
+    },
+    {
+      "start": 832.36,
+      "end": 833.36,
+      "en": "more time.",
+      "zh": "一次。"
+    },
+    {
+      "start": 833.36,
+      "end": 839.72,
+      "en": "Yes. To examine or study something again. We need to go over the budget. It can also",
+      "zh": "是的。再次检查或研究某事。我们需要审查预算。它还可以"
+    },
+    {
+      "start": 839.72,
+      "end": 843.8,
+      "en": "mean to visit someone's place quickly. I'll go over to his house later.",
+      "zh": "意思是快速去某人家里。我晚点会去他家里。"
+    },
+    {
+      "start": 843.8,
+      "end": 849.8,
+      "en": "Past tense. Yesterday, I went over the notes for my test. Future, I will go over to Maria's",
+      "zh": "过去式。昨天，我复习了考试的笔记。将来时，我下班后会去玛丽亚"
+    },
+    {
+      "start": 849.8,
+      "end": 851.4,
+      "en": "apartment after work.",
+      "zh": "的公寓。"
+    },
+    {
+      "start": 851.4,
+      "end": 856.2,
+      "en": "Excellent. Now, what about go through? This is a very useful one.",
+      "zh": "很好。那么 go through 呢？这个非常有用。"
+    },
+    {
+      "start": 856.2,
+      "end": 862.08,
+      "en": "Go through. I hear I'm going through a hard time. It sounds difficult.",
+      "zh": "Go through。我听说我正经历一段艰难时期。听起来很困难。"
+    },
+    {
+      "start": 862.08,
+      "end": 868.16,
+      "en": "often is. To go through something means to experience a difficult situation or process.",
+      "zh": "经常是这样。\"go through\" 的意思是经历一段困难的处境或过程。"
+    },
+    {
+      "start": 868.8,
+      "end": 874.96,
+      "en": "She is going through a lot of stress at work. It can also mean to use something completely.",
+      "zh": "她工作上正经历着巨大的压力。它也可以表示把某物用光。"
+    },
+    {
+      "start": 874.96,
+      "end": 881.92,
+      "en": "We went through all the coffee already. Okay, so present, he goes through money very quickly.",
+      "zh": "我们已经把所有咖啡都用完了。好的，那么现在时，他花钱非常快。"
+    },
+    {
+      "start": 881.92,
+      "end": 888.08,
+      "en": "Past, I went through three notebooks last semester. Future, we will go all the supplies",
+      "zh": "过去时，我上学期用完了三本笔记本。将来时，如果我们不小心，我们会用光所有物资"
+    },
+    {
+      "start": 888.08,
+      "end": 893.68,
+      "en": "if we're not careful. Perfect. And another meaning is to search or look through something.",
+      "zh": "。完美。另一个意思是翻找或查看某物。"
+    },
+    {
+      "start": 893.68,
+      "end": 901.6,
+      "en": "I went through my closet to find my old jacket. Got it. What about go after? It sounds like chasing.",
+      "zh": "我翻遍了衣柜找我的旧夹克。明白了。那 \"go after\" 呢？听起来像是追赶。"
+    },
+    {
+      "start": 901.6,
+      "end": 909.52,
+      "en": "That's a good guess. To go after something means to try to get it or achieve it. It can be a thing,",
+      "zh": "猜得不错。\"go after\" 的意思是试图获得或实现某物。它可以是物品，"
+    },
+    {
+      "start": 909.52,
+      "end": 917.44,
+      "en": "a job, or even a person. He decided to go after his dream job, or literally, the dog went after",
+      "zh": "一份工作，甚至是一个人。他决定追求他的梦想工作，或者字面意思上，狗去追"
+    },
+    {
+      "start": 917.44,
+      "end": 918.44,
+      "en": "the ball.",
+      "zh": "那个球。"
+    },
+    {
+      "start": 918.44,
+      "end": 926.12,
+      "en": "So, present, the company is going after new customers, past, I went after the last piece",
+      "zh": "那么，现在时，公司正在争取新客户，过去时，我抢到了最后一块"
+    },
+    {
+      "start": 926.12,
+      "end": 929.12,
+      "en": "of cake, and I got it.",
+      "zh": "蛋糕，而且我抢到了。"
+    },
+    {
+      "start": 929.12,
+      "end": 932.76,
+      "en": "Future, I will go after that promotion next year.",
+      "zh": "将来时，我明年会争取那个晋升机会。"
+    },
+    {
+      "start": 932.76,
+      "end": 935.04,
+      "en": "You're a natural with these, Jack.",
+      "zh": "你在这方面很有天赋啊，杰克。"
+    },
+    {
+      "start": 935.04,
+      "end": 937.04,
+      "en": "Let's try go with.",
+      "zh": "我们试试 \"go with\"。"
+    },
+    {
+      "start": 937.04,
+      "end": 941.2,
+      "en": "We talked about it meaning to match, but it has another meaning.",
+      "zh": "我们讨论过它的意思是匹配，但它还有另一个意思。"
+    },
+    {
+      "start": 941.2,
+      "end": 942.44,
+      "en": "Another one.",
+      "zh": "又一个。"
+    },
+    {
+      "start": 942.44,
+      "end": 946.88,
+      "en": "Go with also means to choose or accept an idea, right?",
+      "zh": "\"go with\" 也表示选择或接受一个想法，对吧？"
+    },
+    {
+      "start": 946.88,
+      "end": 949.38,
+      "en": "I'll go with your plan. It sounds good.",
+      "zh": "我就选你的计划吧。听起来不错。"
+    },
+    {
+      "start": 949.38,
+      "end": 952.88,
+      "en": "Exactly. It means to choose or agree to something.",
+      "zh": "没错。它的意思是选择或同意某事。"
+    },
+    {
+      "start": 952.88,
+      "end": 955.38,
+      "en": "I think I'll go with the chicken salad.",
+      "zh": "我想我会选鸡肉沙拉。"
+    },
+    {
+      "start": 955.38,
+      "end": 957.88,
+      "en": "It's a very common phrase in restaurants.",
+      "zh": "这是在餐厅里非常常见的说法。"
+    },
+    {
+      "start": 957.88,
+      "end": 961.38,
+      "en": "Past. We went with the cheaper option.",
+      "zh": "过去时。我们选了更便宜的那个选项。"
+    },
+    {
+      "start": 961.38,
+      "end": 965.5,
+      "en": "Future. I think I will go with the blue shirt.",
+      "zh": "将来时。我想我会选那件蓝衬衫。"
+    },
+    {
+      "start": 965.5,
+      "end": 968.5,
+      "en": "Good. Now here's an interesting one.",
+      "zh": "好。现在来看一个有趣的。"
+    },
+    {
+      "start": 968.5,
+      "end": 972.5,
+      "en": "Go without. We mentioned it, but let's look closer.",
+      "zh": "\"go without\"。我们提到过，但让我们仔细看看。"
+    },
+    {
+      "start": 972.5,
+      "end": 976.5,
+      "en": "It means to not have something you need or usually have.",
+      "zh": "意思是缺少你通常需要或需要的东西。"
+    },
+    {
+      "start": 976.5,
+      "end": 981.5,
+      "en": "It sounds hard. I had to go without lunch today because I was so busy.",
+      "zh": "听起来挺难的。我今天因为太忙，连午饭都没吃。"
+    },
+    {
+      "start": 981.5,
+      "end": 987.5,
+      "en": "Yes. Or the village went without electricity for three days after the storm.",
+      "zh": "对。或者暴风雨过后，那个村庄三天没电。"
+    },
+    {
+      "start": 987.5,
+      "end": 989.5,
+      "en": "It's often for necessary things.",
+      "zh": "通常是指必需品。"
+    },
+    {
+      "start": 989.5,
+      "end": 994.6,
+      "en": "Present? Many people in the world go without clean water.",
+      "zh": "现在时？世界上许多人没有干净的饮用水。"
+    },
+    {
+      "start": 994.6,
+      "end": 999.73,
+      "en": "Past? I went without my phone for a whole day. It was strange.",
+      "zh": "过去时？我整整一天没用手机，感觉很奇怪。"
+    },
+    {
+      "start": 999.73,
+      "end": 1003.73,
+      "en": "Future? If we forget the map, we will have to go without it.",
+      "zh": "将来时？如果我们忘了地图，就不得不没有它了。"
+    },
+    {
+      "start": 1003.73,
+      "end": 1011.73,
+      "en": "Great examples. Now, go by. This can mean to pass, like time. Time goes by so quickly.",
+      "zh": "很好的例子。接下来是 go by。它可以表示经过，比如时间。时间过得真快。"
+    },
+    {
+      "start": 1011.73,
+      "end": 1020.73,
+      "en": "Yes. The weekend went by too fast. And it can also mean to use a name or a title, like my friend goes by the nickname Chip.",
+      "zh": "对。周末过得太快了。它还可以表示使用某个名字或头衔，比如我的朋友用 Chip 这个昵称。"
+    },
+    {
+      "start": 1020.73,
+      "end": 1027.73,
+      "en": "Perfect. Two for one. Next, go ahead of. This means to move in front of someone.",
+      "zh": "完美。一举两得。接下来是 go ahead of。意思是走在某人前面。"
+    },
+    {
+      "start": 1027.73,
+      "end": 1030.73,
+      "en": "You can go ahead of me in the line. You only have one item.",
+      "zh": "你可以排在我前面。你只有一件东西。"
+    },
+    {
+      "start": 1030.73,
+      "end": 1031.73,
+      "en": "one item.",
+      "zh": "一件东西。"
+    },
+    {
+      "start": 1031.73,
+      "end": 1032.73,
+      "en": "Yes.",
+      "zh": "对。"
+    },
+    {
+      "start": 1032.73,
+      "end": 1037.85,
+      "en": "And a very important one for rules or plans, go according to plan.",
+      "zh": "还有一个关于规则或计划的重要短语：go according to plan。"
+    },
+    {
+      "start": 1037.85,
+      "end": 1040.53,
+      "en": "This means everything happens as expected.",
+      "zh": "意思是事情按预期发生。"
+    },
+    {
+      "start": 1040.53,
+      "end": 1043.47,
+      "en": "I hope the project goes according to plan.",
+      "zh": "我希望这个项目能按计划进行。"
+    },
+    {
+      "start": 1043.47,
+      "end": 1048.11,
+      "en": "Past, the trip went according to plan and we saw everything.",
+      "zh": "过去时，旅行按计划进行，我们看到了所有景点。"
+    },
+    {
+      "start": 1048.11,
+      "end": 1052.47,
+      "en": "Future, if all goes according to plan, we'll finish by Friday.",
+      "zh": "将来时，如果一切按计划进行，我们周五就能完成。"
+    },
+    {
+      "start": 1052.47,
+      "end": 1053.67,
+      "en": "Beautiful.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 1053.67,
+      "end": 1056.93,
+      "en": "One of my favorites is go all out.",
+      "zh": "我最喜欢的是 go all out。"
+    },
+    {
+      "start": 1056.93,
+      "end": 1061.05,
+      "en": "This means to do something with a lot of energy, effort, or money.",
+      "zh": "意思是全力以赴，投入大量精力、努力或金钱。"
+    },
+    {
+      "start": 1061.05,
+      "end": 1062.97,
+      "en": "Oh, for parties.",
+      "zh": "哦，用在派对上。"
+    },
+    {
+      "start": 1062.97,
+      "end": 1065.09,
+      "en": "For her birthday, she went all out.",
+      "zh": "她生日那天，她大办特办。"
+    },
+    {
+      "start": 1065.09,
+      "end": 1068.69,
+      "en": "There was music, food, decorations, everything.",
+      "zh": "有音乐、食物、装饰，应有尽有。"
+    },
+    {
+      "start": 1068.69,
+      "end": 1069.69,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1069.69,
+      "end": 1073.69,
+      "en": "Present, they always go all out for the holidays.",
+      "zh": "现在，他们总是全力以赴过节。"
+    },
+    {
+      "start": 1073.69,
+      "end": 1076.93,
+      "en": "Future, let's go all out for the celebration.",
+      "zh": "将来，让我们全力以赴庆祝吧。"
+    },
+    {
+      "start": 1076.93,
+      "end": 1078.85,
+      "en": "This is really helpful, Emma.",
+      "zh": "这真的很有帮助，艾玛。"
+    },
+    {
+      "start": 1078.85,
+      "end": 1081.45,
+      "en": "Breaking down these phrases makes them less scary.",
+      "zh": "把这些短语拆解开来，就没那么可怕了。"
+    },
+    {
+      "start": 1081.45,
+      "end": 1083.09,
+      "en": "They're like little puzzles.",
+      "zh": "它们就像小拼图。"
+    },
+    {
+      "start": 1083.09,
+      "end": 1086.97,
+      "en": "They are, and you're putting all the pieces together perfectly.",
+      "zh": "没错，而且你把所有碎片都完美地拼在了一起。"
+    },
+    {
+      "start": 1086.97,
+      "end": 1089.93,
+      "en": "The key is to listen for how they are used.",
+      "zh": "关键在于留意它们是如何被使用的。"
+    },
+    {
+      "start": 1089.93,
+      "end": 1096.17,
+      "en": "You'll hear go through, go off, go after all the time in movies and conversations.",
+      "zh": "在电影和对话中，你会经常听到 go through、go off、go after。"
+    },
+    {
+      "start": 1096.17,
+      "end": 1097.33,
+      "en": "I'll listen for them.",
+      "zh": "我会留意它们的。"
+    },
+    {
+      "start": 1097.33,
+      "end": 1100.4,
+      "en": "I feel like my English just went up a level.",
+      "zh": "我觉得我的英语水平又提升了一个档次。"
+    },
+    {
+      "start": 1100.4,
+      "end": 1101.48,
+      "en": "I think it did.",
+      "zh": "我觉得确实如此。"
+    },
+    {
+      "start": 1101.48,
+      "end": 1104.56,
+      "en": "See, you used go up perfectly.",
+      "zh": "看，你完美地使用了 go up。"
+    },
+    {
+      "start": 1104.56,
+      "end": 1106.2,
+      "en": "That's the best way to learn.",
+      "zh": "这是最好的学习方式。"
+    },
+    {
+      "start": 1106.2,
+      "end": 1108.0,
+      "en": "Use it and make it your own.",
+      "zh": "去使用它，让它成为你自己的。"
+    },
+    {
+      "start": 1108.0,
+      "end": 1112.6,
+      "en": "That was a lot of information about one little word, go.",
+      "zh": "关于 go 这个小小的词，信息量真大。"
+    },
+    {
+      "start": 1112.6,
+      "end": 1114.2,
+      "en": "It was, wasn't it?",
+      "zh": "是啊，不是吗？"
+    },
+    {
+      "start": 1114.2,
+      "end": 1116.56,
+      "en": "But you did an amazing job.",
+      "zh": "但你做得非常出色。"
+    },
+    {
+      "start": 1116.56,
+      "end": 1119.16,
+      "en": "We went through present, past, future,",
+      "zh": "我们梳理了现在时、过去时、将来时，"
+    },
+    {
+      "start": 1119.16,
+      "end": 1121.52,
+      "en": "and so many essential phrases.",
+      "zh": "还有那么多重要的短语。"
+    },
+    {
+      "start": 1121.52,
+      "end": 1122.72,
+      "en": "How do you feel?",
+      "zh": "你感觉怎么样？"
+    },
+    {
+      "start": 1122.72,
+      "end": 1124.04,
+      "en": "I feel good.",
+      "zh": "我感觉很好。"
+    },
+    {
+      "start": 1124.04,
+      "end": 1126.92,
+      "en": "At first, I thought, I already know go,",
+      "zh": "起初，我以为我已经会 go 了，"
+    },
+    {
+      "start": 1126.92,
+      "end": 1128.72,
+      "en": "but now I know it's deeper.",
+      "zh": "但现在我知道它内涵更深。"
+    },
+    {
+      "start": 1128.72,
+      "end": 1130.64,
+      "en": "It's not just go and went.",
+      "zh": "它不只是 go 和 went。"
+    },
+    {
+      "start": 1130.64,
+      "end": 1133.8,
+      "en": "It's go off, go through, go with.",
+      "zh": "还有 go off、go through、go with。"
+    },
+    {
+      "start": 1133.8,
+      "end": 1135.24,
+      "en": "So many colors.",
+      "zh": "这么多颜色。"
+    },
+    {
+      "start": 1135.24,
+      "end": 1136.4,
+      "en": "So many colors.",
+      "zh": "这么多颜色。"
+    },
+    {
+      "start": 1136.4,
+      "end": 1138.52,
+      "en": "I love that way of thinking about it.",
+      "zh": "我喜欢这种看待它的方式。"
+    },
+    {
+      "start": 1138.52,
+      "end": 1141.08,
+      "en": "Each phrase gives the word a different color,",
+      "zh": "每个短语都给这个词带来不同的色彩，"
+    },
+    {
+      "start": 1141.08,
+      "end": 1145.52,
+      "en": "a different feeling, and you used so many of them correctly today.",
+      "zh": "不同的感觉，而且你今天用对了这么多。"
+    },
+    {
+      "start": 1145.52,
+      "end": 1147.76,
+      "en": "Thank you, but really, the credit goes to you.",
+      "zh": "谢谢，但真正该归功于你。"
+    },
+    {
+      "start": 1147.76,
+      "end": 1149.6,
+      "en": "You are a great teacher.",
+      "zh": "你是一位很棒的老师。"
+    },
+    {
+      "start": 1149.6,
+      "end": 1151.28,
+      "en": "Aw, stop.",
+      "zh": "哎呀，别说了。"
+    },
+    {
+      "start": 1151.28,
+      "end": 1153.32,
+      "en": "You are a wonderful student.",
+      "zh": "你是一位很棒的学生。"
+    },
+    {
+      "start": 1153.32,
+      "end": 1154.64,
+      "en": "It's teamwork.",
+      "zh": "这是团队合作。"
+    },
+    {
+      "start": 1154.64,
+      "end": 1157.12,
+      "en": "Remember when you said, go-id?",
+      "zh": "还记得你说过 go-id 吗？"
+    },
+    {
+      "start": 1157.12,
+      "end": 1158.28,
+      "en": "Don't remind me.",
+      "zh": "别提了。"
+    },
+    {
+      "start": 1158.28,
+      "end": 1159.08,
+      "en": "Go-id.",
+      "zh": "Go-id。"
+    },
+    {
+      "start": 1159.08,
+      "end": 1160.96,
+      "en": "It sounds so funny now.",
+      "zh": "现在听起来真有趣。"
+    },
+    {
+      "start": 1160.96,
+      "end": 1163.32,
+      "en": "I will never say go-id again.",
+      "zh": "我再也不会说 go-id 了。"
+    },
+    {
+      "start": 1163.32,
+      "end": 1164.4,
+      "en": "It's went.",
+      "zh": "应该是 went。"
+    },
+    {
+      "start": 1164.4,
+      "end": 1165.28,
+      "en": "See?",
+      "zh": "看吧？"
+    },
+    {
+      "start": 1165.28,
+      "end": 1166.72,
+      "en": "Big progress.",
+      "zh": "进步很大。"
+    },
+    {
+      "start": 1166.72,
+      "end": 1169.28,
+      "en": "And that's what we want for everyone watching.",
+      "zh": "这也是我们希望所有观看的人都能做到的。"
+    },
+    {
+      "start": 1169.28,
+      "end": 1174.28,
+      "en": "If you don't have to learn everything in one day, just learn one new color of a word each",
+      "zh": "如果你不必一天之内学会所有东西，那就每次只学一个词的不同用法，"
+    },
+    {
+      "start": 1174.28,
+      "end": 1175.28,
+      "en": "time.",
+      "zh": "每次学一点。"
+    },
+    {
+      "start": 1175.28,
+      "end": 1177.28,
+      "en": "Yes, one phrase at a time.",
+      "zh": "是的，一次学一个短语。"
+    },
+    {
+      "start": 1177.28,
+      "end": 1180.64,
+      "en": "Maybe today you remember, go for it, or go ahead.",
+      "zh": "也许今天你会记得 go for it 或者 go ahead。"
+    },
+    {
+      "start": 1180.64,
+      "end": 1181.64,
+      "en": "Just one.",
+      "zh": "只要一个就行。"
+    },
+    {
+      "start": 1181.64,
+      "end": 1182.64,
+      "en": "Use it this week.",
+      "zh": "这周试着用它。"
+    },
+    {
+      "start": 1182.64,
+      "end": 1184.36,
+      "en": "Perfect advice, Jack.",
+      "zh": "建议很好，杰克。"
+    },
+    {
+      "start": 1184.36,
+      "end": 1189.76,
+      "en": "So let's do our final review very quickly, just the basic tenses one more time.",
+      "zh": "所以让我们快速做一下最后的复习，再把基本时态过一遍。"
+    },
+    {
+      "start": 1189.76,
+      "end": 1191.24,
+      "en": "So it stays in our ears.",
+      "zh": "这样能加深印象。"
+    },
+    {
+      "start": 1191.24,
+      "end": 1199.24,
+      "en": "I'll say present, I go, past, I went, future, I will go, beautiful.",
+      "zh": "我说现在时，我去；过去时，我去了；将来时，我将要去，完美。"
+    },
+    {
+      "start": 1199.24,
+      "end": 1208.12,
+      "en": "And for an activity, present, I go swimming, past, I went swimming, future, I will go swimming.",
+      "zh": "如果是表示一项活动，现在时，我去游泳；过去时，我去游泳了；将来时，我将要去游泳。"
+    },
+    {
+      "start": 1208.12,
+      "end": 1216.6,
+      "en": "And for a purpose, present, I go to bed, past, I went to bed, future, I will go to bed early",
+      "zh": "如果是表示目的，现在时，我去睡觉；过去时，我去睡觉了；将来时，我将要早点睡觉"
+    },
+    {
+      "start": 1216.6,
+      "end": 1217.6,
+      "en": "tonight.",
+      "zh": "今晚。"
+    },
+    {
+      "start": 1217.6,
+      "end": 1219.04,
+      "en": "I hope so.",
+      "zh": "我希望如此。"
+    },
+    {
+      "start": 1219.04,
+      "end": 1221.56,
+      "en": "See when you break it down, it becomes simple.",
+      "zh": "你看，把它拆解开来，就变得简单了。"
+    },
+    {
+      "start": 1221.56,
+      "end": 1223.48,
+      "en": "You just have to practice.",
+      "zh": "你只需要练习。"
+    },
+    {
+      "start": 1223.48,
+      "end": 1228.02,
+      "en": "Which reminds me, everyone please practice a little English every day.",
+      "zh": "这让我想起，请大家每天练习一点英语。"
+    },
+    {
+      "start": 1228.02,
+      "end": 1234.66,
+      "en": "five minutes. Listen to a song, watch a short video, or just think of one sentence. It makes a big,",
+      "zh": "五分钟。听首歌，看个短视频，或者只是想一句话。这会有很大的"
+    },
+    {
+      "start": 1234.66,
+      "end": 1240.9,
+      "en": "big difference. It really does. Consistency is the key. Little by little, you will get there.",
+      "zh": "很大的不同。真的。坚持是关键。积少成多，你一定能做到。"
+    },
+    {
+      "start": 1240.9,
+      "end": 1246.9,
+      "en": "And we are here to help you every step of the way. So our question of the day is very important.",
+      "zh": "我们会一路陪伴你。所以今天的问题非常重要。"
+    },
+    {
+      "start": 1246.9,
+      "end": 1253.22,
+      "en": "It lets you practice the word go. Are you ready? Tell us, everyone, what is a place you love to go",
+      "zh": "这能让你练习“go”这个词。准备好了吗？告诉大家，你最喜欢去的地方是哪里，为什么。"
+    },
+    {
+      "start": 1253.22,
+      "end": 1259.62,
+      "en": "to and why. For example, I love to go to the park. Why? Because it is peaceful and green. I feel",
+      "zh": "比如，我喜欢去公园。为什么？因为那里宁静且绿意盎然。我感到"
+    },
+    {
+      "start": 1259.62,
+      "end": 1265.7,
+      "en": "relaxed there. And I love to go to small coffee shops. Why? Because I love the smell of coffee",
+      "zh": "在那里很放松。我还喜欢去小型咖啡馆。为什么？因为我喜欢咖啡的"
+    },
+    {
+      "start": 1265.7,
+      "end": 1271.46,
+      "en": "and the quiet atmosphere. Now it's your turn. Write your answer in the comments below. Tell",
+      "zh": "香气和安静的氛围。现在轮到你了。在下面的评论区写下你的回答。告诉"
+    },
+    {
+      "start": 1271.46,
+      "end": 1276.66,
+      "en": "us the place and why you love to go there. We read every single comment and we love to learn",
+      "zh": "我们那个地方以及你为什么喜欢去那里。我们会阅读每一条评论，并且乐于了解"
+    },
+    {
+      "start": 1276.66,
+      "end": 1282.02,
+      "en": "about you. It's the best part of our week. Thank you for sharing your journey with us.",
+      "zh": "关于你们的信息。这是我们一周中最棒的部分。感谢与我们分享你的学习历程。"
+    },
+    {
+      "start": 1282.02,
+      "end": 1285.78,
+      "en": "If you enjoyed this lesson, please give this video a thumbs up.",
+      "zh": "如果你喜欢这节课，请给这个视频点赞。"
+    },
+    {
+      "start": 1285.78,
+      "end": 1289.38,
+      "en": "And if you haven't yet, please subscribe to our channel, Talk Nora.",
+      "zh": "如果你还没有订阅，请订阅我们的频道 Talk Nora。"
+    },
+    {
+      "start": 1289.38,
+      "end": 1292.02,
+      "en": "It's free and it helps you see our next lesson.",
+      "zh": "这是免费的，也能帮你看到我们的下一节课。"
+    },
+    {
+      "start": 1292.02,
+      "end": 1295.06,
+      "en": "We make new videos every week to help you learn.",
+      "zh": "我们每周都会制作新视频来帮助你学习。"
+    },
+    {
+      "start": 1295.06,
+      "end": 1299.86,
+      "en": "From both of us, thank you so much for your time and for learning with us today.",
+      "zh": "我们俩衷心感谢你今天抽出时间与我们一起学习。"
+    },
+    {
+      "start": 1299.86,
+      "end": 1301.38,
+      "en": "You are doing great.",
+      "zh": "你做得很好。"
+    },
+    {
+      "start": 1301.38,
+      "end": 1304.18,
+      "en": "Keep going. Don't stop. We believe in you.",
+      "zh": "继续加油，别停下。我们相信你。"
+    },
+    {
+      "start": 1304.18,
+      "end": 1305.3,
+      "en": "Bye for now.",
+      "zh": "暂时再见。"
+    },
+    {
+      "start": 1305.3,
+      "end": 1306.1,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    },
+    {
+      "start": 1306.1,
+      "end": 1308.9,
+      "en": "Thank you for watching Talk Nora. See you next time.",
+      "zh": "感谢观看《Talk Nora》，下次见。"
+    }
+  ],
+  "expressions": [
+    {
+      "sentence": 9,
+      "en": "So, Jack, what did you do earlier?",
+      "zh": "杰克，你刚才做了什么？",
+      "usage": "询问对方刚才的活动",
+      "id": 1
+    },
+    {
+      "sentence": 10,
+      "en": "Oh, I went to the market. I needed some fruit.",
+      "zh": "哦，我去了一趟市场。我需要买些水果。",
+      "usage": "陈述过去的行程及原因",
+      "id": 2
+    },
+    {
+      "sentence": 26,
+      "en": "Well, every day I go to work.",
+      "zh": "嗯，我每天去上班。",
+      "usage": "陈述日常通勤习惯",
+      "id": 3
+    },
+    {
+      "sentence": 35,
+      "en": "I went to a cafe with my friend.",
+      "zh": "我和朋友去了一家咖啡馆。",
+      "usage": "陈述过去的社交活动",
+      "id": 4
+    },
+    {
+      "sentence": 41,
+      "en": "That sounds lovely. And what about the future? Where will you go next weekend?",
+      "zh": "听起来很棒。那下个周末你打算去哪里？",
+      "usage": "询问未来的计划",
+      "id": 5
+    },
+    {
+      "sentence": 42,
+      "en": "Next weekend, I will go to my parents' house. Or maybe I will go to the beach if the weather is good.",
+      "zh": "下个周末，我会去我父母家。或者如果天气好，我会去海滩。",
+      "usage": "表达未来的计划及条件",
+      "id": 6
+    },
+    {
+      "sentence": 45,
+      "en": "I go swimming. I go running. Sometimes we go shopping together.",
+      "zh": "我去游泳。我去跑步。有时候我们一起购物。",
+      "usage": "描述休闲活动（go + doing）",
+      "id": 7
+    },
+    {
+      "sentence": 60,
+      "en": "Jack, what time did you go to bed last night?",
+      "zh": "杰克，你昨晚几点睡的？",
+      "usage": "询问过去的作息时间",
+      "id": 8
+    },
+    {
+      "sentence": 61,
+      "en": "I went to bed very late last night, maybe at 1 a.m.",
+      "zh": "我昨晚睡得很晚，也许凌晨一点。",
+      "usage": "陈述过去的睡眠时间",
+      "id": 9
+    },
+    {
+      "sentence": 65,
+      "en": "Tonight I will go to bed early, I promise.",
+      "zh": "今晚我会早点睡，我保证。",
+      "usage": "表达未来的承诺或计划",
+      "id": 10
+    },
+    {
+      "sentence": 190,
+      "en": "I have a headache. I hope it goes away soon.",
+      "zh": "我头疼。希望它快点好。",
+      "usage": "描述身体不适及祝愿",
+      "id": 11
+    },
+    {
+      "sentence": 203,
+      "en": "I can go without television, but I can't go without coffee.",
+      "zh": "我可以不看电视，但我不能不喝咖啡。",
+      "usage": "表达取舍或必需品",
+      "id": 12
+    },
+    {
+      "sentence": 206,
+      "en": "I went without coffee once, and I was very tired.",
+      "zh": "有次我没喝咖啡，结果很累。",
+      "usage": "讲述缺乏某物的经历",
+      "id": 13
+    },
+    {
+      "sentence": 218,
+      "en": "The alarm goes off every morning at seven.",
+      "zh": "闹钟每天早上七点响。",
+      "usage": "描述闹钟或警报响起",
+      "id": 14
+    },
+    {
+      "sentence": 226,
+      "en": "Ah, so I can say this juice went off.",
+      "zh": "所以这果汁变质了。",
+      "usage": "描述食物或饮料变质",
+      "id": 15
+    },
+    {
+      "sentence": 267,
+      "en": "I'll go with your plan. It sounds good.",
+      "zh": "我选你的计划。听起来不错。",
+      "usage": "表达选择或同意某个方案",
+      "id": 16
+    },
+    {
+      "sentence": 295,
+      "en": "This means to do something with a lot of energy, effort, or money.",
+      "zh": "这意味着用大量的精力、努力或金钱去做某事。",
+      "usage": "解释全力以赴或大肆庆祝",
+      "id": 17
+    },
+    {
+      "sentence": 309,
+      "en": "I feel like my English just went up a level.",
+      "zh": "我觉得我的英语水平刚刚提升了一个档次。",
+      "usage": "形容能力或状态的显著提升",
+      "id": 18
+    }
+  ]
+}

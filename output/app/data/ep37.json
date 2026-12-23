@@ -1,0 +1,4401 @@
+{
+  "episode": 37,
+  "title": "How To Talk About Your Favourite In English",
+  "audio": "audio/ep37.m4a",
+  "sentences": [
+    {
+      "start": 0.18,
+      "end": 3.78,
+      "en": "Hello, and welcome back to Daily English Talk.",
+      "zh": "大家好，欢迎回到《每日英语对话》。"
+    },
+    {
+      "start": 3.78,
+      "end": 8.48,
+      "en": "Hi everyone! We are so happy you are here with us today.",
+      "zh": "大家好！今天很高兴你们能和我们在一起。"
+    },
+    {
+      "start": 8.48,
+      "end": 13.84,
+      "en": "I'm Emma.",
+      "zh": "我是艾玛。"
+    },
+    {
+      "start": 13.84,
+      "end": 15.04,
+      "en": "And I'm Jack.",
+      "zh": "我是杰克。"
+    },
+    {
+      "start": 15.04,
+      "end": 21.04,
+      "en": "If you're new here, please give us a like and subscribe to our channel. It really helps us.",
+      "zh": "如果你是新观众，请给我们点个赞并订阅我们的频道。这对我们真的很有帮助。"
+    },
+    {
+      "start": 21.04,
+      "end": 25.64,
+      "en": "Yes, please! Today we are going to learn something very useful.",
+      "zh": "是的，请支持我们！今天我们要学一些非常实用的内容。"
+    },
+    {
+      "start": 25.64,
+      "end": 28.84,
+      "en": "We're going to learn how to talk about your favorite things.",
+      "zh": "我们要学习如何谈论你最喜欢的事物。"
+    },
+    {
+      "start": 28.84,
+      "end": 34.44,
+      "en": "That's right! We will talk about favorite food, favorite movies, favorite music,",
+      "zh": "没错！我们会谈论最喜欢的食物、电影和音乐，"
+    },
+    {
+      "start": 34.44,
+      "end": 38.6,
+      "en": "First, we will just chat a little.",
+      "zh": "首先，我们先随便聊聊天。"
+    },
+    {
+      "start": 38.6,
+      "end": 42.62,
+      "en": "Then we will have a long, main conversation for you to listen to.",
+      "zh": "然后我们会有一段主要的长对话，供你聆听。"
+    },
+    {
+      "start": 42.62,
+      "end": 48.36,
+      "en": "After that, we will give you more practical examples and sentences you can use every day.",
+      "zh": "之后，我们会提供更多实用的例子和你可以每天使用的句子。"
+    },
+    {
+      "start": 48.36,
+      "end": 52.84,
+      "en": "We will also practice a short conversation in a different situation.",
+      "zh": "我们还会在一个不同的场景中练习一段简短的对话。"
+    },
+    {
+      "start": 52.84,
+      "end": 55.4,
+      "en": "And we will review some important words.",
+      "zh": "我们还会复习一些重要的单词。"
+    },
+    {
+      "start": 55.4,
+      "end": 56.72,
+      "en": "Are you ready?",
+      "zh": "准备好了吗？"
+    },
+    {
+      "start": 56.72,
+      "end": 58.57,
+      "en": "Let's get started.",
+      "zh": "我们开始吧。"
+    },
+    {
+      "start": 58.57,
+      "end": 60.81,
+      "en": "So Jack, how are you today?",
+      "zh": "那么杰克，你今天怎么样？"
+    },
+    {
+      "start": 60.81,
+      "end": 62.01,
+      "en": "I'm great, Emma.",
+      "zh": "我很好，艾玛。"
+    },
+    {
+      "start": 62.01,
+      "end": 64.33,
+      "en": "I had a very good breakfast this morning.",
+      "zh": "我今天早上吃了一顿很棒的早餐。"
+    },
+    {
+      "start": 64.33,
+      "end": 66.49,
+      "en": "Oh, what did you have?",
+      "zh": "哦，你吃了什么？"
+    },
+    {
+      "start": 66.49,
+      "end": 68.89,
+      "en": "I had pancakes with maple syrup.",
+      "zh": "我吃了淋上枫糖浆的薄煎饼。"
+    },
+    {
+      "start": 68.89,
+      "end": 70.93,
+      "en": "They are my favorite breakfast.",
+      "zh": "那是我最喜欢的早餐。"
+    },
+    {
+      "start": 70.93,
+      "end": 73.29,
+      "en": "Pancakes, really?",
+      "zh": "薄煎饼，真的吗？"
+    },
+    {
+      "start": 73.29,
+      "end": 76.57,
+      "en": "My favorite breakfast is toast with avocado.",
+      "zh": "我最喜欢的早餐是涂了牛油果的吐司。"
+    },
+    {
+      "start": 76.57,
+      "end": 79.09,
+      "en": "Avocado, that's healthy.",
+      "zh": "牛油果，那很健康。"
+    },
+    {
+      "start": 79.09,
+      "end": 81.89,
+      "en": "My favorite snack is not so healthy.",
+      "zh": "我最喜欢的零食就没那么健康了。"
+    },
+    {
+      "start": 81.89,
+      "end": 86.33,
+      "en": "Let me guess, is it chips?",
+      "zh": "让我猜猜，是薯条吗？"
+    },
+    {
+      "start": 86.33,
+      "end": 87.77,
+      "en": "Yes, how did you know?",
+      "zh": "对，你怎么知道的？"
+    },
+    {
+      "start": 87.77,
+      "end": 90.05,
+      "en": "Potato chips are the best.",
+      "zh": "薯片是最好的。"
+    },
+    {
+      "start": 90.05,
+      "end": 92.01,
+      "en": "I know you very well.",
+      "zh": "我很了解你。"
+    },
+    {
+      "start": 92.01,
+      "end": 95.29,
+      "en": "My favorite snack is fruit, like strawberries.",
+      "zh": "我最喜欢的零食是水果，比如草莓。"
+    },
+    {
+      "start": 95.29,
+      "end": 96.49,
+      "en": "That's good.",
+      "zh": "那很好。"
+    },
+    {
+      "start": 96.49,
+      "end": 99.05,
+      "en": "So for the weekend, do you have any plans?",
+      "zh": "那么，周末你有什么计划吗？"
+    },
+    {
+      "start": 99.05,
+      "end": 103.77,
+      "en": "Yes, I want to watch a movie, maybe my favorite movie.",
+      "zh": "有，我想看部电影，也许是我最喜欢的电影。"
+    },
+    {
+      "start": 103.77,
+      "end": 105.37,
+      "en": "Which one is that?",
+      "zh": "是哪一部？"
+    },
+    {
+      "start": 105.37,
+      "end": 108.81,
+      "en": "I'll tell you later in our big conversation.",
+      "zh": "等会儿我们在大对话里再告诉你。"
+    },
+    {
+      "start": 108.81,
+      "end": 111.69,
+      "en": "Oh, a mystery, okay.",
+      "zh": "哦，是个谜，好吧。"
+    },
+    {
+      "start": 111.69,
+      "end": 113.69,
+      "en": "My plan for the weekend is to listen",
+      "zh": "我周末的计划是听"
+    },
+    {
+      "start": 113.69,
+      "end": 116.37,
+      "en": "to my favorite music and relax.",
+      "zh": "我最喜欢的音乐，放松一下。"
+    },
+    {
+      "start": 116.37,
+      "end": 118.33,
+      "en": "Nice, okay everyone.",
+      "zh": "不错，好了大家。"
+    },
+    {
+      "start": 118.33,
+      "end": 122.05,
+      "en": "Now let's start our main conversation about favorites.",
+      "zh": "现在让我们开始关于‘最爱’的主要对话。"
+    },
+    {
+      "start": 122.05,
+      "end": 125.29,
+      "en": "Okay, Jack, let's really dive into this topic.",
+      "zh": "好的，杰克，让我们深入探讨这个话题。"
+    },
+    {
+      "start": 125.29,
+      "end": 128.31,
+      "en": "Talking about favorites is one of the easiest",
+      "zh": "谈论‘最爱’是了解一个人最简单"
+    },
+    {
+      "start": 128.31,
+      "end": 130.65,
+      "en": "and best ways to get to know someone.",
+      "zh": "也最好的方法之一。"
+    },
+    {
+      "start": 130.65,
+      "end": 131.61,
+      "en": "It is.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 131.61,
+      "end": 134.41,
+      "en": "You immediately learn what makes a person happy.",
+      "zh": "你能立刻了解到什么让人快乐。"
+    },
+    {
+      "start": 134.41,
+      "end": 135.69,
+      "en": "So where should we start?",
+      "zh": "那我们该从哪里开始呢？"
+    },
+    {
+      "start": 135.69,
+      "end": 137.93,
+      "en": "The possibilities are endless.",
+      "zh": "可能性无穷无尽。"
+    },
+    {
+      "start": 137.93,
+      "end": 140.17,
+      "en": "Let's start with the basics.",
+      "zh": "让我们从基础开始。"
+    },
+    {
+      "start": 140.17,
+      "end": 145.25,
+      "en": "Food, what is your absolute number one favorite food?",
+      "zh": "食物，你绝对的第一最爱食物是什么？"
+    },
+    {
+      "start": 145.25,
+      "end": 148.33,
+      "en": "Hmm, that is a very difficult question.",
+      "zh": "嗯，这是个很难的问题。"
+    },
+    {
+      "start": 148.33,
+      "end": 150.13,
+      "en": "I have so many favorites.",
+      "zh": "我有好多最喜欢的。"
+    },
+    {
+      "start": 150.13,
+      "end": 152.89,
+      "en": "It's like choosing a favorite star in the sky.",
+      "zh": "这就像在天空中挑选一颗最喜欢的星星。"
+    },
+    {
+      "start": 152.89,
+      "end": 154.61,
+      "en": "Come on, you can do it.",
+      "zh": "得了吧，你能行的。"
+    },
+    {
+      "start": 154.61,
+      "end": 156.85,
+      "en": "Think of the food you could eat every day",
+      "zh": "想想那种你每天都能吃"
+    },
+    {
+      "start": 156.85,
+      "end": 158.89,
+      "en": "and never get tired of.",
+      "zh": "而且永远吃不腻的食物。"
+    },
+    {
+      "start": 158.89,
+      "end": 160.49,
+      "en": "Every day?",
+      "zh": "每天？"
+    },
+    {
+      "start": 160.49,
+      "end": 161.93,
+      "en": "Okay, I know.",
+      "zh": "好吧，我明白。"
+    },
+    {
+      "start": 161.93,
+      "end": 165.45,
+      "en": "Pizza, pizza is definitely my favorite food.",
+      "zh": "披萨，披萨绝对是我最喜欢的食物。"
+    },
+    {
+      "start": 165.45,
+      "end": 168.25,
+      "en": "Pizza is a fantastic choice.",
+      "zh": "披萨是个很棒的选择。"
+    },
+    {
+      "start": 168.25,
+      "end": 170.17,
+      "en": "It's my favorite too sometimes.",
+      "zh": "有时候它也是我最喜欢的。"
+    },
+    {
+      "start": 170.17,
+      "end": 172.01,
+      "en": "But what kind of pizza?",
+      "zh": "但什么种类的披萨呢？"
+    },
+    {
+      "start": 172.01,
+      "end": 173.65,
+      "en": "What's your favorite type?",
+      "zh": "你最喜欢哪种？"
+    },
+    {
+      "start": 173.65,
+      "end": 176.77,
+      "en": "My favorite type is pepperoni pizza.",
+      "zh": "我最喜欢的是意大利辣香肠披萨。"
+    },
+    {
+      "start": 176.77,
+      "end": 179.09,
+      "en": "No, wait, cheese pizza.",
+      "zh": "不，等等，是奶酪披萨。"
+    },
+    {
+      "start": 179.09,
+      "end": 182.01,
+      "en": "Actually, pepperoni, yes, pepperoni.",
+      "zh": "其实，还是意大利辣香肠吧，对，意大利辣香肠。"
+    },
+    {
+      "start": 182.01,
+      "end": 184.45,
+      "en": "I love the little spicy slices.",
+      "zh": "我喜欢那些小小的辣味香肠片。"
+    },
+    {
+      "start": 184.45,
+      "end": 185.93,
+      "en": "You were deciding?",
+      "zh": "你还在犹豫呢？"
+    },
+    {
+      "start": 185.93,
+      "end": 188.33,
+      "en": "It's okay to have more than one favorite.",
+      "zh": "拥有不止一个最喜欢的也没关系。"
+    },
+    {
+      "start": 188.33,
+      "end": 189.49,
+      "en": "Whew, good.",
+      "zh": "呼，太好了。"
+    },
+    {
+      "start": 189.49,
+      "end": 191.29,
+      "en": "So pepperoni is my favorite.",
+      "zh": "所以意大利辣香肠是我最喜欢的。"
+    },
+    {
+      "start": 191.29,
+      "end": 192.13,
+      "en": "What about you?",
+      "zh": "你呢？"
+    },
+    {
+      "start": 192.13,
+      "end": 194.05,
+      "en": "What's your favorite type of pizza?",
+      "zh": "你最喜欢哪种披萨？"
+    },
+    {
+      "start": 194.05,
+      "end": 197.45,
+      "en": "My favorite is vegetarian pizza",
+      "zh": "我最喜欢的是素食披萨"
+    },
+    {
+      "start": 197.45,
+      "end": 201.17,
+      "en": "with mushrooms, onions, peppers, and olives.",
+      "zh": "上面有蘑菇、洋葱、辣椒和橄榄。"
+    },
+    {
+      "start": 201.17,
+      "end": 202.81,
+      "en": "Lots of colors.",
+      "zh": "颜色很丰富。"
+    },
+    {
+      "start": 202.81,
+      "end": 204.33,
+      "en": "That's very healthy.",
+      "zh": "那很健康。"
+    },
+    {
+      "start": 204.33,
+      "end": 208.01,
+      "en": "I like vegetarian pizza too, but pepperoni is my best loved.",
+      "zh": "我也喜欢素食披萨，但我最爱的是意式辣香肠披萨。"
+    },
+    {
+      "start": 208.01,
+      "end": 210.41,
+      "en": "Do you have a favorite place to eat pizza?",
+      "zh": "你有最喜欢的吃披萨的地方吗？"
+    },
+    {
+      "start": 210.41,
+      "end": 211.35,
+      "en": "I do.",
+      "zh": "有。"
+    },
+    {
+      "start": 211.35,
+      "end": 214.45,
+      "en": "My favorite restaurant for pizza is Mario's,",
+      "zh": "我最喜欢的披萨店是马里奥的，"
+    },
+    {
+      "start": 214.45,
+      "end": 216.95,
+      "en": "that little Italian place near the park.",
+      "zh": "就是公园附近那家小意大利餐厅。"
+    },
+    {
+      "start": 216.95,
+      "end": 220.19,
+      "en": "Mario's is my favorite pizza place too.",
+      "zh": "马里奥的也是我最喜欢的披萨店。"
+    },
+    {
+      "start": 220.19,
+      "end": 222.11,
+      "en": "The atmosphere is so friendly.",
+      "zh": "那里的氛围特别友好。"
+    },
+    {
+      "start": 222.11,
+      "end": 223.99,
+      "en": "It's our favorite date spot.",
+      "zh": "那是我们最喜欢的约会地点。"
+    },
+    {
+      "start": 223.99,
+      "end": 225.21,
+      "en": "It is.",
+      "zh": "确实。"
+    },
+    {
+      "start": 225.21,
+      "end": 227.35,
+      "en": "Now moving from food to drinks,",
+      "zh": "现在从食物转到饮料，"
+    },
+    {
+      "start": 227.35,
+      "end": 229.99,
+      "en": "what's your favorite drink in the morning?",
+      "zh": "你早上最喜欢的饮料是什么？"
+    },
+    {
+      "start": 229.99,
+      "end": 233.79,
+      "en": "In the morning, my favorite drink is definitely coffee.",
+      "zh": "早上，我最喜欢的饮料肯定是咖啡。"
+    },
+    {
+      "start": 233.79,
+      "end": 234.63,
+      "en": "Black coffee.",
+      "zh": "黑咖啡。"
+    },
+    {
+      "start": 234.63,
+      "end": 236.07,
+      "en": "It helps me wake up.",
+      "zh": "它能帮我提神。"
+    },
+    {
+      "start": 236.07,
+      "end": 237.67,
+      "en": "And in the afternoon?",
+      "zh": "那下午呢？"
+    },
+    {
+      "start": 237.67,
+      "end": 240.67,
+      "en": "In the afternoon, my favorite drink is cold water,",
+      "zh": "下午，我最喜欢的饮料是冰水，"
+    },
+    {
+      "start": 240.67,
+      "end": 242.23,
+      "en": "or sometimes lemonade.",
+      "zh": "或者有时候是柠檬水。"
+    },
+    {
+      "start": 242.23,
+      "end": 244.79,
+      "en": "Lemonade is my favorite summer drink.",
+      "zh": "柠檬水是我最喜欢的夏季饮料。"
+    },
+    {
+      "start": 244.79,
+      "end": 246.51,
+      "en": "I love lemonade too,",
+      "zh": "我也喜欢柠檬水，"
+    },
+    {
+      "start": 246.51,
+      "end": 250.47,
+      "en": "but my favorite drink for all day is green tea.",
+      "zh": "但我全天最喜欢的饮料是绿茶。"
+    },
+    {
+      "start": 250.47,
+      "end": 251.67,
+      "en": "Not coffee?",
+      "zh": "不是咖啡吗？"
+    },
+    {
+      "start": 251.67,
+      "end": 254.39,
+      "en": "Sometimes coffee, but I prefer tea.",
+      "zh": "有时候喝咖啡，但我更喜欢茶。"
+    },
+    {
+      "start": 254.39,
+      "end": 255.95,
+      "en": "Green tea is my favorite.",
+      "zh": "绿茶是我最喜欢的。"
+    },
+    {
+      "start": 255.95,
+      "end": 257.51,
+      "en": "It's calming.",
+      "zh": "它能让人平静。"
+    },
+    {
+      "start": 257.51,
+      "end": 258.87,
+      "en": "I see.",
+      "zh": "我明白了。"
+    },
+    {
+      "start": 258.87,
+      "end": 261.11,
+      "en": "Okay, let's talk about something different,",
+      "zh": "好的，我们聊点别的，"
+    },
+    {
+      "start": 261.11,
+      "end": 262.59,
+      "en": "the world around us.",
+      "zh": "说说我们周围的世界。"
+    },
+    {
+      "start": 262.59,
+      "end": 264.63,
+      "en": "What's your favorite season of the year?",
+      "zh": "你最喜欢一年中的哪个季节？"
+    },
+    {
+      "start": 264.63,
+      "end": 267.63,
+      "en": "My favorite season is autumn or fall.",
+      "zh": "我最喜欢秋天。"
+    },
+    {
+      "start": 267.63,
+      "end": 271.51,
+      "en": "The leaves change color to red, orange, and yellow.",
+      "zh": "树叶会变成红色、橙色和黄色。"
+    },
+    {
+      "start": 271.51,
+      "end": 273.03,
+      "en": "It's so beautiful.",
+      "zh": "太美了。"
+    },
+    {
+      "start": 273.03,
+      "end": 276.55,
+      "en": "The weather is perfect, not too hot, not too cold.",
+      "zh": "天气也很完美，不太热，也不太冷。"
+    },
+    {
+      "start": 276.55,
+      "end": 280.35,
+      "en": "Autumn is pretty, but my favorite season is summer.",
+      "zh": "秋天很美，但我最喜欢的季节是夏天。"
+    },
+    {
+      "start": 280.35,
+      "end": 281.55,
+      "en": "Why summer?",
+      "zh": "为什么是夏天？"
+    },
+    {
+      "start": 281.55,
+      "end": 284.99,
+      "en": "Because of the sun, I love bright, sunny days.",
+      "zh": "因为阳光，我喜欢明亮晴朗的日子。"
+    },
+    {
+      "start": 284.99,
+      "end": 287.45,
+      "en": "I love going to the beach, swimming in the seas,",
+      "zh": "我喜欢去海滩，在海里游泳，"
+    },
+    {
+      "start": 287.45,
+      "end": 294.01,
+      "en": "favorite summer activity. Swimming is fun. I like summer too, but I prefer autumn. What about your",
+      "zh": "这是我最喜欢的夏季活动。游泳很有趣。我也喜欢夏天，但我更喜欢秋天。杰克，你最喜欢的颜色是什么？"
+    },
+    {
+      "start": 294.01,
+      "end": 300.09,
+      "en": "favorite color, Jack? My favorite color is blue, like the ocean on a summer day. What's yours?",
+      "zh": "我最喜欢蓝色，就像夏日里的海洋。你呢？"
+    },
+    {
+      "start": 300.81,
+      "end": 306.01,
+      "en": "My favorite color is yellow. It's the color of sunshine, happiness, and sunflowers.",
+      "zh": "我最喜欢黄色。它是阳光、快乐和向日葵的颜色。"
+    },
+    {
+      "start": 306.73,
+      "end": 312.01,
+      "en": "Yellow is a cheerful color. It suits you. Okay, let's talk about entertainment. Movies.",
+      "zh": "黄色是一种令人愉快的颜色。很适合你。好了，我们聊聊娱乐。电影。"
+    },
+    {
+      "start": 312.01,
+      "end": 314.01,
+      "en": "You mentioned a favorite movie earlier?",
+      "zh": "你之前提到过最喜欢的电影？"
+    },
+    {
+      "start": 314.01,
+      "end": 319.01,
+      "en": "I did. My all-time favorite movie is The Sound of Music.",
+      "zh": "是的。我有史以来最喜欢的电影是《音乐之声》。"
+    },
+    {
+      "start": 319.01,
+      "end": 323.01,
+      "en": "Oh, The Musical with the Singing Family? That's an old classic.",
+      "zh": "哦，就是那部有唱歌的一家人的音乐剧？那可是部老经典。"
+    },
+    {
+      "start": 323.01,
+      "end": 330.01,
+      "en": "It's a wonderful classic. I love the story and the songs. I can watch it again and again.",
+      "zh": "这是一部精彩的经典之作。我喜欢它的故事和歌曲。我可以一遍又一遍地看。"
+    },
+    {
+      "start": 330.01,
+      "end": 331.01,
+      "en": "What's your favorite movie?",
+      "zh": "你最喜欢的电影是什么？"
+    },
+    {
+      "start": 331.01,
+      "end": 337.01,
+      "en": "My favorite movie is an adventure movie, Indiana Jones and the Raiders of the Lost Ark.",
+      "zh": "我最喜欢的是冒险片，《夺宝奇兵：法柜奇兵》。"
+    },
+    {
+      "start": 337.01,
+      "end": 342.01,
+      "en": "That doesn't surprise me. You love action and adventure.",
+      "zh": "这并不让我惊讶。你喜欢动作和冒险。"
+    },
+    {
+      "start": 342.01,
+      "end": 344.01,
+      "en": "I do! It's so exciting!",
+      "zh": "没错！太刺激了！"
+    },
+    {
+      "start": 344.01,
+      "end": 347.01,
+      "en": "Now, what about music? What's your favorite kind of music?",
+      "zh": "现在，说说音乐吧。你最喜欢哪种音乐？"
+    },
+    {
+      "start": 347.01,
+      "end": 350.01,
+      "en": "My favorite kind of music is pop music.",
+      "zh": "我最喜欢的音乐类型是流行音乐。"
+    },
+    {
+      "start": 350.01,
+      "end": 353.01,
+      "en": "It's easy to listen to and always has a good rhythm.",
+      "zh": "它很容易听，而且总是有很好的节奏。"
+    },
+    {
+      "start": 353.01,
+      "end": 357.01,
+      "en": "I like pop music too, but my favorite genre is classic rock.",
+      "zh": "我也喜欢流行音乐，但我最喜欢的流派是经典摇滚。"
+    },
+    {
+      "start": 357.01,
+      "end": 362.01,
+      "en": "Genre means kind or type. Classic rock is a genre.",
+      "zh": "Genre 意思是种类或类型。经典摇滚就是一种流派。"
+    },
+    {
+      "start": 362.01,
+      "end": 365.01,
+      "en": "Right. My favorite genre is classic rock.",
+      "zh": "对。我最喜欢的流派是经典摇滚。"
+    },
+    {
+      "start": 365.01,
+      "end": 370.23,
+      "en": "Rock. Do you have a favorite singer or band? My favorite band is The Beatles. Their music",
+      "zh": "摇滚。你有最喜欢的歌手或乐队吗？我最喜欢的乐队是披头士。他们的音乐"
+    },
+    {
+      "start": 370.23,
+      "end": 371.23,
+      "en": "is timeless.",
+      "zh": "永不过时。"
+    },
+    {
+      "start": 371.23,
+      "end": 375.39,
+      "en": "Great choice. My favorite singer is Taylor Swift.",
+      "zh": "很好的选择。我最喜欢的歌手是泰勒·斯威夫特。"
+    },
+    {
+      "start": 375.39,
+      "end": 380.23,
+      "en": "She's very popular. A lot of people's favorite. Do you have a favorite song by her?",
+      "zh": "她非常受欢迎。是很多人最喜欢的歌手。你有她最喜欢的歌吗？"
+    },
+    {
+      "start": 380.23,
+      "end": 385.27,
+      "en": "My favorite song is Shake It Off. It's fun and makes me want to dance. What's your favorite",
+      "zh": "我最喜欢的歌是《Shake It Off》。它很有趣，让我想跳舞。你最喜欢的"
+    },
+    {
+      "start": 385.27,
+      "end": 386.51,
+      "en": "Beatles song?",
+      "zh": "披头士的歌是什么？"
+    },
+    {
+      "start": 386.51,
+      "end": 391.87,
+      "en": "My favorite is Here Comes the Sun. It's a happy song about summer. Perfect.",
+      "zh": "我最喜欢的是《Here Comes the Sun》。这是一首关于夏天的快乐歌曲。完美。"
+    },
+    {
+      "start": 391.87,
+      "end": 393.87,
+      "en": "Let's talk about what we do for fun.",
+      "zh": "我们来聊聊我们平时做什么消遣吧。"
+    },
+    {
+      "start": 393.87,
+      "end": 396.91,
+      "en": "Hobbies, what's your favorite hobby, Jack?",
+      "zh": "兴趣爱好，杰克，你最喜欢的爱好是什么？"
+    },
+    {
+      "start": 396.91,
+      "end": 399.47,
+      "en": "My favorite hobby is playing video games.",
+      "zh": "我最喜欢的爱好是玩电子游戏。"
+    },
+    {
+      "start": 399.47,
+      "end": 402.75,
+      "en": "I know, I know, it's very typical for me.",
+      "zh": "我知道，我知道，这很符合我的风格。"
+    },
+    {
+      "start": 402.75,
+      "end": 405.07,
+      "en": "It's your favorite way to relax.",
+      "zh": "这是你最喜欢的放松方式。"
+    },
+    {
+      "start": 405.07,
+      "end": 406.55,
+      "en": "What's your favorite video game?",
+      "zh": "你最喜欢的电子游戏是什么？"
+    },
+    {
+      "start": 406.55,
+      "end": 410.15,
+      "en": "My favorite video game series is The Legend of Zelda.",
+      "zh": "我最喜欢的电子游戏系列是《塞尔达传说》。"
+    },
+    {
+      "start": 410.15,
+      "end": 412.47,
+      "en": "I've played it since I was a child.",
+      "zh": "我从小时候就开始玩它了。"
+    },
+    {
+      "start": 412.47,
+      "end": 414.39,
+      "en": "And my favorite hobby is reading.",
+      "zh": "而我最喜欢的爱好是阅读。"
+    },
+    {
+      "start": 414.39,
+      "end": 417.31,
+      "en": "I love to get lost in a good book.",
+      "zh": "我喜欢沉浸在好书中。"
+    },
+    {
+      "start": 417.31,
+      "end": 419.87,
+      "en": "What's your favorite book or book series?",
+      "zh": "你最喜欢的书或系列是什么？"
+    },
+    {
+      "start": 419.87,
+      "end": 422.25,
+      "en": "My favorite series is Harry Potter.",
+      "zh": "我最喜欢的系列是《哈利·波特》。"
+    },
+    {
+      "start": 422.25,
+      "end": 426.05,
+      "en": "The magical world is my favorite place to imagine.",
+      "zh": "那个魔法世界是我最喜欢想象的地方。"
+    },
+    {
+      "start": 426.05,
+      "end": 427.21,
+      "en": "Those are great books.",
+      "zh": "那些书很棒。"
+    },
+    {
+      "start": 427.21,
+      "end": 429.09,
+      "en": "I like the movies, too.",
+      "zh": "我也喜欢那些电影。"
+    },
+    {
+      "start": 429.09,
+      "end": 433.27,
+      "en": "Speaking of watching things, what's your favorite sport to watch?",
+      "zh": "说到看东西，你最喜欢看什么运动？"
+    },
+    {
+      "start": 433.27,
+      "end": 435.97,
+      "en": "My favorite sport to watch is tennis.",
+      "zh": "我最爱看的运动是网球。"
+    },
+    {
+      "start": 435.97,
+      "end": 438.05,
+      "en": "It's fast and exciting.",
+      "zh": "它节奏快，很刺激。"
+    },
+    {
+      "start": 438.05,
+      "end": 440.05,
+      "en": "Do you have a favorite tennis player?",
+      "zh": "你有喜欢的网球运动员吗？"
+    },
+    {
+      "start": 440.05,
+      "end": 441.05,
+      "en": "Yes.",
+      "zh": "有。"
+    },
+    {
+      "start": 441.05,
+      "end": 443.53,
+      "en": "My favorite player is Serena Williams.",
+      "zh": "我最喜欢的运动员是塞雷娜·威廉姆斯。"
+    },
+    {
+      "start": 443.53,
+      "end": 445.97,
+      "en": "She is strong and amazing.",
+      "zh": "她很强壮，表现惊人。"
+    },
+    {
+      "start": 445.97,
+      "end": 448.25,
+      "en": "What's your favorite sport to watch?",
+      "zh": "你最喜欢看什么运动？"
+    },
+    {
+      "start": 448.25,
+      "end": 453.77,
+      "en": "is American football. It's strategic and the games are big events. What about a",
+      "zh": "是美式足球。它很有策略性，而且比赛是大事件。那"
+    },
+    {
+      "start": 453.77,
+      "end": 458.69,
+      "en": "favorite place? Do you have a favorite place in our town? My favorite place is",
+      "zh": "你最喜欢的地方呢？在我们镇上，你有最喜欢的地方吗？我最喜欢的地方是"
+    },
+    {
+      "start": 458.69,
+      "end": 463.45,
+      "en": "the big central park. I love walking there, especially in autumn. It's so",
+      "zh": "市中心的大公园。我喜欢在那里散步，尤其是在秋天。那里非常"
+    },
+    {
+      "start": 463.45,
+      "end": 469.25,
+      "en": "peaceful. The park is nice, but my favorite place is the old cinema downtown. I",
+      "zh": "宁静。公园不错，但我最喜欢的地方是市中心的旧电影院。我"
+    },
+    {
+      "start": 469.25,
+      "end": 474.29,
+      "en": "love the smell of popcorn and the big dark room. That's a good favorite place.",
+      "zh": "喜欢爆米花的香味和那个又大又暗的放映厅。那是个不错的最爱之地。"
+    },
+    {
+      "start": 474.29,
+      "end": 477.29,
+      "en": "What's your favorite thing to do on a free Saturday?",
+      "zh": "你空闲的周六最喜欢做什么？"
+    },
+    {
+      "start": 477.29,
+      "end": 480.29,
+      "en": "My favorite Saturday activity is to sleep late.",
+      "zh": "我最喜欢的周六活动是睡懒觉。"
+    },
+    {
+      "start": 480.29,
+      "end": 483.29,
+      "en": "Then go to my favorite cafe for a big breakfast.",
+      "zh": "然后去我最喜欢的咖啡馆吃顿丰盛的早餐。"
+    },
+    {
+      "start": 483.29,
+      "end": 485.29,
+      "en": "Which cafe is your favorite?",
+      "zh": "哪家咖啡馆是你最喜欢的？"
+    },
+    {
+      "start": 485.29,
+      "end": 489.29,
+      "en": "The Morning Bean. Their pancakes are my favorite.",
+      "zh": "晨豆咖啡馆。他们的煎饼是我最爱的。"
+    },
+    {
+      "start": 489.29,
+      "end": 495.29,
+      "en": "Of course! My favorite thing on Saturday is to visit the farmer's market and then cook something new.",
+      "zh": "当然！我周六最喜欢的是去农贸市场，然后做点新菜。"
+    },
+    {
+      "start": 495.29,
+      "end": 498.29,
+      "en": "That sounds nice. We are different, but that's good.",
+      "zh": "听起来不错。我们不一样，但这很好。"
+    },
+    {
+      "start": 498.29,
+      "end": 502.29,
+      "en": "So let's practice the language. How do we ask the question?",
+      "zh": "那我们来练习语言吧。我们该怎么问这个问题？"
+    },
+    {
+      "start": 502.29,
+      "end": 508.61,
+      "en": "the question. The easiest way is, what's your favorite? Then add the thing. What's",
+      "zh": "问这个问题的最简单方式是：你最喜欢什么？然后加上具体的事物。你最喜欢什么季节？对。"
+    },
+    {
+      "start": 508.61,
+      "end": 513.67,
+      "en": "your favorite season? Right. You can also say, what kind of music do you like best?",
+      "zh": "你也可以说：你最喜欢哪种音乐？"
+    },
+    {
+      "start": 513.67,
+      "end": 518.39,
+      "en": "Best is similar to favorite. Let's practice that phrase. Everyone repeat",
+      "zh": "Best 和 favorite 意思相近。我们来练习一下这个短语。大家跟我一起说"
+    },
+    {
+      "start": 518.39,
+      "end": 524.57,
+      "en": "after me. What's your favorite movie? What's your favorite movie? Good. Now, how",
+      "zh": "你最喜欢的电影是什么？你最喜欢的电影是什么？很好。现在，"
+    },
+    {
+      "start": 524.57,
+      "end": 530.55,
+      "en": "do we answer clearly? My favorite movie is Indiana Jones. Or you can say, Indiana",
+      "zh": "我们怎么回答才清楚呢？我最喜欢的电影是《夺宝奇兵》。你也可以说，《夺宝奇兵》"
+    },
+    {
+      "start": 530.55,
+      "end": 532.21,
+      "en": "Jones is my favorite.",
+      "zh": "是我最喜欢的。"
+    },
+    {
+      "start": 532.21,
+      "end": 533.21,
+      "en": "Simple.",
+      "zh": "很简单。"
+    },
+    {
+      "start": 533.21,
+      "end": 535.23,
+      "en": "My favorite color is blue.",
+      "zh": "我最喜欢的颜色是蓝色。"
+    },
+    {
+      "start": 535.23,
+      "end": 536.57,
+      "en": "Let's ask more.",
+      "zh": "我们再多问几个。"
+    },
+    {
+      "start": 536.57,
+      "end": 538.61,
+      "en": "What's your favorite day of the week, Emma?",
+      "zh": "艾玛，你最喜欢星期中的哪一天？"
+    },
+    {
+      "start": 538.61,
+      "end": 540.37,
+      "en": "My favorite day is Friday.",
+      "zh": "我最喜欢的是星期五。"
+    },
+    {
+      "start": 540.37,
+      "end": 541.37,
+      "en": "Why Friday?",
+      "zh": "为什么是星期五？"
+    },
+    {
+      "start": 541.37,
+      "end": 545.41,
+      "en": "Because the weekend is coming, there's a feeling of excitement.",
+      "zh": "因为周末就要来了，让人感觉很兴奋。"
+    },
+    {
+      "start": 545.41,
+      "end": 546.69,
+      "en": "What's your favorite day?",
+      "zh": "你最喜欢的是哪一天？"
+    },
+    {
+      "start": 546.69,
+      "end": 548.81,
+      "en": "My favorite day is Saturday.",
+      "zh": "我最喜欢的是星期六。"
+    },
+    {
+      "start": 548.81,
+      "end": 552.37,
+      "en": "No work, no plans sometimes, just relax.",
+      "zh": "不用上班，有时也没安排，就是放松一下。"
+    },
+    {
+      "start": 552.37,
+      "end": 553.77,
+      "en": "What's your favorite animal?",
+      "zh": "你最喜欢的动物是什么？"
+    },
+    {
+      "start": 553.77,
+      "end": 555.73,
+      "en": "My favorite animal is the dog.",
+      "zh": "我最喜欢的动物是狗。"
+    },
+    {
+      "start": 555.73,
+      "end": 559.01,
+      "en": "They are loyal, friendly, and always happy to see you.",
+      "zh": "它们忠诚、友好，而且见到你总是很开心。"
+    },
+    {
+      "start": 559.01,
+      "end": 564.01,
+      "en": "My favourite animal is the cat. I love how independent and cute they are.",
+      "zh": "我最喜欢的是猫。我喜欢它们独立又可爱的样子。"
+    },
+    {
+      "start": 564.01,
+      "end": 566.61,
+      "en": "We have a cat, so I know you love cats.",
+      "zh": "我们家有只猫，所以我知道你喜欢猫。"
+    },
+    {
+      "start": 566.61,
+      "end": 570.81,
+      "en": "Yes. Whiskers is my favourite cat in the whole world.",
+      "zh": "是的。胡须是全世界我最喜欢的猫。"
+    },
+    {
+      "start": 570.81,
+      "end": 574.81,
+      "en": "He's the only cat we have, so he is automatically your favourite.",
+      "zh": "它是我们唯一的猫，所以它自然就是你最爱的。"
+    },
+    {
+      "start": 574.81,
+      "end": 578.51,
+      "en": "True! Okay, let's talk about memories.",
+      "zh": "没错！好了，我们来聊聊回忆。"
+    },
+    {
+      "start": 578.51,
+      "end": 581.51,
+      "en": "What's your favourite memory from when you were a child?",
+      "zh": "你童年时期最喜欢的回忆是什么？"
+    },
+    {
+      "start": 581.51,
+      "end": 586.01,
+      "en": "My favourite childhood memory is learning to ride a bicycle.",
+      "zh": "我最喜欢的童年回忆是学骑自行车。"
+    },
+    {
+      "start": 586.01,
+      "end": 588.81,
+      "en": "My father ran beside me and then let go.",
+      "zh": "我父亲在我旁边跑，然后松开了手。"
+    },
+    {
+      "start": 588.81,
+      "end": 590.43,
+      "en": "I felt so free.",
+      "zh": "我感到无比自由。"
+    },
+    {
+      "start": 590.43,
+      "end": 592.79,
+      "en": "That's a wonderful memory.",
+      "zh": "那是段美好的回忆。"
+    },
+    {
+      "start": 592.79,
+      "end": 597.31,
+      "en": "My favorite memory is my family's first trip to the mountains.",
+      "zh": "我最喜欢的回忆是家人第一次去山里旅行。"
+    },
+    {
+      "start": 597.31,
+      "end": 599.75,
+      "en": "I saw snow for the first time.",
+      "zh": "我第一次看到了雪。"
+    },
+    {
+      "start": 599.75,
+      "end": 602.11,
+      "en": "Snow is magical.",
+      "zh": "雪真是充满魔力。"
+    },
+    {
+      "start": 602.11,
+      "end": 604.59,
+      "en": "What's your favorite holiday or a celebration?",
+      "zh": "你最喜欢哪个节日或庆典？"
+    },
+    {
+      "start": 604.59,
+      "end": 607.07,
+      "en": "My favorite holiday is Christmas.",
+      "zh": "我最喜欢的节日是圣诞节。"
+    },
+    {
+      "start": 607.07,
+      "end": 610.31,
+      "en": "I love the lights, the music, the special food,",
+      "zh": "我喜欢那些灯光、音乐和特色美食，"
+    },
+    {
+      "start": 610.31,
+      "end": 611.63,
+      "en": "and being with family.",
+      "zh": "还有和家人在一起的时光。"
+    },
+    {
+      "start": 611.63,
+      "end": 614.31,
+      "en": "My favorite holiday is Thanksgiving.",
+      "zh": "我最喜欢的节日是感恩节。"
+    },
+    {
+      "start": 614.31,
+      "end": 615.59,
+      "en": "Because of the food?",
+      "zh": "是因为食物吗？"
+    },
+    {
+      "start": 615.59,
+      "end": 619.51,
+      "en": "Yes, the turkey, the mashed potatoes, the pie,",
+      "zh": "是的，有火鸡、土豆泥、派，"
+    },
+    {
+      "start": 619.51,
+      "end": 621.63,
+      "en": "all my favorites in one meal.",
+      "zh": "我一顿就能吃遍所有最爱。"
+    },
+    {
+      "start": 621.63,
+      "end": 623.71,
+      "en": "You and food.",
+      "zh": "你真是离不开美食。"
+    },
+    {
+      "start": 623.71,
+      "end": 625.43,
+      "en": "Let's go back to food for a second.",
+      "zh": "让我们再回到食物这个话题上。"
+    },
+    {
+      "start": 625.43,
+      "end": 627.35,
+      "en": "What's your favorite fruit?",
+      "zh": "你最喜欢的水果是什么？"
+    },
+    {
+      "start": 627.35,
+      "end": 630.43,
+      "en": "My favorite fruit is the mango.",
+      "zh": "我最喜欢的水果是芒果。"
+    },
+    {
+      "start": 630.43,
+      "end": 632.97,
+      "en": "It's juicy and super sweet.",
+      "zh": "它多汁又特别甜。"
+    },
+    {
+      "start": 632.97,
+      "end": 635.23,
+      "en": "My favorite fruit is the apple.",
+      "zh": "我最喜欢的水果是苹果。"
+    },
+    {
+      "start": 635.23,
+      "end": 637.15,
+      "en": "It's crisp and refreshing.",
+      "zh": "它口感清脆，令人清爽。"
+    },
+    {
+      "start": 637.15,
+      "end": 638.83,
+      "en": "What's your favorite vegetable?",
+      "zh": "你最喜欢的蔬菜是什么？"
+    },
+    {
+      "start": 638.83,
+      "end": 641.87,
+      "en": "Hmm, I like many vegetables,",
+      "zh": "嗯，我喜欢很多蔬菜，"
+    },
+    {
+      "start": 641.87,
+      "end": 645.15,
+      "en": "but I think my favorite is corn on the cob",
+      "zh": "但我觉得我最喜欢的是"
+    },
+    {
+      "start": 645.15,
+      "end": 646.39,
+      "en": "with a little butter.",
+      "zh": "加点黄油的甜玉米棒。"
+    },
+    {
+      "start": 646.39,
+      "end": 648.03,
+      "en": "That's a good one.",
+      "zh": "这个选择不错。"
+    },
+    {
+      "start": 648.03,
+      "end": 650.59,
+      "en": "My favorite vegetable is broccoli,",
+      "zh": "我最喜欢的蔬菜是西兰花，"
+    },
+    {
+      "start": 650.59,
+      "end": 652.95,
+      "en": "especially with cheese sauce.",
+      "zh": "尤其是配芝士酱。"
+    },
+    {
+      "start": 652.95,
+      "end": 654.03,
+      "en": "Broccoli?",
+      "zh": "西兰花？"
+    },
+    {
+      "start": 654.03,
+      "end": 655.07,
+      "en": "Really?",
+      "zh": "真的吗？"
+    },
+    {
+      "start": 655.07,
+      "end": 656.99,
+      "en": "Okay, I believe you.",
+      "zh": "好吧，我相信你。"
+    },
+    {
+      "start": 656.99,
+      "end": 659.73,
+      "en": "What's your favorite thing in our apartment?",
+      "zh": "在我们公寓里，你最喜欢的是什么？"
+    },
+    {
+      "start": 659.73,
+      "end": 663.43,
+      "en": "My favorite thing is our big, soft sofa.",
+      "zh": "我最喜欢的是我们那张又大又软的沙发。"
+    },
+    {
+      "start": 663.43,
+      "end": 666.59,
+      "en": "It's perfect for reading my favorite books.",
+      "zh": "它特别适合读我最喜欢的书。"
+    },
+    {
+      "start": 666.59,
+      "end": 669.51,
+      "en": "My favorite thing is the small balcony.",
+      "zh": "我最喜欢的是那个小阳台。"
+    },
+    {
+      "start": 669.51,
+      "end": 672.39,
+      "en": "I like to sit there in the morning with my favorite coffee.",
+      "zh": "我喜欢早上坐在那里，喝着我最爱的咖啡。"
+    },
+    {
+      "start": 672.39,
+      "end": 675.11,
+      "en": "This is a long list of favorites,",
+      "zh": "这份“最爱”的清单很长，"
+    },
+    {
+      "start": 675.11,
+      "end": 677.23,
+      "en": "but it's such easy conversation.",
+      "zh": "但聊起来却如此轻松。"
+    },
+    {
+      "start": 677.23,
+      "end": 678.75,
+      "en": "It really is.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 678.75,
+      "end": 680.59,
+      "en": "Everyone try this with a friend.",
+      "zh": "大家都试着和朋友聊聊这个吧。"
+    },
+    {
+      "start": 680.59,
+      "end": 683.11,
+      "en": "Ask about their favorite food, favorite music,",
+      "zh": "问问他们最喜欢的食物、音乐，"
+    },
+    {
+      "start": 683.11,
+      "end": 684.27,
+      "en": "favorite place.",
+      "zh": "还有最喜欢的地方。"
+    },
+    {
+      "start": 684.27,
+      "end": 686.63,
+      "en": "You will talk for a long time.",
+      "zh": "你们能聊上很久。"
+    },
+    {
+      "start": 686.63,
+      "end": 689.69,
+      "en": "And you will learn so much about each other.",
+      "zh": "而且你们会彼此了解很多。"
+    },
+    {
+      "start": 689.69,
+      "end": 692.27,
+      "en": "It's the perfect, simple conversation.",
+      "zh": "这是最完美、最简单的聊天方式。"
+    },
+    {
+      "start": 692.27,
+      "end": 695.35,
+      "en": "Now let's move to our new section.",
+      "zh": "现在，我们进入新环节。"
+    },
+    {
+      "start": 695.35,
+      "end": 697.59,
+      "en": "We've talked a lot about our favorites.",
+      "zh": "我们聊了很多关于“最爱”的话题。"
+    },
+    {
+      "start": 697.59,
+      "end": 699.91,
+      "en": "Now let's get really practical.",
+      "zh": "现在让我们来点实用的。"
+    },
+    {
+      "start": 699.91,
+      "end": 701.63,
+      "en": "We're going to show you how to use this",
+      "zh": "我们将展示如何"
+    },
+    {
+      "start": 701.63,
+      "end": 703.79,
+      "en": "in many different situations.",
+      "zh": "在各种不同场合使用这些表达。"
+    },
+    {
+      "start": 703.79,
+      "end": 706.91,
+      "en": "Yes, this is the you can do it part.",
+      "zh": "没错，这是让你学以致用的一部分。"
+    },
+    {
+      "start": 706.91,
+      "end": 709.19,
+      "en": "We'll give you clear examples and sentences,",
+      "zh": "我们会给你清晰的例子和句子，"
+    },
+    {
+      "start": 709.19,
+      "end": 711.87,
+      "en": "simple, useful English you can use today.",
+      "zh": "简单、实用的英语，你今天就能用上。"
+    },
+    {
+      "start": 711.87,
+      "end": 713.43,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 713.43,
+      "end": 716.91,
+      "en": "Let's imagine the first and most common situation,",
+      "zh": "我们来想象第一个、也是最常见的情况，"
+    },
+    {
+      "start": 716.91,
+      "end": 718.39,
+      "en": "meeting someone new.",
+      "zh": "遇见新人。"
+    },
+    {
+      "start": 718.39,
+      "end": 721.03,
+      "en": "You want to make friendly conversation.",
+      "zh": "你想进行友好的交谈。"
+    },
+    {
+      "start": 721.03,
+      "end": 723.23,
+      "en": "Jack, you be the new person.",
+      "zh": "杰克，你来扮演新人。"
+    },
+    {
+      "start": 723.23,
+      "end": 724.51,
+      "en": "Okay, hello.",
+      "zh": "好的，你好。"
+    },
+    {
+      "start": 724.51,
+      "end": 726.15,
+      "en": "Hi, it's nice to meet you.",
+      "zh": "嗨，很高兴认识你。"
+    },
+    {
+      "start": 726.15,
+      "end": 727.07,
+      "en": "I'm Emma.",
+      "zh": "我是艾玛。"
+    },
+    {
+      "start": 727.07,
+      "end": 729.51,
+      "en": "So what's your favorite thing to do in this city?",
+      "zh": "那么，你在这座城市最喜欢做的事是什么？"
+    },
+    {
+      "start": 729.51,
+      "end": 731.23,
+      "en": "Oh, that's a good question.",
+      "zh": "哦，这是个很好的问题。"
+    },
+    {
+      "start": 731.23,
+      "end": 733.87,
+      "en": "My favorite thing is visiting the museum.",
+      "zh": "我最喜欢的是参观博物馆。"
+    },
+    {
+      "start": 733.87,
+      "end": 735.11,
+      "en": "It's very interesting.",
+      "zh": "非常有趣。"
+    },
+    {
+      "start": 735.11,
+      "end": 736.35,
+      "en": "Great, see?",
+      "zh": "太好了，看到了吗？"
+    },
+    {
+      "start": 736.35,
+      "end": 738.63,
+      "en": "Instead of a difficult question like,",
+      "zh": "与其问像"
+    },
+    {
+      "start": 738.63,
+      "end": 740.23,
+      "en": "what do you do for work?",
+      "zh": "你是做什么工作的？"
+    },
+    {
+      "start": 740.23,
+      "end": 741.83,
+      "en": "You ask about favorites.",
+      "zh": "这样难回答的问题，"
+    },
+    {
+      "start": 741.83,
+      "end": 743.51,
+      "en": "It's friendly and easy.",
+      "zh": "你问对方最喜欢什么。"
+    },
+    {
+      "start": 743.51,
+      "end": 745.55,
+      "en": "Right, and my answer was simple.",
+      "zh": "这样既友好又简单。"
+    },
+    {
+      "start": 745.55,
+      "end": 747.39,
+      "en": "My favorite thing is.",
+      "zh": "对，而且我的回答也很简单。"
+    },
+    {
+      "start": 747.39,
+      "end": 748.95,
+      "en": "Now, another common one,",
+      "zh": "我最喜欢的是。"
+    },
+    {
+      "start": 748.95,
+      "end": 751.87,
+      "en": "talking to a colleague or classmate during a break.",
+      "zh": "现在，另一个常见的场景，"
+    },
+    {
+      "start": 751.87,
+      "end": 752.95,
+      "en": "Perfect.",
+      "zh": "在休息时和同事或同学聊天。"
+    },
+    {
+      "start": 752.95,
+      "end": 754.15,
+      "en": "Let's set the scene.",
+      "zh": "完美。"
+    },
+    {
+      "start": 754.15,
+      "end": 756.23,
+      "en": "We're sitting in a common room.",
+      "zh": "我们坐在公共休息室里。"
+    },
+    {
+      "start": 756.23,
+      "end": 757.55,
+      "en": "I'll start.",
+      "zh": "我先开始。"
+    },
+    {
+      "start": 757.55,
+      "end": 758.95,
+      "en": "This coffee is good.",
+      "zh": "这咖啡不错。"
+    },
+    {
+      "start": 758.95,
+      "end": 760.71,
+      "en": "Do you drink a lot of coffee, Jack?",
+      "zh": "杰克，你喝很多咖啡吗？"
+    },
+    {
+      "start": 760.71,
+      "end": 763.55,
+      "en": "I do, coffee is my favorite drink in the morning.",
+      "zh": "是的，咖啡是我早上最喜欢的饮料。"
+    },
+    {
+      "start": 763.55,
+      "end": 764.75,
+      "en": "Same for me.",
+      "zh": "我也是。"
+    },
+    {
+      "start": 764.75,
+      "end": 766.67,
+      "en": "What's your favorite cafe near here?",
+      "zh": "这附近你最喜欢的咖啡馆是哪家？"
+    },
+    {
+      "start": 766.67,
+      "end": 769.11,
+      "en": "My favorite cafe is The Daily Grind.",
+      "zh": "我最喜欢的是“每日研磨”咖啡馆。"
+    },
+    {
+      "start": 769.11,
+      "end": 770.71,
+      "en": "They have the best muffins.",
+      "zh": "他们的玛芬蛋糕最好吃。"
+    },
+    {
+      "start": 770.71,
+      "end": 772.63,
+      "en": "I love that place too.",
+      "zh": "我也很喜欢那家店。"
+    },
+    {
+      "start": 772.63,
+      "end": 775.39,
+      "en": "They're blueberry muffins and my favorite.",
+      "zh": "蓝莓玛芬是我的最爱。"
+    },
+    {
+      "start": 775.39,
+      "end": 777.27,
+      "en": "Okay everyone, did you see?",
+      "zh": "好了，大家，看到了吗？"
+    },
+    {
+      "start": 777.27,
+      "end": 780.83,
+      "en": "We connected by talking about favorite cafes and food.",
+      "zh": "我们通过谈论最喜欢的咖啡馆和食物建立了联系。"
+    },
+    {
+      "start": 780.83,
+      "end": 781.87,
+      "en": "It's natural.",
+      "zh": "这很自然。"
+    },
+    {
+      "start": 781.87,
+      "end": 785.07,
+      "en": "Now let's try a longer, smoother conversation.",
+      "zh": "现在让我们尝试一段更长、更流畅的对话。"
+    },
+    {
+      "start": 785.07,
+      "end": 787.35,
+      "en": "Imagine we are friends chatting on the phone.",
+      "zh": "想象一下我们是正在通电话的朋友。"
+    },
+    {
+      "start": 787.35,
+      "end": 789.03,
+      "en": "Hi Jack, what are you doing?",
+      "zh": "嗨，杰克，你在做什么？"
+    },
+    {
+      "start": 789.03,
+      "end": 792.23,
+      "en": "Oh, hi, Emma. Not much. I'm just listening to some music.",
+      "zh": "哦，嗨，艾玛。没什么特别的。我只是在听点音乐。"
+    },
+    {
+      "start": 792.23,
+      "end": 796.03,
+      "en": "Nice. What are you listening to? What's your favorite song right now?",
+      "zh": "不错。你在听什么？你现在最喜欢的歌是哪首？"
+    },
+    {
+      "start": 796.03,
+      "end": 800.73,
+      "en": "My favorite song at the moment is Blinding Lights by The Weeknd. It has a great rhythm.",
+      "zh": "我目前最喜欢的歌是威肯的《Blinding Lights》。节奏很棒。"
+    },
+    {
+      "start": 800.73,
+      "end": 805.83,
+      "en": "I know that one. It's a good song. My favorite right now is something calmer.",
+      "zh": "我知道那首。歌不错。我现在更喜欢安静一点的。"
+    },
+    {
+      "start": 805.83,
+      "end": 809.13,
+      "en": "I really like Driver's License by Olivia Rodrigo.",
+      "zh": "我很喜欢奥利维亚·罗德里戈的《Driver's License》。"
+    },
+    {
+      "start": 809.13,
+      "end": 813.63,
+      "en": "Oh, that's a popular one. So your favorite music is usually pop, right?",
+      "zh": "哦，那首很流行。所以你的最爱通常是流行音乐，对吧？"
+    },
+    {
+      "start": 813.63,
+      "end": 818.43,
+      "en": "Yes. Pop is my favorite genre. But I like different kinds sometimes.",
+      "zh": "是的。流行音乐是我的最爱。但有时我也喜欢不同类型的。"
+    },
+    {
+      "start": 818.43,
+      "end": 820.59,
+      "en": "What's your favorite genre again?",
+      "zh": "你最喜欢的音乐类型是什么来着？"
+    },
+    {
+      "start": 820.59,
+      "end": 824.15,
+      "en": "Rock is my favorite, but I like pop too.",
+      "zh": "摇滚是我最喜欢的，但我也喜欢流行音乐。"
+    },
+    {
+      "start": 824.15,
+      "end": 827.07,
+      "en": "My favorite thing is discovering new music.",
+      "zh": "我最喜欢的事情是发掘新音乐。"
+    },
+    {
+      "start": 827.07,
+      "end": 828.47,
+      "en": "That's a great hobby.",
+      "zh": "这是个很棒的爱好。"
+    },
+    {
+      "start": 828.47,
+      "end": 830.31,
+      "en": "Okay, let's stop there.",
+      "zh": "好，我们先聊到这儿。"
+    },
+    {
+      "start": 830.31,
+      "end": 832.67,
+      "en": "That was a very natural chat.",
+      "zh": "刚才的对话非常自然。"
+    },
+    {
+      "start": 832.67,
+      "end": 836.47,
+      "en": "Now, let's give them some very short, quick exchanges.",
+      "zh": "现在，我们来做一些简短快速的对话练习。"
+    },
+    {
+      "start": 836.47,
+      "end": 838.55,
+      "en": "These are like building blocks.",
+      "zh": "这些就像积木一样。"
+    },
+    {
+      "start": 838.55,
+      "end": 842.07,
+      "en": "Block one, asking about food preferences.",
+      "zh": "第一块积木：询问饮食偏好。"
+    },
+    {
+      "start": 842.07,
+      "end": 843.39,
+      "en": "We should get dinner.",
+      "zh": "我们该吃晚饭了。"
+    },
+    {
+      "start": 843.39,
+      "end": 845.19,
+      "en": "What's your favorite type of food?",
+      "zh": "你最喜欢哪种食物？"
+    },
+    {
+      "start": 845.19,
+      "end": 847.23,
+      "en": "Italian, Chinese?",
+      "zh": "意大利菜？中国菜？"
+    },
+    {
+      "start": 847.23,
+      "end": 850.99,
+      "en": "My favorite is Italian food. I love pasta.",
+      "zh": "我最喜欢意大利菜。我爱吃意面。"
+    },
+    {
+      "start": 850.99,
+      "end": 855.71,
+      "en": "Block 2. Planning the weekend. Do you have any plans for Saturday?",
+      "zh": "第二块积木：计划周末。你周六有什么计划吗？"
+    },
+    {
+      "start": 855.71,
+      "end": 858.27,
+      "en": "What's your favorite thing to do on a day off?",
+      "zh": "你休息日最喜欢做什么？"
+    },
+    {
+      "start": 858.27,
+      "end": 862.11,
+      "en": "My favorite thing is to go hiking. Maybe we can go to the hills.",
+      "zh": "我最喜欢去徒步。也许我们可以去山里走走。"
+    },
+    {
+      "start": 862.11,
+      "end": 865.55,
+      "en": "Block 3. After watching a movie together.",
+      "zh": "第三块积木：一起看完电影后。"
+    },
+    {
+      "start": 865.55,
+      "end": 869.39,
+      "en": "So, what did you think? Who was your favorite character?",
+      "zh": "那么，你觉得怎么样？你最喜欢哪个角色？"
+    },
+    {
+      "start": 869.39,
+      "end": 873.15,
+      "en": "My favorite character was the hero. He was very brave.",
+      "zh": "我最喜欢的是男主角。他非常勇敢。"
+    },
+    {
+      "start": 873.15,
+      "end": 875.71,
+      "en": "Perfect. Short and clear.",
+      "zh": "完美。简短又清晰。"
+    },
+    {
+      "start": 875.71,
+      "end": 878.55,
+      "en": "Now let's practice the structure together.",
+      "zh": "现在我们一起练习这个句型。"
+    },
+    {
+      "start": 878.55,
+      "end": 881.75,
+      "en": "I will say the start of a sentence and you finish it, Jack.",
+      "zh": "我来说句子的开头，你来接后半句，杰克。"
+    },
+    {
+      "start": 881.75,
+      "end": 883.99,
+      "en": "Then our viewers can do it too.",
+      "zh": "然后我们的观众也可以跟着做。"
+    },
+    {
+      "start": 883.99,
+      "end": 885.31,
+      "en": "Okay, I'm ready.",
+      "zh": "好的，我准备好了。"
+    },
+    {
+      "start": 885.31,
+      "end": 888.75,
+      "en": "My favorite color is blue.",
+      "zh": "我最喜欢的颜色是蓝色。"
+    },
+    {
+      "start": 888.75,
+      "end": 891.23,
+      "en": "My favorite color is blue.",
+      "zh": "我最喜欢的颜色是蓝色。"
+    },
+    {
+      "start": 891.23,
+      "end": 892.43,
+      "en": "Your turn, everyone.",
+      "zh": "轮到你们了。"
+    },
+    {
+      "start": 892.43,
+      "end": 897.07,
+      "en": "Say it, my favorite color is good.",
+      "zh": "说：我最喜欢的颜色是……"
+    },
+    {
+      "start": 897.07,
+      "end": 900.27,
+      "en": "My favorite season is summer.",
+      "zh": "我最喜欢的季节是夏天。"
+    },
+    {
+      "start": 900.27,
+      "end": 902.47,
+      "en": "My favorite season is summer.",
+      "zh": "我最喜欢的季节是夏天。"
+    },
+    {
+      "start": 902.47,
+      "end": 903.87,
+      "en": "Now you say it.",
+      "zh": "现在你们来说。"
+    },
+    {
+      "start": 903.87,
+      "end": 905.15,
+      "en": "Let me try one.",
+      "zh": "让我来试一个。"
+    },
+    {
+      "start": 905.15,
+      "end": 908.83,
+      "en": "My favorite hobby is reading.",
+      "zh": "我最喜欢的爱好是阅读。"
+    },
+    {
+      "start": 908.83,
+      "end": 910.79,
+      "en": "My favorite hobby is reading.",
+      "zh": "我最喜欢的爱好是阅读。"
+    },
+    {
+      "start": 910.79,
+      "end": 911.99,
+      "en": "Say it with us.",
+      "zh": "跟着我们一起说。"
+    },
+    {
+      "start": 911.99,
+      "end": 916.47,
+      "en": "Now, a very important skill, asking a follow-up question.",
+      "zh": "现在，一个非常重要的技巧：提出后续问题。"
+    },
+    {
+      "start": 916.47,
+      "end": 918.59,
+      "en": "It keeps the conversation going.",
+      "zh": "这能让对话继续下去。"
+    },
+    {
+      "start": 918.59,
+      "end": 920.83,
+      "en": "Jack, tell me your favorite movie.",
+      "zh": "杰克，告诉我你最喜欢的电影。"
+    },
+    {
+      "start": 920.83,
+      "end": 923.75,
+      "en": "My favorite movie is Back to the Future.",
+      "zh": "我最喜欢的电影是《回到未来》。"
+    },
+    {
+      "start": 923.75,
+      "end": 925.59,
+      "en": "Great follow-up question.",
+      "zh": "很好的后续问题。"
+    },
+    {
+      "start": 925.59,
+      "end": 927.19,
+      "en": "Why is it your favorite?",
+      "zh": "为什么它是你最喜欢的？"
+    },
+    {
+      "start": 927.19,
+      "end": 930.07,
+      "en": "Or what do you like best about it?",
+      "zh": "或者，你最喜欢它的哪一点？"
+    },
+    {
+      "start": 930.07,
+      "end": 933.35,
+      "en": "I like it because it's funny and full of adventure.",
+      "zh": "我喜欢它，因为它既有趣又充满冒险。"
+    },
+    {
+      "start": 933.35,
+      "end": 935.72,
+      "en": "The car is my favorite part.",
+      "zh": "汽车是我最喜欢的部分。"
+    },
+    {
+      "start": 935.72,
+      "end": 938.4,
+      "en": "See, now we're talking more.",
+      "zh": "看，现在我们的对话更多了。"
+    },
+    {
+      "start": 938.4,
+      "end": 940.92,
+      "en": "Let's show one more common situation.",
+      "zh": "我们再展示一个常见的场景。"
+    },
+    {
+      "start": 940.92,
+      "end": 943.16,
+      "en": "You don't have one clear favorite.",
+      "zh": "你没有唯一明确的最爱。"
+    },
+    {
+      "start": 943.16,
+      "end": 944.36,
+      "en": "This happens a lot.",
+      "zh": "这种情况很常见。"
+    },
+    {
+      "start": 944.36,
+      "end": 945.28,
+      "en": "It's okay.",
+      "zh": "没关系。"
+    },
+    {
+      "start": 945.28,
+      "end": 948.72,
+      "en": "Yes, Emma, what's your favorite ice cream flavor?",
+      "zh": "是的，艾玛，你最喜欢的冰淇淋口味是什么？"
+    },
+    {
+      "start": 948.72,
+      "end": 950.28,
+      "en": "Oh, that's so hard.",
+      "zh": "哦，这太难选了。"
+    },
+    {
+      "start": 950.28,
+      "end": 951.92,
+      "en": "I don't have one favorite.",
+      "zh": "我没有特别偏爱的。"
+    },
+    {
+      "start": 951.92,
+      "end": 954.92,
+      "en": "I like chocolate and I like strawberry.",
+      "zh": "我喜欢巧克力味，也喜欢草莓味。"
+    },
+    {
+      "start": 954.92,
+      "end": 956.28,
+      "en": "I can't choose.",
+      "zh": "我选不出来。"
+    },
+    {
+      "start": 956.28,
+      "end": 957.88,
+      "en": "That's a perfect answer.",
+      "zh": "这是个完美的回答。"
+    },
+    {
+      "start": 957.88,
+      "end": 960.32,
+      "en": "You can say, I don't have one favorite.",
+      "zh": "你可以说，我没有特别偏爱的。"
+    },
+    {
+      "start": 960.32,
+      "end": 962.52,
+      "en": "I like both chocolate and strawberry.",
+      "zh": "巧克力和草莓我都喜欢。"
+    },
+    {
+      "start": 962.52,
+      "end": 964.88,
+      "en": "or I like too many to choose.",
+      "zh": "或者说，我喜欢的太多了，选不过来。"
+    },
+    {
+      "start": 964.88,
+      "end": 967.36,
+      "en": "Or you can say I have two favorites,",
+      "zh": "或者你可以说我有两个偏爱的，"
+    },
+    {
+      "start": 967.36,
+      "end": 969.64,
+      "en": "chocolate and vanilla, it's okay.",
+      "zh": "巧克力和香草味，这样也可以。"
+    },
+    {
+      "start": 969.64,
+      "end": 973.28,
+      "en": "Let's do one final example dialogue, combining everything.",
+      "zh": "我们来做一个最后的对话示例，把刚才的内容结合起来。"
+    },
+    {
+      "start": 973.28,
+      "end": 975.64,
+      "en": "A casual chat between friends at home.",
+      "zh": "这是朋友在家里的随意聊天。"
+    },
+    {
+      "start": 975.64,
+      "end": 978.01,
+      "en": "I'm thinking of ordering food.",
+      "zh": "我在想点些吃的。"
+    },
+    {
+      "start": 978.01,
+      "end": 980.01,
+      "en": "Do you have a favorite pizza topping?",
+      "zh": "你最喜欢的披萨配料是什么？"
+    },
+    {
+      "start": 980.01,
+      "end": 982.29,
+      "en": "My favorite is always pepperoni.",
+      "zh": "我最喜欢的永远是意大利辣香肠。"
+    },
+    {
+      "start": 982.29,
+      "end": 984.65,
+      "en": "But I also like mushrooms, what's your favorite?",
+      "zh": "不过我也喜欢蘑菇，你最喜欢什么？"
+    },
+    {
+      "start": 984.65,
+      "end": 987.69,
+      "en": "My favorite is green peppers and onions.",
+      "zh": "我最喜欢青椒和洋葱。"
+    },
+    {
+      "start": 987.69,
+      "end": 990.77,
+      "en": "So should we get one pizza with half pepperoni",
+      "zh": "那我们要不要买一个披萨，一半放意大利辣香肠，"
+    },
+    {
+      "start": 990.77,
+      "end": 992.17,
+      "en": "and half vegetables?",
+      "zh": "一半放蔬菜？"
+    },
+    {
+      "start": 992.17,
+      "end": 994.93,
+      "en": "That's my favorite way to share a pizza, perfect.",
+      "zh": "这是我最喜欢分享披萨的方式，完美。"
+    },
+    {
+      "start": 994.93,
+      "end": 997.49,
+      "en": "And while we wait, let's watch something.",
+      "zh": "在等待的时候，我们看点什么吧。"
+    },
+    {
+      "start": 997.49,
+      "end": 1000.21,
+      "en": "What's your favorite streaming service for movies?",
+      "zh": "你最喜欢用哪个流媒体平台看电影？"
+    },
+    {
+      "start": 1000.21,
+      "end": 1001.77,
+      "en": "My favorite is Netflix.",
+      "zh": "我最喜欢的是 Netflix。"
+    },
+    {
+      "start": 1001.77,
+      "end": 1003.37,
+      "en": "They have a lot of documentaries,",
+      "zh": "他们有很多纪录片，"
+    },
+    {
+      "start": 1003.37,
+      "end": 1006.01,
+      "en": "and documentaries are my favorite thing to watch.",
+      "zh": "而纪录片是我最喜欢看的东西。"
+    },
+    {
+      "start": 1006.01,
+      "end": 1006.89,
+      "en": "Oh, really?",
+      "zh": "哦，真的吗？"
+    },
+    {
+      "start": 1006.89,
+      "end": 1010.25,
+      "en": "My favorite thing on Netflix is their original series.",
+      "zh": "我在 Netflix 上最喜欢的是他们的原创剧集。"
+    },
+    {
+      "start": 1010.25,
+      "end": 1012.73,
+      "en": "We can browse and find something we both like.",
+      "zh": "我们可以浏览并找到我们都喜欢的内容。"
+    },
+    {
+      "start": 1012.73,
+      "end": 1013.85,
+      "en": "See, everyone?",
+      "zh": "看到了吗，大家？"
+    },
+    {
+      "start": 1013.85,
+      "end": 1016.49,
+      "en": "A simple conversation about favorite pizza",
+      "zh": "一段关于最喜欢的披萨"
+    },
+    {
+      "start": 1016.49,
+      "end": 1020.25,
+      "en": "and favorite TV services can make a real-life plan.",
+      "zh": "和最喜欢的电视服务的简单对话，就能促成现实生活中的计划。"
+    },
+    {
+      "start": 1020.25,
+      "end": 1021.29,
+      "en": "It's useful.",
+      "zh": "这很有用。"
+    },
+    {
+      "start": 1021.29,
+      "end": 1026.57,
+      "en": "So, to summarize this section, use what's your favorite to start conversations?",
+      "zh": "所以，总结一下这一部分，用“你最喜欢的是什么”来开启对话？"
+    },
+    {
+      "start": 1026.57,
+      "end": 1030.81,
+      "en": "Answer with my favorite is. It's a simple, powerful tool.",
+      "zh": "用“我最喜欢的是……”来回答。这是一个简单而有力的工具。"
+    },
+    {
+      "start": 1030.81,
+      "end": 1037.45,
+      "en": "Now we want you to practice. Pause the video. Ask yourself these three questions out loud.",
+      "zh": "现在我们要让你们练习。暂停视频。大声问自己这三个问题。"
+    },
+    {
+      "start": 1037.45,
+      "end": 1041.21,
+      "en": "What's your favorite room in your home? What's your favorite month?",
+      "zh": "你家里最喜欢的房间是哪个？你最喜欢的月份是哪个？"
+    },
+    {
+      "start": 1041.21,
+      "end": 1044.17,
+      "en": "What's your favorite thing about learning English?",
+      "zh": "你最喜欢学英语的哪一点？"
+    },
+    {
+      "start": 1044.17,
+      "end": 1048.17,
+      "en": "Say your answers. Practice makes perfect. Ready? Go.",
+      "zh": "说出你的答案。熟能生巧。准备好了吗？开始。"
+    },
+    {
+      "start": 1048.17,
+      "end": 1054.09,
+      "en": "Okay, Jack. For this section, let's really put ourselves in two different places.",
+      "zh": "好的，杰克。在这一部分，让我们真正把自己置身于两个不同的场景中。"
+    },
+    {
+      "start": 1054.09,
+      "end": 1059.61,
+      "en": "We'll show our viewers how favorite conversations sound in real specific situations.",
+      "zh": "我们将向观众展示，在真实的具体情境中，关于“最喜欢”的对话听起来是什么样的。"
+    },
+    {
+      "start": 1060.33,
+      "end": 1064.41,
+      "en": "Great idea. The language is the same, but the feeling is different.",
+      "zh": "好主意。语言是一样的，但感觉不同。"
+    },
+    {
+      "start": 1064.97,
+      "end": 1070.25,
+      "en": "Let's do our first scenario. We are at a housewarming party at a friend's new apartment.",
+      "zh": "我们来第一个场景。我们在一位朋友的新公寓里参加乔迁派对。"
+    },
+    {
+      "start": 1070.25,
+      "end": 1071.53,
+      "en": "We don't know many people there.",
+      "zh": "我们在那里不认识很多人。"
+    },
+    {
+      "start": 1072.09,
+      "end": 1074.73,
+      "en": "Perfect. A very common social situation.",
+      "zh": "完美。一个非常常见的社交场合。"
+    },
+    {
+      "start": 1074.73,
+      "end": 1080.73,
+      "en": "Okay, let's start. You approach me, Jack. I'm standing by the snack table.",
+      "zh": "好的，我们开始。你走向我，杰克。我正站在零食桌旁。"
+    },
+    {
+      "start": 1080.73,
+      "end": 1083.73,
+      "en": "Uh, hi there. These spring rolls look good?",
+      "zh": "呃，你好。这些春卷看起来不错？"
+    },
+    {
+      "start": 1083.73,
+      "end": 1088.73,
+      "en": "Oh, hi. Yes, they do. I just tried one. It's delicious.",
+      "zh": "哦，你好。是的，看起来不错。我刚尝了一个。很美味。"
+    },
+    {
+      "start": 1088.73,
+      "end": 1091.73,
+      "en": "Are they your favorite? Party food, I mean?",
+      "zh": "这是你最喜欢的派对食物吗？我是说派对食物。"
+    },
+    {
+      "start": 1091.73,
+      "end": 1097.73,
+      "en": "They're one of my favorites, for sure. I love finger food. It's easy to talk and eat.",
+      "zh": "它们绝对是我最喜欢的之一。我喜欢手指食物。边吃边聊很方便。"
+    },
+    {
+      "start": 1097.73,
+      "end": 1099.73,
+      "en": "What's your favorite kind of party food?",
+      "zh": "你最喜欢的派对食物是什么？"
+    },
+    {
+      "start": 1099.73,
+      "end": 1106.71,
+      "en": "My absolute favorite is mini burgers or maybe these little sausage things. It's hard to choose. I",
+      "zh": "我绝对最喜欢的是迷你汉堡，或者是这些小香肠。很难选。我"
+    },
+    {
+      "start": 1107.27,
+      "end": 1110.07,
+      "en": "Know what you mean the music is nice, too",
+      "zh": "我明白你的意思，音乐也很不错。"
+    },
+    {
+      "start": 1110.15,
+      "end": 1114.89,
+      "en": "What's your favorite kind of music for a party like this for a chill party like this?",
+      "zh": "像这样轻松的派对，你最喜欢什么类型的音乐？"
+    },
+    {
+      "start": 1114.89,
+      "end": 1120.55,
+      "en": "My favorite is some light jazz or acoustic music in the background. It's good for talking you",
+      "zh": "我最喜欢背景里放点轻爵士或原声音乐。这样很适合聊天。"
+    },
+    {
+      "start": 1120.91,
+      "end": 1127.83,
+      "en": "My favorite party music depends on the party for a big loud dance party. I love pop music",
+      "zh": "我喜欢的派对音乐取决于派对类型。对于那种大声热闹的舞会，我喜欢流行音乐。"
+    },
+    {
+      "start": 1127.83,
+      "end": 1131.97,
+      "en": "But for this, yes, something calm is my favorite.",
+      "zh": "但像今天这样，嗯，安静的音乐是我最喜欢的。"
+    },
+    {
+      "start": 1131.97,
+      "end": 1134.09,
+      "en": "So how do you know the host, Mark?",
+      "zh": "那你怎么认识主人马克的？"
+    },
+    {
+      "start": 1134.09,
+      "end": 1136.61,
+      "en": "Oh, Mark and I play football together.",
+      "zh": "哦，我和马克一起踢足球。"
+    },
+    {
+      "start": 1136.61,
+      "end": 1138.57,
+      "en": "It's my favorite way to exercise.",
+      "zh": "这是我最喜欢的锻炼方式。"
+    },
+    {
+      "start": 1138.57,
+      "end": 1140.37,
+      "en": "Do you play any sports?",
+      "zh": "你参加什么体育运动吗？"
+    },
+    {
+      "start": 1140.37,
+      "end": 1141.37,
+      "en": "Not really.",
+      "zh": "不太参加。"
+    },
+    {
+      "start": 1141.37,
+      "end": 1143.61,
+      "en": "My favorite exercise is yoga.",
+      "zh": "我最喜欢的运动是瑜伽。"
+    },
+    {
+      "start": 1143.61,
+      "end": 1145.29,
+      "en": "It's very relaxing.",
+      "zh": "非常放松。"
+    },
+    {
+      "start": 1145.29,
+      "end": 1147.69,
+      "en": "But I do like watching football sometimes.",
+      "zh": "不过我有时也喜欢看足球。"
+    },
+    {
+      "start": 1147.69,
+      "end": 1148.69,
+      "en": "Really?",
+      "zh": "真的吗？"
+    },
+    {
+      "start": 1148.69,
+      "end": 1149.85,
+      "en": "Who's your favorite team?",
+      "zh": "你最喜欢的球队是哪个？"
+    },
+    {
+      "start": 1149.85,
+      "end": 1152.97,
+      "en": "I don't have a favorite team, to be honest.",
+      "zh": "老实说，我没有特别喜欢的球队。"
+    },
+    {
+      "start": 1152.97,
+      "end": 1156.27,
+      "en": "But my favorite player to watch is Lionel Messi.",
+      "zh": "但我最喜欢的球员是里奥·梅西。"
+    },
+    {
+      "start": 1156.27,
+      "end": 1157.77,
+      "en": "He's amazing.",
+      "zh": "他太棒了。"
+    },
+    {
+      "start": 1157.77,
+      "end": 1160.77,
+      "en": "Wow, good choice. He's my favorite, too.",
+      "zh": "哇，选得好。他也是我的最爱。"
+    },
+    {
+      "start": 1160.77,
+      "end": 1164.77,
+      "en": "Okay, I'm not so shy now. This is a nice party.",
+      "zh": "好了，我现在没那么害羞了。这是个很棒的派对。"
+    },
+    {
+      "start": 1164.77,
+      "end": 1166.77,
+      "en": "What's your favorite thing about housewarming parties?",
+      "zh": "你最喜欢乔迁派对哪一点？"
+    },
+    {
+      "start": 1166.77,
+      "end": 1170.77,
+      "en": "My favorite thing is seeing how people decorate their new homes.",
+      "zh": "我最喜欢看人们如何装饰他们的新家。"
+    },
+    {
+      "start": 1170.77,
+      "end": 1173.77,
+      "en": "That gives me ideas. What's your favorite part?",
+      "zh": "这让我有了灵感。你最喜欢哪部分？"
+    },
+    {
+      "start": 1173.77,
+      "end": 1178.77,
+      "en": "My favorite part is definitely the food. And meeting new people. Like you.",
+      "zh": "我最喜欢的部分肯定是食物，还有认识新朋友。比如你。"
+    },
+    {
+      "start": 1178.77,
+      "end": 1181.77,
+      "en": "Thank you. It was nice talking to you.",
+      "zh": "谢谢。和你聊天很开心。"
+    },
+    {
+      "start": 1181.77,
+      "end": 1184.77,
+      "en": "You too. Maybe I'll see you by the mini burgers later.",
+      "zh": "你也是。也许待会儿我在迷你汉堡那儿见到你。"
+    },
+    {
+      "start": 1184.77,
+      "end": 1185.77,
+      "en": "later.",
+      "zh": "待会儿见。"
+    },
+    {
+      "start": 1185.77,
+      "end": 1186.77,
+      "en": "Probably.",
+      "zh": "很有可能。"
+    },
+    {
+      "start": 1186.77,
+      "end": 1188.73,
+      "en": "Okay, let's pause there.",
+      "zh": "好的，我们先停在这里。"
+    },
+    {
+      "start": 1188.73,
+      "end": 1189.73,
+      "en": "See everyone?",
+      "zh": "大家都看到了吗？"
+    },
+    {
+      "start": 1189.73,
+      "end": 1195.25,
+      "en": "A simple conversation about favorite food, music, and sports helped two strangers talk",
+      "zh": "一场关于最喜欢的食物、音乐和运动的简单对话，"
+    },
+    {
+      "start": 1195.25,
+      "end": 1196.81,
+      "en": "comfortably at a party.",
+      "zh": "帮助两个陌生人在聚会上轻松地交谈。"
+    },
+    {
+      "start": 1196.81,
+      "end": 1200.11,
+      "en": "Now, let's try a completely different scenario.",
+      "zh": "现在，让我们尝试一个完全不同的场景。"
+    },
+    {
+      "start": 1200.11,
+      "end": 1203.67,
+      "en": "We are coworkers on our lunch break in the office cafeteria.",
+      "zh": "我们是办公室食堂午休时的同事。"
+    },
+    {
+      "start": 1203.67,
+      "end": 1206.37,
+      "en": "We know each other, but we're not close friends.",
+      "zh": "我们彼此认识，但并不是亲密的朋友。"
+    },
+    {
+      "start": 1206.37,
+      "end": 1209.93,
+      "en": "This is great for practicing casual chat with colleagues.",
+      "zh": "这非常适合练习与同事的随意聊天。"
+    },
+    {
+      "start": 1209.93,
+      "end": 1212.45,
+      "en": "Okay, you're sitting at the table, Jack.",
+      "zh": "好的，杰克，你正坐在桌边。"
+    },
+    {
+      "start": 1212.45,
+      "end": 1216.53,
+      "en": "I walk over with my lunch tray. Mind if I join you?",
+      "zh": "我端着午餐托盘走过来。介意我加入吗？"
+    },
+    {
+      "start": 1216.53,
+      "end": 1223.27,
+      "en": "Not at all. Please, sit down. That salad looks... healthy.",
+      "zh": "完全不介意。请坐。那沙拉看起来……很健康。"
+    },
+    {
+      "start": 1223.27,
+      "end": 1227.91,
+      "en": "It is. I'm trying to eat more greens. Your pizza looks good, though.",
+      "zh": "是的。我正试着多吃蔬菜。不过你的披萨看起来不错。"
+    },
+    {
+      "start": 1227.91,
+      "end": 1231.87,
+      "en": "Pizza is my favorite lunch. I probably eat it too much. What's your favorite thing to",
+      "zh": "披萨是我最喜欢的午餐。我可能吃得太多了。你最喜欢从食堂买什么？"
+    },
+    {
+      "start": 1231.87,
+      "end": 1233.37,
+      "en": "get from the cafeteria?",
+      "zh": "其实我最喜欢的是鸡汤和三明治套餐。"
+    },
+    {
+      "start": 1233.37,
+      "end": 1239.43,
+      "en": "My favorite is actually the chicken soup and sandwich combo. It's good on a cold day,",
+      "zh": "在寒冷的日子里吃很不错，但今天不是。"
+    },
+    {
+      "start": 1239.43,
+      "end": 1240.59,
+      "en": "but not today.",
+      "zh": "那你今天过得怎么样？在忙什么有趣的事吗？"
+    },
+    {
+      "start": 1240.59,
+      "end": 1243.71,
+      "en": "So how's your day going? Working on anything interesting?",
+      "zh": "还行。我正在完成月度报告。这不是我最喜欢的任务。"
+    },
+    {
+      "start": 1243.71,
+      "end": 1248.81,
+      "en": "It's okay. I'm finishing the monthly report. It's not my favorite task.",
+      "zh": "你最喜欢哪种工作任务？"
+    },
+    {
+      "start": 1248.81,
+      "end": 1251.23,
+      "en": "What is your favorite kind of work task?",
+      "zh": "嗯。我最喜欢的大概是做演示。我喜欢和人交谈。你呢？"
+    },
+    {
+      "start": 1251.23,
+      "end": 1258.51,
+      "en": "Hmm. My favorite is probably doing presentations. I like talking to people. What about you?",
+      "zh": "你工作中最喜欢的是什么？"
+    },
+    {
+      "start": 1258.51,
+      "end": 1260.83,
+      "en": "What's your favorite part of the job?",
+      "zh": "我最喜欢的是周五的团队会议。开玩笑的。那些会议太长了。其实，我的"
+    },
+    {
+      "start": 1260.83,
+      "end": 1266.99,
+      "en": "My favorite part is the Friday team meetings. Just kidding. Those are long. Actually, my",
+      "zh": "我最喜欢的是周五的团队会议。开玩笑的，那些会议太长了。其实，我的"
+    },
+    {
+      "start": 1266.99,
+      "end": 1269.55,
+      "en": "My favorite is solving technical problems.",
+      "zh": "我最喜欢的是解决技术问题。"
+    },
+    {
+      "start": 1269.55,
+      "end": 1270.55,
+      "en": "It feels like a puzzle.",
+      "zh": "感觉就像在解谜。"
+    },
+    {
+      "start": 1270.55,
+      "end": 1272.87,
+      "en": "That's a good favorite to have.",
+      "zh": "这是个不错的爱好。"
+    },
+    {
+      "start": 1272.87,
+      "end": 1274.35,
+      "en": "Makes the day go faster.",
+      "zh": "能让时间过得更快。"
+    },
+    {
+      "start": 1274.35,
+      "end": 1277.35,
+      "en": "Hey, do you listen to music while you work?",
+      "zh": "嘿，你工作时听音乐吗？"
+    },
+    {
+      "start": 1277.35,
+      "end": 1280.23,
+      "en": "What's your favorite background music for focusing?",
+      "zh": "你专注时最喜欢听什么背景音乐？"
+    },
+    {
+      "start": 1280.23,
+      "end": 1283.63,
+      "en": "My favorite for focus is actually instrumental music.",
+      "zh": "我专注时最喜欢的是纯音乐。"
+    },
+    {
+      "start": 1283.63,
+      "end": 1284.63,
+      "en": "No words.",
+      "zh": "没有歌词的那种。"
+    },
+    {
+      "start": 1284.63,
+      "end": 1286.39,
+      "en": "Just piano or something.",
+      "zh": "就是钢琴曲之类的。"
+    },
+    {
+      "start": 1286.39,
+      "end": 1287.39,
+      "en": "What's yours?",
+      "zh": "你呢？"
+    },
+    {
+      "start": 1287.39,
+      "end": 1290.59,
+      "en": "My favorite is complete silence.",
+      "zh": "我最喜欢的是完全安静。"
+    },
+    {
+      "start": 1290.59,
+      "end": 1292.91,
+      "en": "I need quiet to concentrate.",
+      "zh": "我需要安静才能集中注意力。"
+    },
+    {
+      "start": 1292.91,
+      "end": 1295.67,
+      "en": "We are very different.",
+      "zh": "我们差别真大。"
+    },
+    {
+      "start": 1295.67,
+      "end": 1296.75,
+      "en": "We are.",
+      "zh": "是啊。"
+    },
+    {
+      "start": 1296.75,
+      "end": 1298.95,
+      "en": "So any plans for after work?",
+      "zh": "那下班后有什么计划？"
+    },
+    {
+      "start": 1298.95,
+      "end": 1300.43,
+      "en": "Doing your favorite thing?",
+      "zh": "去做你最喜欢的事？"
+    },
+    {
+      "start": 1300.43,
+      "end": 1301.83,
+      "en": "Tonight, yes.",
+      "zh": "今晚是的。"
+    },
+    {
+      "start": 1301.83,
+      "end": 1305.07,
+      "en": "My favorite yoga class is at 7pm.",
+      "zh": "我最喜欢的瑜伽课是晚上七点。"
+    },
+    {
+      "start": 1305.07,
+      "end": 1306.31,
+      "en": "What about you?",
+      "zh": "你呢？"
+    },
+    {
+      "start": 1306.31,
+      "end": 1310.59,
+      "en": "My favorite after work routine is going for a run, then playing video games.",
+      "zh": "我下班后最喜欢的是去跑步，然后玩电子游戏。"
+    },
+    {
+      "start": 1310.59,
+      "end": 1311.59,
+      "en": "That's the plan.",
+      "zh": "计划就是这样。"
+    },
+    {
+      "start": 1311.59,
+      "end": 1312.59,
+      "en": "Nice.",
+      "zh": "不错。"
+    },
+    {
+      "start": 1312.59,
+      "end": 1317.31,
+      "en": "Well, enjoy your pizza, and good luck with those technical puzzles.",
+      "zh": "好吧，好好享用你的披萨，祝那些技术难题顺利解决。"
+    },
+    {
+      "start": 1317.31,
+      "end": 1318.47,
+      "en": "Thanks.",
+      "zh": "谢谢。"
+    },
+    {
+      "start": 1318.47,
+      "end": 1320.75,
+      "en": "Enjoy your salad and the silence later.",
+      "zh": "也祝你享受你的沙拉和之后的宁静时光。"
+    },
+    {
+      "start": 1320.75,
+      "end": 1321.75,
+      "en": "I will.",
+      "zh": "我会的。"
+    },
+    {
+      "start": 1321.75,
+      "end": 1323.99,
+      "en": "Okay, let's stop there.",
+      "zh": "好的，我们先停在这里。"
+    },
+    {
+      "start": 1323.99,
+      "end": 1327.03,
+      "en": "So what did we see in these two scenarios?",
+      "zh": "那么，在这两种情境中我们看到了什么？"
+    },
+    {
+      "start": 1327.03,
+      "end": 1331.59,
+      "en": "The questions were similar, but the topics changed a little based on where we were.",
+      "zh": "问题很相似，但话题会根据我们所在的环境略有不同。"
+    },
+    {
+      "start": 1331.59,
+      "end": 1337.95,
+      "en": "At the party, we talked about favorite party food, party music, and sports, very social.",
+      "zh": "在聚会上，我们聊了最喜欢的派对食物、派对音乐和运动，非常社交化。"
+    },
+    {
+      "start": 1337.95,
+      "end": 1342.95,
+      "en": "At the office lunch, we talked about favorite lunch food, favorite work tasks, and favorite",
+      "zh": "在办公室午餐时，我们聊了最喜欢的午餐食物、最喜欢的工作任务，以及"
+    },
+    {
+      "start": 1342.95,
+      "end": 1346.75,
+      "en": "ways to focus, more about daily life and work habits.",
+      "zh": "最喜欢的专注方式，更多是关于日常生活和工作习惯。"
+    },
+    {
+      "start": 1346.75,
+      "end": 1349.07,
+      "en": "But the structure is the same.",
+      "zh": "但结构是一样的。"
+    },
+    {
+      "start": 1349.07,
+      "end": 1353.51,
+      "en": "Ask a favorite question to learn about someone and keep the conversation moving.",
+      "zh": "问一个关于“最喜欢”的问题，以了解对方并让对话继续下去。"
+    },
+    {
+      "start": 1353.51,
+      "end": 1355.07,
+      "en": "Let's do one more quick one.",
+      "zh": "我们再做一个快速的练习。"
+    },
+    {
+      "start": 1355.07,
+      "end": 1356.07,
+      "en": "Just for fun.",
+      "zh": "只是为了好玩。"
+    },
+    {
+      "start": 1356.07,
+      "end": 1357.67,
+      "en": "A very short scenario.",
+      "zh": "一个非常短的情境。"
+    },
+    {
+      "start": 1357.67,
+      "end": 1360.87,
+      "en": "We are two students waiting for a bus after class.",
+      "zh": "我们是两个下课后等公交车的学生。"
+    },
+    {
+      "start": 1360.87,
+      "end": 1362.31,
+      "en": "Hi.",
+      "zh": "嗨。"
+    },
+    {
+      "start": 1362.31,
+      "end": 1364.59,
+      "en": "This bus is always late.",
+      "zh": "这趟公交车总是迟到。"
+    },
+    {
+      "start": 1364.59,
+      "end": 1365.59,
+      "en": "I know.",
+      "zh": "我知道。"
+    },
+    {
+      "start": 1365.59,
+      "end": 1368.91,
+      "en": "It's my least favorite thing about taking the bus.",
+      "zh": "这是我最不喜欢坐公交车的地方。"
+    },
+    {
+      "start": 1368.91,
+      "end": 1371.11,
+      "en": "What's your favorite way to get to school?",
+      "zh": "你最喜欢怎么去学校？"
+    },
+    {
+      "start": 1371.11,
+      "end": 1374.55,
+      "en": "My favorite way is actually by bicycle.",
+      "zh": "我最喜欢的其实是骑自行车。"
+    },
+    {
+      "start": 1374.55,
+      "end": 1377.03,
+      "en": "It's faster than the bus, for me.",
+      "zh": "对我来说，它比公交车快。"
+    },
+    {
+      "start": 1377.03,
+      "end": 1378.03,
+      "en": "Really?",
+      "zh": "真的吗？"
+    },
+    {
+      "start": 1378.03,
+      "end": 1379.67,
+      "en": "My favorite is the subway.",
+      "zh": "我最喜欢坐地铁。"
+    },
+    {
+      "start": 1379.67,
+      "end": 1381.54,
+      "en": "It's never late.",
+      "zh": "它从不迟到。"
+    },
+    {
+      "start": 1381.54,
+      "end": 1383.82,
+      "en": "So we have a big test next week.",
+      "zh": "我们下周有个大考试。"
+    },
+    {
+      "start": 1383.82,
+      "end": 1386.18,
+      "en": "What's your favorite subject to study for?",
+      "zh": "你最喜欢复习哪门科目？"
+    },
+    {
+      "start": 1386.18,
+      "end": 1389.54,
+      "en": "My favorite is English class, obviously.",
+      "zh": "我最喜欢的是英语课，这很明显。"
+    },
+    {
+      "start": 1389.54,
+      "end": 1391.34,
+      "en": "I love languages.",
+      "zh": "我喜欢语言。"
+    },
+    {
+      "start": 1391.34,
+      "end": 1393.38,
+      "en": "What's your favorite subject?",
+      "zh": "你最喜欢的科目是什么？"
+    },
+    {
+      "start": 1393.38,
+      "end": 1394.86,
+      "en": "My favorite is history.",
+      "zh": "我最喜欢的是历史。"
+    },
+    {
+      "start": 1394.86,
+      "end": 1396.38,
+      "en": "I love the stories.",
+      "zh": "我喜欢那些故事。"
+    },
+    {
+      "start": 1396.38,
+      "end": 1398.66,
+      "en": "Oh, the bus is coming.",
+      "zh": "哦，公交车来了。"
+    },
+    {
+      "start": 1398.66,
+      "end": 1399.66,
+      "en": "Finally!",
+      "zh": "终于来了！"
+    },
+    {
+      "start": 1399.66,
+      "end": 1400.66,
+      "en": "See?",
+      "zh": "看吧。"
+    },
+    {
+      "start": 1400.66,
+      "end": 1402.86,
+      "en": "Even a two-minute wait can be a conversation.",
+      "zh": "即使是两分钟的等待，也能成为一次对话。"
+    },
+    {
+      "start": 1402.86,
+      "end": 1406.14,
+      "en": "Now viewers, imagine your own scenarios.",
+      "zh": "现在，观众朋友们，想象一下你们自己的场景。"
+    },
+    {
+      "start": 1406.14,
+      "end": 1411.5,
+      "en": "On the train, at the gym, in a shop, try to think of one favorite question",
+      "zh": "在火车上、在健身房、在商店里，试着想出一个你最喜欢问的问题"
+    },
+    {
+      "start": 1411.5,
+      "end": 1415.3,
+      "en": "you could ask, it's the easiest way to start talking.",
+      "zh": "你可以问的问题，这是开始交谈最简单的方法。"
+    },
+    {
+      "start": 1415.3,
+      "end": 1419.18,
+      "en": "And the best way to make a new friend or get to know a colleague better.",
+      "zh": "也是结交新朋友或更好地了解同事的最佳方式。"
+    },
+    {
+      "start": 1419.18,
+      "end": 1422.26,
+      "en": "Just remember, what's your favorite is your key.",
+      "zh": "只要记住，你最喜欢的是什么，就是你的关键。"
+    },
+    {
+      "start": 1422.26,
+      "end": 1426.42,
+      "en": "All right, Jack, we've used a lot of useful words today.",
+      "zh": "好了，杰克，今天我们用了很多有用的单词。"
+    },
+    {
+      "start": 1426.42,
+      "end": 1428.78,
+      "en": "Let's take a few minutes to review them together.",
+      "zh": "让我们花几分钟一起复习一下。"
+    },
+    {
+      "start": 1428.78,
+      "end": 1431.82,
+      "en": "We'll explain them simply, just like in a normal chat.",
+      "zh": "我们会像正常聊天一样简单地解释它们。"
+    },
+    {
+      "start": 1431.82,
+      "end": 1432.82,
+      "en": "Good idea.",
+      "zh": "好主意。"
+    },
+    {
+      "start": 1432.82,
+      "end": 1436.1,
+      "en": "It's helpful to hear the words again in context.",
+      "zh": "在语境中再次听到这些单词很有帮助。"
+    },
+    {
+      "start": 1436.1,
+      "end": 1438.7,
+      "en": "What's the first word, Professor Emma?",
+      "zh": "第一个单词是什么，艾玛教授？"
+    },
+    {
+      "start": 1438.7,
+      "end": 1440.22,
+      "en": "Oh, stop.",
+      "zh": "哦，别这样。"
+    },
+    {
+      "start": 1440.22,
+      "end": 1445.9,
+      "en": "Okay. The first and most important word is favorite. We said it a hundred times.",
+      "zh": "好吧。第一个也是最重要的单词是 favorite（最喜欢的）。我们说过它一百遍了。"
+    },
+    {
+      "start": 1446.54,
+      "end": 1452.38,
+      "en": "Right. Favorite. This means the one thing you like the most from a group. For example,",
+      "zh": "对。Favorite。这意味着从一组事物中你最喜欢的那一个。例如，"
+    },
+    {
+      "start": 1452.38,
+      "end": 1458.3,
+      "en": "from all the colors, blue is the one I like the most. So blue is my favorite color.",
+      "zh": "在所有颜色中，蓝色是我最喜欢的那个。所以蓝色是我最喜欢的颜色。"
+    },
+    {
+      "start": 1458.3,
+      "end": 1467.26,
+      "en": "Perfect. And remember the spelling. In American English, it's F-A-V-O-R-I-T-E. In British English,",
+      "zh": "完美。记住拼写。美式英语中，拼写是 F-A-V-O-R-I-T-E。英式英语中，"
+    },
+    {
+      "start": 1467.26,
+      "end": 1472.22,
+      "en": "It's F-A-V-O-U-R-I-T-E, but we say it the same way.",
+      "zh": "是 F-A-V-O-U-R-I-T-E，但我们发音是一样的。"
+    },
+    {
+      "start": 1472.22,
+      "end": 1473.22,
+      "en": "Favorite.",
+      "zh": "Favorite。"
+    },
+    {
+      "start": 1473.22,
+      "end": 1477.9,
+      "en": "My favorite way to remember it is it has the word hour in the British version.",
+      "zh": "我记住它的一个好方法是，英式拼写里有 hour 这个词。"
+    },
+    {
+      "start": 1477.9,
+      "end": 1479.3,
+      "en": "Very clever.",
+      "zh": "很聪明。"
+    },
+    {
+      "start": 1479.3,
+      "end": 1481.76,
+      "en": "The next word is prefer.",
+      "zh": "下一个词是 prefer。"
+    },
+    {
+      "start": 1481.76,
+      "end": 1482.76,
+      "en": "This is a verb.",
+      "zh": "这是个动词。"
+    },
+    {
+      "start": 1482.76,
+      "end": 1485.94,
+      "en": "It means to like one thing more than another thing.",
+      "zh": "意思是比起另一样东西，更喜欢这一样。"
+    },
+    {
+      "start": 1485.94,
+      "end": 1488.66,
+      "en": "It's like choosing between two options.",
+      "zh": "就像在两个选项之间做选择。"
+    },
+    {
+      "start": 1488.66,
+      "end": 1491.5,
+      "en": "So I prefer summer to winter.",
+      "zh": "所以我更喜欢夏天而不是冬天。"
+    },
+    {
+      "start": 1491.5,
+      "end": 1493.78,
+      "en": "I like summer more than winter.",
+      "zh": "我喜欢夏天胜过冬天。"
+    },
+    {
+      "start": 1493.78,
+      "end": 1494.78,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1494.78,
+      "end": 1496.9,
+      "en": "I prefer tea to coffee.",
+      "zh": "我更喜欢茶而不是咖啡。"
+    },
+    {
+      "start": 1496.9,
+      "end": 1498.74,
+      "en": "I like tea more.",
+      "zh": "我更喜欢茶。"
+    },
+    {
+      "start": 1498.74,
+      "end": 1503.5,
+      "en": "It's a very useful word because you don't always have one absolute favorite.",
+      "zh": "这是个很实用的词，因为你并不总是只有一个绝对的最爱。"
+    },
+    {
+      "start": 1503.5,
+      "end": 1506.34,
+      "en": "Sometimes you just prefer one thing over another.",
+      "zh": "有时候你只是在一样东西上更偏爱另一样。"
+    },
+    {
+      "start": 1506.34,
+      "end": 1507.34,
+      "en": "Got it.",
+      "zh": "明白了。"
+    },
+    {
+      "start": 1507.34,
+      "end": 1508.34,
+      "en": "What's the next one?",
+      "zh": "下一个是什么？"
+    },
+    {
+      "start": 1508.34,
+      "end": 1509.34,
+      "en": "Genre.",
+      "zh": "Genre。"
+    },
+    {
+      "start": 1509.34,
+      "end": 1511.74,
+      "en": "This is a French word we use in English.",
+      "zh": "这是个源自法语、我们在英语中使用的词。"
+    },
+    {
+      "start": 1511.74,
+      "end": 1516.94,
+      "en": "It means a category or type of art, like music, books or movies.",
+      "zh": "意思是艺术的一个类别或类型，比如音乐、书籍或电影。"
+    },
+    {
+      "start": 1516.94,
+      "end": 1519.9,
+      "en": "So rock is a music genre.",
+      "zh": "所以摇滚是一种音乐类型。"
+    },
+    {
+      "start": 1519.9,
+      "end": 1521.7,
+      "en": "Comedy is a movie genre.",
+      "zh": "喜剧是一种电影类型。"
+    },
+    {
+      "start": 1521.7,
+      "end": 1523.66,
+      "en": "Science fiction is a book genre.",
+      "zh": "科幻小说是一种书籍类型。"
+    },
+    {
+      "start": 1523.66,
+      "end": 1526.18,
+      "en": "My favorite genre of movie is adventure.",
+      "zh": "我最喜欢的电影类型是冒险片。"
+    },
+    {
+      "start": 1526.18,
+      "end": 1531.52,
+      "en": "Yes, it sounds fancy, but it's just a simple way to say kind or type.",
+      "zh": "是的，听起来很高级，但它只是 kind 或 type 的一种简单说法。"
+    },
+    {
+      "start": 1531.52,
+      "end": 1535.28,
+      "en": "Next, a word I used about my movie, classic.",
+      "zh": "接下来，我用来形容我电影的一个词：经典。"
+    },
+    {
+      "start": 1535.28,
+      "end": 1539.86,
+      "en": "Classic. You said the sound of music is a classic film.",
+      "zh": "经典。你说《音乐之声》是一部经典电影。"
+    },
+    {
+      "start": 1539.86,
+      "end": 1546.24,
+      "en": "Yes, a classic is something that is of very high quality and has been popular and admired",
+      "zh": "对，经典是指质量非常高，并且长期受欢迎、备受推崇"
+    },
+    {
+      "start": 1546.24,
+      "end": 1552.76,
+      "en": "for a long, long time. It's not just old, it's old and still great. A classic book,",
+      "zh": "的东西。它不只是古老，而是既古老又依然出色。经典书籍、"
+    },
+    {
+      "start": 1552.76,
+      "end": 1555.28,
+      "en": "a classic song, a classic car.",
+      "zh": "经典歌曲、经典汽车。"
+    },
+    {
+      "start": 1555.28,
+      "end": 1558.48,
+      "en": "So the Beatles music is classic rock.",
+      "zh": "所以披头士的音乐是经典摇滚。"
+    },
+    {
+      "start": 1558.48,
+      "end": 1561.44,
+      "en": "It's from long ago, but people still love it today.",
+      "zh": "它来自很久以前，但人们今天依然喜爱它。"
+    },
+    {
+      "start": 1561.44,
+      "end": 1564.96,
+      "en": "Exactly, which leads us to a great phrase,",
+      "zh": "没错，这就引出了一个很棒的短语，"
+    },
+    {
+      "start": 1564.96,
+      "end": 1567.32,
+      "en": "all-time favorite.",
+      "zh": "有史以来最爱。"
+    },
+    {
+      "start": 1567.32,
+      "end": 1568.96,
+      "en": "Oh, I like this one.",
+      "zh": "哦，我喜欢这个。"
+    },
+    {
+      "start": 1568.96,
+      "end": 1572.72,
+      "en": "All-time favorite means your number one favorite,",
+      "zh": "有史以来最爱意味着你一生中排名第一的喜好，"
+    },
+    {
+      "start": 1572.72,
+      "end": 1574.88,
+      "en": "ever in your whole life.",
+      "zh": "在你整个生命里。"
+    },
+    {
+      "start": 1574.88,
+      "end": 1576.68,
+      "en": "It's the best of the best.",
+      "zh": "它是最好的中的最好。"
+    },
+    {
+      "start": 1576.68,
+      "end": 1581.08,
+      "en": "So while pepperoni might be my favorite pizza today,",
+      "zh": "所以虽然今天我最喜欢的披萨是意大利辣香肠味的，"
+    },
+    {
+      "start": 1581.08,
+      "end": 1585.16,
+      "en": "my all-time favorite food might be my grandmother's soup.",
+      "zh": "但我有史以来最爱的食物可能是我祖母做的汤。"
+    },
+    {
+      "start": 1585.16,
+      "end": 1586.6,
+      "en": "It's special.",
+      "zh": "它很特别。"
+    },
+    {
+      "start": 1586.6,
+      "end": 1590.72,
+      "en": "My all-time favorite movie is The Sound of Music.",
+      "zh": "我有史以来最爱的电影是《音乐之声》。"
+    },
+    {
+      "start": 1590.72,
+      "end": 1595.68,
+      "en": "And my all-time favorite video game is the Legend of Zelda Ocarina of Time.",
+      "zh": "我有史以来最爱的电子游戏是《塞尔达传说：时之笛》。"
+    },
+    {
+      "start": 1595.68,
+      "end": 1598.36,
+      "en": "It's the best for me of all time.",
+      "zh": "对我来说，它是历来最好的。"
+    },
+    {
+      "start": 1598.36,
+      "end": 1600.84,
+      "en": "You're so passionate about that.",
+      "zh": "你对它真是充满热情。"
+    },
+    {
+      "start": 1600.84,
+      "end": 1603.96,
+      "en": "A similar phrase is best loved.",
+      "zh": "一个类似的短语是“最受喜爱的”。"
+    },
+    {
+      "start": 1603.96,
+      "end": 1606.0,
+      "en": "This means most loved.",
+      "zh": "这意味着最受喜爱。"
+    },
+    {
+      "start": 1606.0,
+      "end": 1608.56,
+      "en": "We use it a little less in daily speaking.",
+      "zh": "我们在日常口语中用得较少。"
+    },
+    {
+      "start": 1608.56,
+      "end": 1612.04,
+      "en": "You see it more in writing or formal descriptions.",
+      "zh": "你更多会在书面语或正式描述中看到它。"
+    },
+    {
+      "start": 1612.04,
+      "end": 1618.68,
+      "en": "Like, this is the poet's best-loved poem, or Whiskers is our best-loved pet.",
+      "zh": "比如，这是诗人最喜爱的诗，或者胡须是我们最喜爱的宠物。"
+    },
+    {
+      "start": 1618.68,
+      "end": 1619.68,
+      "en": "It's very sweet.",
+      "zh": "非常甜。"
+    },
+    {
+      "start": 1619.68,
+      "end": 1620.68,
+      "en": "It is.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 1620.68,
+      "end": 1625.52,
+      "en": "Now, another phrase we used for emphasis, of all time.",
+      "zh": "现在，我们再用一个表示强调的短语：有史以来。"
+    },
+    {
+      "start": 1625.52,
+      "end": 1629.8,
+      "en": "We add this to favorite or best to make it stronger.",
+      "zh": "我们把它加在“最爱”或“最好”后面，以加强语气。"
+    },
+    {
+      "start": 1629.8,
+      "end": 1632.56,
+      "en": "Pizza is the best food of all time.",
+      "zh": "披萨是有史以来最好的食物。"
+    },
+    {
+      "start": 1632.56,
+      "end": 1635.96,
+      "en": "Messi is the greatest footballer of all time.",
+      "zh": "梅西是有史以来最伟大的足球运动员。"
+    },
+    {
+      "start": 1635.96,
+      "end": 1639.72,
+      "en": "It means in all of history, not just my personal opinion.",
+      "zh": "它的意思是纵观整个历史，而不仅仅是我个人的看法。"
+    },
+    {
+      "start": 1639.72,
+      "end": 1640.72,
+      "en": "Right.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1640.72,
+      "end": 1644.22,
+      "en": "Now, a delicious word, delicious.",
+      "zh": "接下来是一个美味的词：delicious（美味）。"
+    },
+    {
+      "start": 1644.22,
+      "end": 1649.02,
+      "en": "Delicious is a much stronger and nicer word than good or tasty.",
+      "zh": "Delicious 比 good（好）或 tasty（好吃）语气更强、更褒义。"
+    },
+    {
+      "start": 1649.02,
+      "end": 1652.22,
+      "en": "It means extremely good to eat or drink.",
+      "zh": "它的意思是吃起来或喝起来极好。"
+    },
+    {
+      "start": 1652.22,
+      "end": 1654.22,
+      "en": "The soup was delicious.",
+      "zh": "这汤真美味。"
+    },
+    {
+      "start": 1654.22,
+      "end": 1656.32,
+      "en": "This cake is delicious.",
+      "zh": "这蛋糕真好吃。"
+    },
+    {
+      "start": 1656.32,
+      "end": 1657.92,
+      "en": "We use it for food and drink.",
+      "zh": "我们用它来形容食物和饮料。"
+    },
+    {
+      "start": 1657.92,
+      "end": 1664.32,
+      "en": "You wouldn't say a movie is delicious, unless it's a movie about food, maybe.",
+      "zh": "你不会说一部电影很美味，除非那是一部关于食物的电影，也许吧。"
+    },
+    {
+      "start": 1664.32,
+      "end": 1667.02,
+      "en": "That scene with the pizza looked delicious.",
+      "zh": "那个披萨的镜头看起来真诱人。"
+    },
+    {
+      "start": 1667.02,
+      "end": 1668.32,
+      "en": "Okay, maybe not.",
+      "zh": "好吧，也许不算。"
+    },
+    {
+      "start": 1668.32,
+      "end": 1670.02,
+      "en": "Next word, timeless.",
+      "zh": "下一个词：timeless（永恒的）。"
+    },
+    {
+      "start": 1670.02,
+      "end": 1672.18,
+      "en": "I used this for the Beatles music.",
+      "zh": "我用这个词来形容披头士的音乐。"
+    },
+    {
+      "start": 1672.18,
+      "end": 1673.74,
+      "en": "Timeless.",
+      "zh": "永恒的。"
+    },
+    {
+      "start": 1673.74,
+      "end": 1679.32,
+      "en": "If something is timeless, it is not affected by changes in fashion or society.",
+      "zh": "如果某物是永恒的，它就不会受时尚或社会变化的影响。"
+    },
+    {
+      "start": 1679.32,
+      "end": 1685.5,
+      "en": "It seems perfect and relevant in any time period, the past, now, and the future.",
+      "zh": "它在任何时期——过去、现在和未来——都显得完美且贴切。"
+    },
+    {
+      "start": 1685.5,
+      "end": 1691.22,
+      "en": "So a timeless piece of music, a timeless design, a timeless story.",
+      "zh": "所以有永恒的音乐、永恒的设计、永恒的故事。"
+    },
+    {
+      "start": 1691.22,
+      "end": 1695.94,
+      "en": "It's like a classic, but it feels like it exists outside of time.",
+      "zh": "它就像经典之作，但感觉仿佛存在于时间之外。"
+    },
+    {
+      "start": 1695.94,
+      "end": 1697.54,
+      "en": "Beautifully explained.",
+      "zh": "解释得很精彩。"
+    },
+    {
+      "start": 1697.54,
+      "end": 1701.74,
+      "en": "Finally, a very useful informal phrase, go-to.",
+      "zh": "最后，一个非常实用的非正式短语：go-to。"
+    },
+    {
+      "start": 1701.74,
+      "end": 1702.86,
+      "en": "Go-to.",
+      "zh": "Go-to。"
+    },
+    {
+      "start": 1702.86,
+      "end": 1704.98,
+      "en": "This is a modern casual word.",
+      "zh": "这是一个现代口语词。"
+    },
+    {
+      "start": 1704.98,
+      "end": 1707.94,
+      "en": "Your go-to thing is the one you choose by default",
+      "zh": "你的首选是你默认选择的东西"
+    },
+    {
+      "start": 1707.94,
+      "end": 1710.1,
+      "en": "because it's reliable and you like it.",
+      "zh": "因为它可靠且你喜欢它。"
+    },
+    {
+      "start": 1710.1,
+      "end": 1712.18,
+      "en": "It's like a practical favorite.",
+      "zh": "它就像是一个实用的最爱。"
+    },
+    {
+      "start": 1712.18,
+      "end": 1715.44,
+      "en": "So my go-to drink at a cafe is a latte.",
+      "zh": "所以我在咖啡馆的 go-to 饮品是拿铁。"
+    },
+    {
+      "start": 1715.44,
+      "end": 1718.84,
+      "en": "When I'm sad, my go-to movie is a comedy.",
+      "zh": "当我难过时，我的 go-to 电影是喜剧。"
+    },
+    {
+      "start": 1718.84,
+      "end": 1720.9,
+      "en": "What's your go-to snack, Jack?",
+      "zh": "Jack，你的 go-to 零食是什么？"
+    },
+    {
+      "start": 1720.9,
+      "end": 1723.66,
+      "en": "My go-to snack is definitely potato chips.",
+      "zh": "我的 go-to 零食绝对是薯片。"
+    },
+    {
+      "start": 1723.66,
+      "end": 1725.81,
+      "en": "It's my automatic choice.",
+      "zh": "这是我的自动选择。"
+    },
+    {
+      "start": 1725.81,
+      "end": 1727.29,
+      "en": "Let's do a quick recap.",
+      "zh": "我们来快速回顾一下。"
+    },
+    {
+      "start": 1727.29,
+      "end": 1728.97,
+      "en": "Just talking naturally.",
+      "zh": "只是自然地聊天。"
+    },
+    {
+      "start": 1728.97,
+      "end": 1731.97,
+      "en": "Jack, ask me a question using one of the words.",
+      "zh": "Jack，用其中一个词问我一个问题。"
+    },
+    {
+      "start": 1731.97,
+      "end": 1732.97,
+      "en": "Okay.",
+      "zh": "好的。"
+    },
+    {
+      "start": 1732.97,
+      "end": 1736.69,
+      "en": "Emma, what's your go-to way to relax on a stressful day?",
+      "zh": "Emma，在压力大的日子里，你的 go-to 放松方式是什么？"
+    },
+    {
+      "start": 1736.69,
+      "end": 1740.41,
+      "en": "My go-to method is to make a cup of my favorite green tea",
+      "zh": "我的 go-to 方法是泡一杯我最爱的绿茶"
+    },
+    {
+      "start": 1740.41,
+      "end": 1743.17,
+      "en": "and listen to some timeless classical music.",
+      "zh": "然后听一些永恒的经典音乐。"
+    },
+    {
+      "start": 1743.17,
+      "end": 1745.13,
+      "en": "I prefer that to watching TV.",
+      "zh": "我更喜欢这样而不是看电视。"
+    },
+    {
+      "start": 1745.13,
+      "end": 1745.97,
+      "en": "Nice.",
+      "zh": "不错。"
+    },
+    {
+      "start": 1745.97,
+      "end": 1747.45,
+      "en": "Use three words.",
+      "zh": "用三个词。"
+    },
+    {
+      "start": 1747.45,
+      "end": 1748.45,
+      "en": "My turn.",
+      "zh": "轮到我了。"
+    },
+    {
+      "start": 1748.45,
+      "end": 1752.29,
+      "en": "What's a classic book that is also your all-time favorite?",
+      "zh": "哪本经典书籍也是你一直以来的最爱？"
+    },
+    {
+      "start": 1752.29,
+      "end": 1755.13,
+      "en": "Pride and Prejudice is a classic novel,",
+      "zh": "《傲慢与偏见》是一部经典小说，"
+    },
+    {
+      "start": 1755.13,
+      "end": 1757.21,
+      "en": "and it's one of my all-time favorites.",
+      "zh": "也是我一直以来的最爱之一。"
+    },
+    {
+      "start": 1757.21,
+      "end": 1759.91,
+      "en": "The writing is just delicious.",
+      "zh": "这文字写得真诱人。"
+    },
+    {
+      "start": 1759.91,
+      "end": 1761.29,
+      "en": "Delicious writing.",
+      "zh": "诱人的文字。"
+    },
+    {
+      "start": 1761.29,
+      "end": 1762.21,
+      "en": "I like that.",
+      "zh": "我喜欢这个说法。"
+    },
+    {
+      "start": 1762.21,
+      "end": 1764.53,
+      "en": "See, everyone, these words are tools.",
+      "zh": "大家看，这些词都是工具。"
+    },
+    {
+      "start": 1764.53,
+      "end": 1766.09,
+      "en": "Use them to make your descriptions",
+      "zh": "用它们让你的描述"
+    },
+    {
+      "start": 1766.09,
+      "end": 1767.93,
+      "en": "more interesting and clear.",
+      "zh": "更有趣、更清晰。"
+    },
+    {
+      "start": 1767.93,
+      "end": 1769.05,
+      "en": "Absolutely.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1769.05,
+      "end": 1774.05,
+      "en": "So our words were favorite, prefer, genre, classic,",
+      "zh": "所以，我们的词汇有favorite（最爱）、prefer（更喜欢）、genre（类型）、classic（经典）、"
+    },
+    {
+      "start": 1775.69,
+      "end": 1780.33,
+      "en": "all-time favorite, best loved, of all time,",
+      "zh": "all-time favorite（史上最爱）、best loved（最受喜爱）、of all time（有史以来）、"
+    },
+    {
+      "start": 1780.33,
+      "end": 1784.11,
+      "en": "delicious, timeless, and go-to.",
+      "zh": "delicious（诱人）、timeless（永恒）和go-to（首选）。"
+    },
+    {
+      "start": 1784.11,
+      "end": 1786.07,
+      "en": "Try to use one of these words today.",
+      "zh": "今天试着用上其中一个词吧。"
+    },
+    {
+      "start": 1786.07,
+      "end": 1789.99,
+      "en": "Maybe tell us in the comments, my go-to breakfast is.",
+      "zh": "也许可以在评论区告诉我们，你的首选早餐是什么。"
+    },
+    {
+      "start": 1789.99,
+      "end": 1792.79,
+      "en": "Perfect, vocabulary review complete.",
+      "zh": "完美，词汇复习完成。"
+    },
+    {
+      "start": 1794.07,
+      "end": 1797.11,
+      "en": "Wow, Jack, that was a lot of talking,",
+      "zh": "哇，杰克，你说了好多，"
+    },
+    {
+      "start": 1797.11,
+      "end": 1798.87,
+      "en": "but it was so much fun.",
+      "zh": "但真的很有趣。"
+    },
+    {
+      "start": 1798.87,
+      "end": 1800.31,
+      "en": "It really was.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 1800.31,
+      "end": 1802.39,
+      "en": "I feel like I know you even better now,",
+      "zh": "我觉得现在更了解你了，"
+    },
+    {
+      "start": 1802.39,
+      "end": 1804.43,
+      "en": "and we've been together for years.",
+      "zh": "尽管我们已经认识多年了。"
+    },
+    {
+      "start": 1804.43,
+      "end": 1808.55,
+      "en": "Favorite pizza, favorite season, favorite way to relax.",
+      "zh": "最爱的披萨、最爱的季节、最爱的放松方式。"
+    },
+    {
+      "start": 1808.55,
+      "end": 1810.95,
+      "en": "I know, but more importantly,",
+      "zh": "我知道，但更重要的是，"
+    },
+    {
+      "start": 1810.95,
+      "end": 1813.83,
+      "en": "I hope our friends watching feel more confident.",
+      "zh": "我希望观看的学员们能更自信。"
+    },
+    {
+      "start": 1813.83,
+      "end": 1815.99,
+      "en": "Let's take a moment to wrap everything up.",
+      "zh": "让我们花点时间总结一下。"
+    },
+    {
+      "start": 1815.99,
+      "end": 1818.83,
+      "en": "What was the big goal of today's lesson?",
+      "zh": "今天课程的主要目标是什么？"
+    },
+    {
+      "start": 1818.83,
+      "end": 1823.19,
+      "en": "The big goal was simple, to learn how to talk about the things you love the most.",
+      "zh": "主要目标很简单，就是学习如何谈论你最喜爱的东西。"
+    },
+    {
+      "start": 1823.19,
+      "end": 1824.19,
+      "en": "Your favorites.",
+      "zh": "你的最爱。"
+    },
+    {
+      "start": 1824.19,
+      "end": 1827.99,
+      "en": "It's one of the first and best conversations you can have in English.",
+      "zh": "这是你能在英语中进行的最早、也最好的对话之一。"
+    },
+    {
+      "start": 1827.99,
+      "end": 1828.99,
+      "en": "Absolutely.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1828.99,
+      "end": 1831.67,
+      "en": "We started with the most important question.",
+      "zh": "我们从最重要的问题开始。"
+    },
+    {
+      "start": 1831.67,
+      "end": 1833.11,
+      "en": "What's your favorite?",
+      "zh": "你最喜欢的是什么？"
+    },
+    {
+      "start": 1833.11,
+      "end": 1836.23,
+      "en": "Can we say that one more time, together with everyone?",
+      "zh": "我们能再一起说一遍吗？"
+    },
+    {
+      "start": 1836.23,
+      "end": 1838.19,
+      "en": "What's your favorite?",
+      "zh": "你最喜欢的是什么？"
+    },
+    {
+      "start": 1838.19,
+      "end": 1844.91,
+      "en": "And the two best ways to answer my favorite is or I like blank, best.",
+      "zh": "回答“你最喜欢的是什么”的两种最佳方式是：I like... best（我最喜欢……）或 My favorite is...（我最喜欢的是……）。"
+    },
+    {
+      "start": 1844.91,
+      "end": 1845.91,
+      "en": "Perfect.",
+      "zh": "完美。"
+    },
+    {
+      "start": 1845.91,
+      "end": 1848.31,
+      "en": "Then we practiced and practiced.",
+      "zh": "然后我们反复练习。"
+    },
+    {
+      "start": 1848.31,
+      "end": 1853.55,
+      "en": "We had our long main chat where we asked each other about everything, from food, to movies,",
+      "zh": "我们进行了主要的长对话，互相询问各种事情，从食物、电影，"
+    },
+    {
+      "start": 1853.55,
+      "end": 1854.55,
+      "en": "to memories.",
+      "zh": "到回忆。"
+    },
+    {
+      "start": 1854.55,
+      "end": 1855.55,
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "start": 1855.55,
+      "end": 1858.15,
+      "en": "We learned that you can ask about almost anything.",
+      "zh": "我们了解到，你几乎可以问任何事情。"
+    },
+    {
+      "start": 1858.15,
+      "end": 1859.43,
+      "en": "What's your favorite book?",
+      "zh": "你最喜欢的书是什么？"
+    },
+    {
+      "start": 1859.43,
+      "end": 1860.87,
+      "en": "What's your favorite sound?",
+      "zh": "你最喜欢的声音是什么？"
+    },
+    {
+      "start": 1860.87,
+      "end": 1862.99,
+      "en": "What's your favorite place to think?",
+      "zh": "你最喜欢在哪里思考？"
+    },
+    {
+      "start": 1862.99,
+      "end": 1868.15,
+      "en": "Then in our Practical Examples section, we showed how to use this in real situations,",
+      "zh": "然后在“实用例句”部分，我们展示了如何在真实情境中使用这个句型，"
+    },
+    {
+      "start": 1868.15,
+      "end": 1872.51,
+      "en": "meeting someone new, talking to a colleague, making plans with a friend.",
+      "zh": "比如结识新朋友、与同事交谈、与朋友商量计划。"
+    },
+    {
+      "start": 1872.51,
+      "end": 1875.71,
+      "en": "We saw it's a tool for connecting with people.",
+      "zh": "我们看到，这是一个与人建立联系的工具。"
+    },
+    {
+      "start": 1875.71,
+      "end": 1881.43,
+      "en": "we acted out different scenarios, at a party, at work during lunch, waiting for a bus.",
+      "zh": "我们演绎了不同的场景，比如在派对上、午餐时在工作场所、等公交车时。"
+    },
+    {
+      "start": 1881.43,
+      "end": 1885.59,
+      "en": "The words are the same, but the topics change a little depending on where you are.",
+      "zh": "句子是一样的，但话题会根据你所在的地方略有不同。"
+    },
+    {
+      "start": 1885.59,
+      "end": 1890.63,
+      "en": "Then we reviewed some wonderful vocabulary that makes our descriptions richer, words",
+      "zh": "然后我们复习了一些很棒的词汇，让描述更丰富，比如"
+    },
+    {
+      "start": 1890.63,
+      "end": 1895.67,
+      "en": "like prefer, classic, delicious, and go-to.",
+      "zh": "prefer（偏爱）、classic（经典的）、delicious（美味的）和 go-to（首选）。"
+    },
+    {
+      "start": 1895.67,
+      "end": 1901.95,
+      "en": "So now you have the basic question, many example answers, ideas for different situations,",
+      "zh": "现在你有了基本问题、许多例句、不同情境的想法，"
+    },
+    {
+      "start": 1901.95,
+      "end": 1903.75,
+      "en": "and some great extra words.",
+      "zh": "以及一些很棒的额外词汇。"
+    },
+    {
+      "start": 1903.75,
+      "end": 1905.19,
+      "en": "You are ready!",
+      "zh": "你准备好了吗！"
+    },
+    {
+      "start": 1905.19,
+      "end": 1909.75,
+      "en": "But learning a language is about more than just watching, it's about doing.",
+      "zh": "但学习语言不仅仅是看，更在于做。"
+    },
+    {
+      "start": 1909.75,
+      "end": 1912.15,
+      "en": "So your homework is very simple.",
+      "zh": "所以你的作业非常简单。"
+    },
+    {
+      "start": 1912.15,
+      "end": 1917.39,
+      "en": "Today, or this week, ask one person one favorite question.",
+      "zh": "今天，或者这周内，问一个人你最喜欢的问题。"
+    },
+    {
+      "start": 1917.39,
+      "end": 1922.75,
+      "en": "It can be a friend, a family member, a classmate, or even write it in our comments.",
+      "zh": "可以是朋友、家人、同学，甚至可以在我们的评论区留言。"
+    },
+    {
+      "start": 1922.75,
+      "end": 1926.99,
+      "en": "Yes, speaking of comments, it's time for our question of the day.",
+      "zh": "是的，说到评论区，是时候进行我们的每日问答环节了。"
+    },
+    {
+      "start": 1926.99,
+      "end": 1929.39,
+      "en": "This is our favorite part of wrapping up.",
+      "zh": "这是我们收尾时最喜欢的部分。"
+    },
+    {
+      "start": 1929.39,
+      "end": 1933.11,
+      "en": "Today's question is connected to our vocabulary review.",
+      "zh": "今天的问题与我们的词汇复习有关。"
+    },
+    {
+      "start": 1933.11,
+      "end": 1938.27,
+      "en": "We want to know what is your favorite English word and why do you like it?",
+      "zh": "我们想知道你最喜欢的英语单词是什么，以及你为什么喜欢它？"
+    },
+    {
+      "start": 1938.27,
+      "end": 1944.03,
+      "en": "It could be because it sounds beautiful, like bubble or sunshine, or because it feels fun",
+      "zh": "可能是因为它的发音很美，比如 bubble（泡泡）或 sunshine（阳光），或者因为它读起来很有趣，"
+    },
+    {
+      "start": 1944.03,
+      "end": 1950.11,
+      "en": "to say, like hippopotamus, or because it has a happy meaning, like friend or home.",
+      "zh": "比如 hippopotamus（河马），或者因为它有快乐的含义，比如 friend（朋友）或 home（家）。"
+    },
+    {
+      "start": 1950.11,
+      "end": 1953.19,
+      "en": "My favorite word might be cozy.",
+      "zh": "我最喜欢的单词可能是 cozy（舒适）。"
+    },
+    {
+      "start": 1953.19,
+      "end": 1957.07,
+      "en": "It sounds warm and comfortable, just like its meaning.",
+      "zh": "它听起来温暖而舒适，就像它的含义一样。"
+    },
+    {
+      "start": 1957.07,
+      "end": 1958.95,
+      "en": "Mine might be adventure.",
+      "zh": "我可能会选 adventure（冒险）。"
+    },
+    {
+      "start": 1958.95,
+      "end": 1961.87,
+      "en": "It sounds exciting and full of possibilities.",
+      "zh": "它听起来充满刺激和无限可能。"
+    },
+    {
+      "start": 1961.87,
+      "end": 1963.31,
+      "en": "Now tell us yours.",
+      "zh": "现在告诉我们你最喜欢的单词。"
+    },
+    {
+      "start": 1963.31,
+      "end": 1965.15,
+      "en": "Write it in the comments section below.",
+      "zh": "把它写在下面的评论区里。"
+    },
+    {
+      "start": 1965.15,
+      "end": 1969.53,
+      "en": "We read every single one, and it's our favorite way to learn about you.",
+      "zh": "我们会阅读每一条留言，这也是我们了解你们最喜欢的方式。"
+    },
+    {
+      "start": 1969.53,
+      "end": 1972.31,
+      "en": "Before we go, a huge thank you.",
+      "zh": "在结束之前，我们要致以巨大的感谢。"
+    },
+    {
+      "start": 1972.31,
+      "end": 1976.23,
+      "en": "Thank you for spending your valuable time with us today, practicing your English.",
+      "zh": "感谢你今天抽出宝贵的时间与我们一起练习英语。"
+    },
+    {
+      "start": 1976.23,
+      "end": 1978.27,
+      "en": "It means the world to us.",
+      "zh": "这对我们意义重大。"
+    },
+    {
+      "start": 1978.27,
+      "end": 1979.69,
+      "en": "Seriously, thank you.",
+      "zh": "说真的，谢谢。"
+    },
+    {
+      "start": 1979.69,
+      "end": 1983.71,
+      "en": "If you enjoyed this lesson and found it helpful, please do us a big favor.",
+      "zh": "如果你喜欢这节课并觉得它有帮助，请帮我们一个大忙。"
+    },
+    {
+      "start": 1983.71,
+      "end": 1985.23,
+      "en": "Give this video a thumbs up.",
+      "zh": "给这个视频点个赞。"
+    },
+    {
+      "start": 1985.23,
+      "end": 1987.99,
+      "en": "It helps other learners find us.",
+      "zh": "这能帮助其他学习者找到我们。"
+    },
+    {
+      "start": 1987.99,
+      "end": 1992.89,
+      "en": "And if you haven't already, hit that subscribe button and ring the notification bell.",
+      "zh": "如果你还没有订阅，请点击订阅按钮并打开通知铃铛。"
+    },
+    {
+      "start": 1992.89,
+      "end": 1995.09,
+      "en": "That way, you won't miss our next chat.",
+      "zh": "这样你就不会错过我们的下一次聊天。"
+    },
+    {
+      "start": 1995.09,
+      "end": 1999.33,
+      "en": "We make new videos every week to help you on your English journey.",
+      "zh": "我们每周都会制作新视频，帮助你在英语学习之旅上进步。"
+    },
+    {
+      "start": 1999.33,
+      "end": 2001.33,
+      "en": "What should we talk about next time?",
+      "zh": "下次我们应该聊些什么呢？"
+    },
+    {
+      "start": 2001.33,
+      "end": 2005.21,
+      "en": "Let us know in the comments what your favorite conversation topic is.",
+      "zh": "在评论区告诉我们你最喜欢的对话话题是什么。"
+    },
+    {
+      "start": 2005.21,
+      "end": 2010.41,
+      "en": "Asking for directions, talking about your family, describing your city, you tell us.",
+      "zh": "问路、谈论你的家人、描述你的城市，你来决定。"
+    },
+    {
+      "start": 2010.41,
+      "end": 2013.09,
+      "en": "From the bottom of our hearts, thank you.",
+      "zh": "衷心感谢你们。"
+    },
+    {
+      "start": 2013.09,
+      "end": 2019.49,
+      "en": "Keep practicing, be brave, and remember that every conversation is a step forward.",
+      "zh": "坚持练习，勇敢一点，记住每一次对话都是向前迈进的一步。"
+    },
+    {
+      "start": 2019.49,
+      "end": 2020.93,
+      "en": "You're doing great.",
+      "zh": "你做得很好。"
+    },
+    {
+      "start": 2020.93,
+      "end": 2022.41,
+      "en": "We believe in you.",
+      "zh": "我们相信你。"
+    },
+    {
+      "start": 2022.41,
+      "end": 2024.37,
+      "en": "So until next time, bye for now.",
+      "zh": "那么，下次再见，暂时告别。"
+    }
+  ],
+  "expressions": [
+    {
+      "sentence": 18,
+      "en": "Oh, what did you have?",
+      "zh": "哦，你吃了什么？",
+      "usage": "对对方提到的事物表示好奇，追问细节",
+      "id": 1
+    },
+    {
+      "sentence": 20,
+      "en": "They are my favorite breakfast.",
+      "zh": "那是我最喜欢的早餐。",
+      "usage": "表达个人偏好，使用 favorite 句型",
+      "id": 2
+    },
+    {
+      "sentence": 25,
+      "en": "Let me guess, is it chips?",
+      "zh": "让我猜猜，是薯片吗？",
+      "usage": "在聊天中猜测对方想法，增加互动趣味",
+      "id": 3
+    },
+    {
+      "sentence": 48,
+      "en": "Food, what is your absolute number one favorite food?",
+      "zh": "食物方面，你绝对最喜欢的食物是什么？",
+      "usage": "具体询问某类别中‘最’喜欢的东西，强调语气",
+      "id": 4
+    },
+    {
+      "sentence": 67,
+      "en": "It's okay to have more than one favorite.",
+      "zh": "拥有不止一个喜好是可以的。",
+      "usage": "安慰或表示理解，消除选择困难",
+      "id": 5
+    },
+    {
+      "sentence": 87,
+      "en": "In the morning, my favorite drink is definitely coffee.",
+      "zh": "早上，我最喜欢的饮料绝对是咖啡。",
+      "usage": "明确表达特定时间段的偏好，使用 definitely 加强语气",
+      "id": 6
+    },
+    {
+      "sentence": 107,
+      "en": "The weather is perfect, not too hot, not too cold.",
+      "zh": "天气完美，不太热，也不太冷。",
+      "usage": "描述天气状况，使用 not too... not too... 结构",
+      "id": 7
+    },
+    {
+      "sentence": 146,
+      "en": "I love to get lost in a good book.",
+      "zh": "我喜欢沉浸在好书中。",
+      "usage": "表达热爱某事，get lost in 表示全神贯注",
+      "id": 8
+    },
+    {
+      "sentence": 185,
+      "en": "Because the weekend is coming, there's a feeling of excitement.",
+      "zh": "因为周末就要来了，有一种兴奋感。",
+      "usage": "解释原因，描述心理感受",
+      "id": 9
+    },
+    {
+      "sentence": 362,
+      "en": "Do you have a favorite pizza topping?",
+      "zh": "你最喜欢的披萨配料是什么？",
+      "usage": "询问对方对特定事物的偏好",
+      "id": 10
+    },
+    {
+      "sentence": 376,
+      "en": "We can browse and find something we both like.",
+      "zh": "我们可以浏览一下，找点我们都喜欢的东西。",
+      "usage": "提出共同活动的建议",
+      "id": 11
+    },
+    {
+      "sentence": 397,
+      "en": "They're one of my favorites, for sure. I love finger food. It's easy to talk and eat.",
+      "zh": "它们绝对是我最喜欢的之一。我喜欢手指食物，边吃边聊很方便。",
+      "usage": "表达强烈喜好并解释原因",
+      "id": 12
+    },
+    {
+      "sentence": 421,
+      "en": "My favorite thing is seeing how people decorate their new homes.",
+      "zh": "我最喜欢的是看人们如何装饰他们的新家。",
+      "usage": "描述喜欢做某事或喜欢某事物的原因",
+      "id": 13
+    },
+    {
+      "sentence": 446,
+      "en": "What is your favorite kind of work task?",
+      "zh": "你最喜欢哪种工作任务？",
+      "usage": "在工作场合询问同事的偏好",
+      "id": 14
+    },
+    {
+      "sentence": 455,
+      "en": "What's your favorite background music for focusing?",
+      "zh": "你专注工作时最喜欢听什么背景音乐？",
+      "usage": "询问关于习惯或偏好的细节",
+      "id": 15
+    },
+    {
+      "sentence": 469,
+      "en": "My favorite after work routine is going for a run, then playing video games.",
+      "zh": "我下班后最喜欢的 routine 是去跑步，然后玩电子游戏。",
+      "usage": "描述日常生活中的习惯和偏好",
+      "id": 16
+    },
+    {
+      "sentence": 493,
+      "en": "My favorite way is actually by bicycle.",
+      "zh": "我上学最喜欢的方式其实是骑自行车。",
+      "usage": "回答关于交通或方式的问题",
+      "id": 17
+    },
+    {
+      "sentence": 513,
+      "en": "Just remember, what's your favorite is your key.",
+      "zh": "只要记住，\"你最喜欢什么\"就是你的关键钥匙。",
+      "usage": "总结对话技巧或核心观点",
+      "id": 18
+    }
+  ]
+}

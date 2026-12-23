@@ -1,0 +1,2981 @@
+{
+  "episode": 39,
+  "title": "How To Talk About Your Week In English",
+  "audio": "audio/ep39.m4a",
+  "sentences": [
+    {
+      "start": 0.56,
+      "end": 3.76,
+      "en": "Hello, and welcome back to Daily English Talk.",
+      "zh": "大家好，欢迎回到《每日英语对话》。"
+    },
+    {
+      "start": 3.76,
+      "end": 8.63,
+      "en": "Hi, everyone. We are so happy you are here with us today.",
+      "zh": "大家好。今天你们能来，我们非常高兴。"
+    },
+    {
+      "start": 8.63,
+      "end": 14.34,
+      "en": "I'm Emma.",
+      "zh": "我是艾玛。"
+    },
+    {
+      "start": 14.34,
+      "end": 20.34,
+      "en": "And I'm Jack. If you're new here, we make videos to help you practice English in a fun, easy way.",
+      "zh": "我是杰克。如果你是新来的，我们的视频旨在用有趣、简单的方式帮你练习英语。"
+    },
+    {
+      "start": 20.34,
+      "end": 23.54,
+      "en": "Please give us a like and subscribe for more videos like this one.",
+      "zh": "请给我们点赞并订阅，获取更多此类视频。"
+    },
+    {
+      "start": 23.54,
+      "end": 28.74,
+      "en": "Today, we are going to learn a super useful thing. How to talk about your week.",
+      "zh": "今天，我们要学一个非常实用的内容：如何谈论你的一周。"
+    },
+    {
+      "start": 28.74,
+      "end": 35.64,
+      "en": "Yes. We'll start with a little warm-up chat, then we'll have a long, natural conversation about our weeks.",
+      "zh": "没错。我们先进行一段简短的热身聊天，然后会有一段关于各自一周的长对话。"
+    },
+    {
+      "start": 35.64,
+      "end": 39.64,
+      "en": "After that, we'll give you some practical example sentences you can use.",
+      "zh": "之后，我们会提供一些你可以使用的实用例句。"
+    },
+    {
+      "start": 39.64,
+      "end": 44.64,
+      "en": "Then we'll practice a short conversation in a different situation, like at work.",
+      "zh": "然后，我们将在不同的场景（比如工作场合）练习一段简短对话。"
+    },
+    {
+      "start": 44.64,
+      "end": 47.64,
+      "en": "We'll also review some key words together.",
+      "zh": "我们还会一起复习一些关键词。"
+    },
+    {
+      "start": 47.64,
+      "end": 51.64,
+      "en": "And finally, we'll wrap it all up. Ready? Let's go!",
+      "zh": "最后，我们会做个总结。准备好了吗？开始吧！"
+    },
+    {
+      "start": 51.64,
+      "end": 54.64,
+      "en": "So, Jack, how are you today?",
+      "zh": "那么，杰克，你今天怎么样？"
+    },
+    {
+      "start": 54.64,
+      "end": 59.64,
+      "en": "I'm great, thanks. A little tired, but good. How about you?",
+      "zh": "我很好，谢谢。有点累，但状态不错。你呢？"
+    },
+    {
+      "start": 59.64,
+      "end": 63.64,
+      "en": "I'm really good. It's Friday. I love Fridays.",
+      "zh": "我很好。今天是周五。我喜欢周五。"
+    },
+    {
+      "start": 63.64,
+      "end": 68.44,
+      "en": "Me too. The weekend is so close. Do you have any plans for the weekend?",
+      "zh": "我也是。周末快到了。你周末有什么计划吗？"
+    },
+    {
+      "start": 68.44,
+      "end": 73.79,
+      "en": "Not really. I think I will just relax. Maybe watch a movie. You?",
+      "zh": "没什么特别的。我想就放松一下。也许看部电影。你呢？"
+    },
+    {
+      "start": 73.79,
+      "end": 77.43,
+      "en": "I want to go for a walk in the park. The weather is nice.",
+      "zh": "我想去公园散步。天气不错。"
+    },
+    {
+      "start": 77.43,
+      "end": 81.71,
+      "en": "That sounds lovely. Okay, should we start talking about our week?",
+      "zh": "听起来很棒。好，我们要开始聊聊各自的一周了吗？"
+    },
+    {
+      "start": 81.71,
+      "end": 82.71,
+      "en": "Let's do it.",
+      "zh": "来吧。"
+    },
+    {
+      "start": 82.71,
+      "end": 89.47,
+      "en": "So, Jack, let's really talk about our week. I want to know everything. How was it?",
+      "zh": "那么，杰克，我们来好好聊聊各自的一周吧。我想知道一切。你的一周过得怎么样？"
+    },
+    {
+      "start": 89.47,
+      "end": 93.79,
+      "en": "My week was a real mix, you know?",
+      "zh": "我这一周真是好坏参半，你知道吗？"
+    },
+    {
+      "start": 93.79,
+      "end": 97.39,
+      "en": "Some good days, one very bad day.",
+      "zh": "有些日子很好，有一天非常糟糕。"
+    },
+    {
+      "start": 97.39,
+      "end": 100.27,
+      "en": "Oh dear, let's start at the beginning.",
+      "zh": "哎呀，我们从头开始说吧。"
+    },
+    {
+      "start": 100.27,
+      "end": 102.39,
+      "en": "How was your Monday?",
+      "zh": "你周一过得怎么样？"
+    },
+    {
+      "start": 102.39,
+      "end": 105.67,
+      "en": "Monday was okay, normal.",
+      "zh": "周一还行，很平常。"
+    },
+    {
+      "start": 105.67,
+      "end": 107.63,
+      "en": "I woke up late, actually.",
+      "zh": "其实我起床晚了。"
+    },
+    {
+      "start": 107.63,
+      "end": 108.63,
+      "en": "You did?",
+      "zh": "是吗？"
+    },
+    {
+      "start": 108.63,
+      "end": 109.63,
+      "en": "Oh no!",
+      "zh": "哦，天哪！"
+    },
+    {
+      "start": 109.63,
+      "end": 111.47,
+      "en": "Were you late for work?",
+      "zh": "你上班迟到了吗？"
+    },
+    {
+      "start": 111.47,
+      "end": 112.47,
+      "en": "Almost.",
+      "zh": "差点儿。"
+    },
+    {
+      "start": 112.47,
+      "end": 113.99,
+      "en": "I ran to the bus stop.",
+      "zh": "我一路跑到公交车站。"
+    },
+    {
+      "start": 113.99,
+      "end": 115.99,
+      "en": "I was tired all morning.",
+      "zh": "整个上午我都觉得很累。"
+    },
+    {
+      "start": 115.99,
+      "end": 118.35,
+      "en": "I hate that feeling.",
+      "zh": "我讨厌那种感觉。"
+    },
+    {
+      "start": 118.35,
+      "end": 120.47,
+      "en": "What did you do at work on Monday?",
+      "zh": "你周一上班都做了什么？"
+    },
+    {
+      "start": 120.47,
+      "end": 124.47,
+      "en": "I had to answer many, many emails.",
+      "zh": "我得回复很多很多邮件。"
+    },
+    {
+      "start": 124.47,
+      "end": 126.23,
+      "en": "Maybe 50 emails.",
+      "zh": "大概50封吧。"
+    },
+    {
+      "start": 126.23,
+      "end": 127.23,
+      "en": "50?",
+      "zh": "50封？"
+    },
+    {
+      "start": 127.23,
+      "end": 128.79,
+      "en": "That's crazy.",
+      "zh": "太疯狂了。"
+    },
+    {
+      "start": 128.79,
+      "end": 131.67,
+      "en": "Your fingers must be tired.",
+      "zh": "你的手指肯定累坏了。"
+    },
+    {
+      "start": 131.67,
+      "end": 132.67,
+      "en": "They were.",
+      "zh": "确实累坏了。"
+    },
+    {
+      "start": 132.67,
+      "end": 134.81,
+      "en": "Click, click, click all day.",
+      "zh": "一整天都在咔哒咔哒地敲键盘。"
+    },
+    {
+      "start": 134.81,
+      "end": 138.27,
+      "en": "My boss also gave me a new project on Monday afternoon.",
+      "zh": "周一下午，老板还给了我一个新项目。"
+    },
+    {
+      "start": 138.27,
+      "end": 139.79,
+      "en": "A new project?",
+      "zh": "新项目？"
+    },
+    {
+      "start": 139.79,
+      "end": 140.79,
+      "en": "Is it big?",
+      "zh": "很大吗？"
+    },
+    {
+      "start": 140.79,
+      "end": 141.79,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 141.79,
+      "end": 142.79,
+      "en": "Quite big.",
+      "zh": "挺大的。"
+    },
+    {
+      "start": 142.79,
+      "end": 147.75,
+      "en": "I need to finish it next week, so I felt a little stressed on Monday evening.",
+      "zh": "我需要在下周完成它，所以周一晚上我觉得有点压力。"
+    },
+    {
+      "start": 147.75,
+      "end": 151.75,
+      "en": "I understand. When I feel stressed, I drink tea.",
+      "zh": "我理解。我压力大时会喝茶。"
+    },
+    {
+      "start": 151.75,
+      "end": 154.75,
+      "en": "That's a good idea. I ate cookies.",
+      "zh": "好主意。我吃了饼干。"
+    },
+    {
+      "start": 154.75,
+      "end": 160.75,
+      "en": "Even better. Okay, my Monday was different. My Monday was good.",
+      "zh": "那更好了。好吧，我的周一不一样。我的周一过得很愉快。"
+    },
+    {
+      "start": 160.75,
+      "end": 163.75,
+      "en": "Tell me, I need a good Monday story.",
+      "zh": "跟我说说，我需要个关于周一的故事。"
+    },
+    {
+      "start": 163.75,
+      "end": 168.78,
+      "en": "Well, I finished my work early. At 4pm, I was free.",
+      "zh": "嗯，我提前完成了工作。下午四点，我就没事了。"
+    },
+    {
+      "start": 168.78,
+      "end": 170.78,
+      "en": "Wow, that's lucky.",
+      "zh": "哇，真幸运。"
+    },
+    {
+      "start": 170.78,
+      "end": 175.78,
+      "en": "It was. So I went to that new little bookshop in town. The one with the green door.",
+      "zh": "是啊。所以我去了镇上那家新开的书店，就是那家有绿色门的。"
+    },
+    {
+      "start": 175.78,
+      "end": 178.38,
+      "en": "Oh, I know it. Did you buy a book?",
+      "zh": "哦，我知道那家。你买书了吗？"
+    },
+    {
+      "start": 178.38,
+      "end": 181.7,
+      "en": "I bought two books, a novel and a cookbook.",
+      "zh": "我买了两本书，一本小说和一本食谱。"
+    },
+    {
+      "start": 181.7,
+      "end": 184.46,
+      "en": "A cookbook? Are you going to cook something new?",
+      "zh": "食谱？你要做点新菜吗？"
+    },
+    {
+      "start": 184.46,
+      "end": 188.86,
+      "en": "Yes. I want to try making Thai food, maybe next week.",
+      "zh": "对。我想试试做泰国菜，也许下周做。"
+    },
+    {
+      "start": 188.86,
+      "end": 192.06,
+      "en": "That sounds fun, and maybe delicious for me.",
+      "zh": "听起来很有趣，也许对我来说会很美味。"
+    },
+    {
+      "start": 192.06,
+      "end": 194.82,
+      "en": "Maybe. If it's good, you can try it.",
+      "zh": "也许吧。如果好吃，你可以尝尝。"
+    },
+    {
+      "start": 194.82,
+      "end": 198.34,
+      "en": "Okay, Tuesday. How was your Tuesday?",
+      "zh": "好，说说周二。你周二过得怎么样？"
+    },
+    {
+      "start": 198.34,
+      "end": 201.34,
+      "en": "Tuesday was much better. The sun was shining.",
+      "zh": "周二好多了。阳光明媚。"
+    },
+    {
+      "start": 201.34,
+      "end": 203.34,
+      "en": "Sunshine always helps.",
+      "zh": "阳光总是能让人心情好。"
+    },
+    {
+      "start": 203.34,
+      "end": 204.34,
+      "en": "It does.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 204.34,
+      "end": 209.86,
+      "en": "work, I started the new project. It was interesting, not difficult. And after work, I played football",
+      "zh": "工作方面，我开始了新项目。很有趣，也不难。下班后，我踢了足球"
+    },
+    {
+      "start": 209.86,
+      "end": 217.78,
+      "en": "with some friends. Oh, you love football. Did you win? We did. We won 3-2. I scored one goal.",
+      "zh": "和一些朋友。哦，你爱足球。赢了吗？赢了。我们3比2赢了。我还进了一球。"
+    },
+    {
+      "start": 217.78,
+      "end": 224.58,
+      "en": "Jack, that's amazing. You must be very happy. I was very happy. We all went for a drink after.",
+      "zh": "杰克，太棒了。你一定很开心。我当时特别开心。之后我们都去喝了点东西。"
+    },
+    {
+      "start": 224.58,
+      "end": 232.26,
+      "en": "Just juice for me. I was home by nine. A perfect Tuesday. My Tuesday was quiet, but nice. I had",
+      "zh": "我只喝了果汁。九点我就到家了。完美的周二。我的周二很安静，但很愉快。"
+    },
+    {
+      "start": 232.26,
+      "end": 235.26,
+      "en": "I had a video call with my sister in Canada.",
+      "zh": "我和在加拿大的姐姐视频通话了。"
+    },
+    {
+      "start": 235.26,
+      "end": 236.26,
+      "en": "How was she?",
+      "zh": "她怎么样？"
+    },
+    {
+      "start": 236.26,
+      "end": 237.26,
+      "en": "She's great.",
+      "zh": "她很好。"
+    },
+    {
+      "start": 237.26,
+      "end": 239.98,
+      "en": "Her little boy, my nephew, started school.",
+      "zh": "她的小儿子，我的外甥，开始上学了。"
+    },
+    {
+      "start": 239.98,
+      "end": 241.66,
+      "en": "He showed me his school bag.",
+      "zh": "他给我看了他的书包。"
+    },
+    {
+      "start": 241.66,
+      "end": 242.86,
+      "en": "That's so cute.",
+      "zh": "太可爱了。"
+    },
+    {
+      "start": 242.86,
+      "end": 244.02,
+      "en": "It was.",
+      "zh": "是啊。"
+    },
+    {
+      "start": 244.02,
+      "end": 248.02,
+      "en": "We talked for an hour, then I read one of my new books.",
+      "zh": "我们聊了一个小时，然后我读了一本我的新书。"
+    },
+    {
+      "start": 248.02,
+      "end": 250.26,
+      "en": "A good quiet Tuesday.",
+      "zh": "一个安静美好的周二。"
+    },
+    {
+      "start": 250.26,
+      "end": 252.26,
+      "en": "Okay, Wednesday.",
+      "zh": "好吧，周三呢？"
+    },
+    {
+      "start": 252.26,
+      "end": 255.06,
+      "en": "My Wednesday was the bad day.",
+      "zh": "我的周三是个倒霉日。"
+    },
+    {
+      "start": 255.06,
+      "end": 257.06,
+      "en": "Oh no, what happened?",
+      "zh": "哦不，发生什么事了？"
+    },
+    {
+      "start": 257.06,
+      "end": 258.06,
+      "en": "Tell me.",
+      "zh": "告诉我。"
+    },
+    {
+      "start": 258.06,
+      "end": 259.86,
+      "en": "Everything went wrong.",
+      "zh": "一切都不顺利。"
+    },
+    {
+      "start": 259.86,
+      "end": 262.38,
+      "en": "First, my alarm didn't ring.",
+      "zh": "首先，我的闹钟没响。"
+    },
+    {
+      "start": 262.38,
+      "end": 263.7,
+      "en": "Again?",
+      "zh": "又没响？"
+    },
+    {
+      "start": 263.7,
+      "end": 267.74,
+      "en": "Yes, so I was late for work, really late.",
+      "zh": "对，所以我上班迟到了，真的迟到了。"
+    },
+    {
+      "start": 267.74,
+      "end": 269.34,
+      "en": "Was your boss angry?",
+      "zh": "你老板生气了吗？"
+    },
+    {
+      "start": 269.34,
+      "end": 270.3,
+      "en": "A little.",
+      "zh": "有点。"
+    },
+    {
+      "start": 270.3,
+      "end": 273.94,
+      "en": "He said, Jack, this is the second time this month.",
+      "zh": "他说，杰克，这已经是这个月第二次了。"
+    },
+    {
+      "start": 273.94,
+      "end": 275.18,
+      "en": "Oh dear.",
+      "zh": "哦，天哪。"
+    },
+    {
+      "start": 275.18,
+      "end": 277.98,
+      "en": "Then I had a big meeting at 10 a.m.",
+      "zh": "然后我上午十点有个重要会议。"
+    },
+    {
+      "start": 277.98,
+      "end": 279.78,
+      "en": "I was not ready.",
+      "zh": "我没准备好。"
+    },
+    {
+      "start": 279.78,
+      "end": 282.3,
+      "en": "My presentation was not good.",
+      "zh": "我的演示做得不好。"
+    },
+    {
+      "start": 282.3,
+      "end": 284.38,
+      "en": "I'm sure it was okay.",
+      "zh": "我相信做得还行。"
+    },
+    {
+      "start": 284.38,
+      "end": 285.78,
+      "en": "It was not.",
+      "zh": "并不行。"
+    },
+    {
+      "start": 285.78,
+      "end": 288.06,
+      "en": "I forgot some important numbers.",
+      "zh": "我忘了一些重要的数据。"
+    },
+    {
+      "start": 288.06,
+      "end": 291.06,
+      "en": "Then, for lunch, I wanted my sandwich, but...",
+      "zh": "然后，午餐时，我想吃我的三明治，但是……"
+    },
+    {
+      "start": 291.06,
+      "end": 292.06,
+      "en": "But what?",
+      "zh": "但是怎么了？"
+    },
+    {
+      "start": 292.06,
+      "end": 295.06,
+      "en": "I left it at home, on the kitchen table.",
+      "zh": "我把它忘在家里厨房桌子上了。"
+    },
+    {
+      "start": 295.06,
+      "end": 297.06,
+      "en": "Oh, Jack.",
+      "zh": "哦，杰克。"
+    },
+    {
+      "start": 297.06,
+      "end": 299.06,
+      "en": "So, I was hungry.",
+      "zh": "所以，我饿肚子了。"
+    },
+    {
+      "start": 299.06,
+      "end": 303.06,
+      "en": "And then, it started to rain, and I had no umbrella.",
+      "zh": "然后，开始下雨了，而我没带伞。"
+    },
+    {
+      "start": 303.06,
+      "end": 306.06,
+      "en": "Your Wednesday was a disaster.",
+      "zh": "你的周三简直是一场灾难。"
+    },
+    {
+      "start": 306.06,
+      "end": 309.06,
+      "en": "It was a complete disaster.",
+      "zh": "完全是一场灾难。"
+    },
+    {
+      "start": 309.06,
+      "end": 313.06,
+      "en": "When I came home, I just ate cereal for dinner and watched old cartoons.",
+      "zh": "回到家后，我晚餐只吃了麦片，还看了老动画片。"
+    },
+    {
+      "start": 313.06,
+      "end": 316.06,
+      "en": "That sounds like a good way to finish a bad day.",
+      "zh": "听起来是结束糟糕一天的好办法。"
+    },
+    {
+      "start": 316.06,
+      "end": 321.06,
+      "en": "It was. How was your Wednesday? Please tell me it was good.",
+      "zh": "确实如此。你周三怎么样？请告诉我一切顺利。"
+    },
+    {
+      "start": 321.06,
+      "end": 326.06,
+      "en": "My Wednesday was interesting. I had lunch with my colleague, Anna.",
+      "zh": "我的周三挺有意思的。我和同事安娜一起吃了午饭。"
+    },
+    {
+      "start": 326.06,
+      "end": 327.06,
+      "en": "Nice.",
+      "zh": "不错。"
+    },
+    {
+      "start": 327.06,
+      "end": 336.06,
+      "en": "Yes, but she told me some big news. She is leaving her job. She is going to travel around Asia for six months.",
+      "zh": "是的，但她告诉我一个大新闻。她要辞职了，打算去亚洲旅行六个月。"
+    },
+    {
+      "start": 336.06,
+      "end": 340.06,
+      "en": "Wow, that's big news. Are you sad?",
+      "zh": "哇，这可是个大新闻。你难过吗？"
+    },
+    {
+      "start": 340.06,
+      "end": 345.06,
+      "en": "A little sad because I like working with her, but I'm happy for her. It's an adventure.",
+      "zh": "有点难过，因为我喜欢和她一起工作，但我也为她高兴。这是一次冒险。"
+    },
+    {
+      "start": 345.06,
+      "end": 346.58,
+      "en": "That's an adventure.",
+      "zh": "那确实是一次冒险。"
+    },
+    {
+      "start": 346.58,
+      "end": 348.18,
+      "en": "That is an adventure.",
+      "zh": "这绝对是一次冒险。"
+    },
+    {
+      "start": 348.18,
+      "end": 349.86,
+      "en": "Maybe we can do that one day.",
+      "zh": "也许我们以后也能这样做。"
+    },
+    {
+      "start": 349.86,
+      "end": 350.86,
+      "en": "Maybe.",
+      "zh": "也许吧。"
+    },
+    {
+      "start": 350.86,
+      "end": 352.66,
+      "en": "So, Wednesday was okay.",
+      "zh": "所以，周中还过得去。"
+    },
+    {
+      "start": 352.66,
+      "end": 354.42,
+      "en": "A little surprising.",
+      "zh": "有点出乎意料。"
+    },
+    {
+      "start": 354.42,
+      "end": 356.3,
+      "en": "Now Thursday.",
+      "zh": "现在说说周四。"
+    },
+    {
+      "start": 356.3,
+      "end": 359.06,
+      "en": "Your Thursday must be better than Wednesday.",
+      "zh": "你的周四肯定比周三好。"
+    },
+    {
+      "start": 359.06,
+      "end": 360.42,
+      "en": "Thursday was better.",
+      "zh": "周四确实好多了。"
+    },
+    {
+      "start": 360.42,
+      "end": 361.42,
+      "en": "Much better.",
+      "zh": "好多了。"
+    },
+    {
+      "start": 361.42,
+      "end": 362.42,
+      "en": "I woke up early.",
+      "zh": "我起得很早。"
+    },
+    {
+      "start": 362.42,
+      "end": 364.14,
+      "en": "I was on time.",
+      "zh": "我准时到了。"
+    },
+    {
+      "start": 364.14,
+      "end": 365.14,
+      "en": "Good start.",
+      "zh": "有个好开头。"
+    },
+    {
+      "start": 365.14,
+      "end": 366.98,
+      "en": "I had a coffee before work.",
+      "zh": "上班前我喝了杯咖啡。"
+    },
+    {
+      "start": 366.98,
+      "end": 368.8,
+      "en": "I was ready for the day.",
+      "zh": "我准备好迎接新的一天了。"
+    },
+    {
+      "start": 368.8,
+      "end": 371.14,
+      "en": "At work, I worked on my project again.",
+      "zh": "在工作中，我又继续做我的项目。"
+    },
+    {
+      "start": 371.14,
+      "end": 372.14,
+      "en": "It's going well.",
+      "zh": "进展很顺利。"
+    },
+    {
+      "start": 372.14,
+      "end": 374.26,
+      "en": "And my boss said, good job.",
+      "zh": "老板还说，干得好。"
+    },
+    {
+      "start": 374.26,
+      "end": 378.26,
+      "en": "After a bad day, a good day always comes.",
+      "zh": "糟糕的日子过后，好日子总会到来。"
+    },
+    {
+      "start": 378.26,
+      "end": 383.26,
+      "en": "You are right. In the evening, I didn't do much. I cleaned my apartment.",
+      "zh": "你说得对。晚上我没做什么，只是打扫了公寓。"
+    },
+    {
+      "start": 383.26,
+      "end": 387.26,
+      "en": "You cleaned? That's a good Thursday activity.",
+      "zh": "你打扫了？这可是周四的好活动。"
+    },
+    {
+      "start": 387.26,
+      "end": 391.26,
+      "en": "It is. I found five pens under my sofa.",
+      "zh": "是啊。我在沙发底下找到了五支笔。"
+    },
+    {
+      "start": 391.26,
+      "end": 393.26,
+      "en": "Where did they all come from?",
+      "zh": "它们都是从哪儿冒出来的？"
+    },
+    {
+      "start": 393.26,
+      "end": 399.29,
+      "en": "I don't know, but now my apartment is clean for maybe two days.",
+      "zh": "我不知道，但现在我的公寓大概能干净两天了。"
+    },
+    {
+      "start": 399.29,
+      "end": 402.29,
+      "en": "That's long enough. My Thursday was busy.",
+      "zh": "那已经够久了。我的周四很忙。"
+    },
+    {
+      "start": 402.29,
+      "end": 404.29,
+      "en": "I had a dentist appointment.",
+      "zh": "我约了牙医。"
+    },
+    {
+      "start": 404.29,
+      "end": 408.29,
+      "en": "Oof, I don't like the dentist. Was it okay?",
+      "zh": "哎哟，我不喜欢牙医。还好吗？"
+    },
+    {
+      "start": 408.29,
+      "end": 411.29,
+      "en": "It was fine, just to check up. My teeth are good.",
+      "zh": "没事，只是例行检查。我的牙齿状况良好。"
+    },
+    {
+      "start": 411.29,
+      "end": 414.29,
+      "en": "Then after work, I had my yoga class.",
+      "zh": "然后下班后，我去上了瑜伽课。"
+    },
+    {
+      "start": 414.29,
+      "end": 416.29,
+      "en": "How was the class?",
+      "zh": "课怎么样？"
+    },
+    {
+      "start": 416.29,
+      "end": 420.29,
+      "en": "Difficult. The teacher was new. She was very energetic.",
+      "zh": "很难。老师是新来的，精力非常充沛。"
+    },
+    {
+      "start": 420.29,
+      "end": 423.29,
+      "en": "You mean you are sore today?",
+      "zh": "你的意思是今天浑身酸痛？"
+    },
+    {
+      "start": 423.29,
+      "end": 426.29,
+      "en": "Yes, very sore. My legs hurt.",
+      "zh": "是的，特别酸。腿都疼了。"
+    },
+    {
+      "start": 426.29,
+      "end": 428.29,
+      "en": "I can make you tea later.",
+      "zh": "晚点我给你泡杯茶。"
+    },
+    {
+      "start": 428.29,
+      "end": 436.21,
+      "en": "later. Thank you. That's sweet. And finally, Friday, today. Today is the best day because",
+      "zh": "晚点吧。谢谢，你真贴心。最后，周五，今天。今天是最好的一天，因为"
+    },
+    {
+      "start": 436.21,
+      "end": 442.61,
+      "en": "today we are together making this video. You always say the nice things. But before this,",
+      "zh": "今天我们一起制作这个视频。你总是说些好听的话。但在这之前，"
+    },
+    {
+      "start": 442.61,
+      "end": 448.45,
+      "en": "how was your morning? My morning was good. I finished a big part of my project. I sent it to",
+      "zh": "你早上过得怎么样？我早上过得不错。我完成了项目的一大块内容，并把它发给了"
+    },
+    {
+      "start": 448.45,
+      "end": 456.45,
+      "en": "my boss. Now I can relax a little. That's great news. You must feel relieved. I do. I feel light,",
+      "zh": "老板。现在我可以稍微放松一下了。这消息太好了。你一定感到如释重负吧。确实，我感到轻松多了，"
+    },
+    {
+      "start": 456.45,
+      "end": 457.45,
+      "en": "Like a bird.",
+      "zh": "像只鸟儿一样。"
+    },
+    {
+      "start": 457.45,
+      "end": 458.68,
+      "en": "A bird?",
+      "zh": "一只鸟？"
+    },
+    {
+      "start": 458.68,
+      "end": 459.68,
+      "en": "Okay.",
+      "zh": "好吧。"
+    },
+    {
+      "start": 459.68,
+      "end": 461.52,
+      "en": "Happy bird!",
+      "zh": "快乐的鸟！"
+    },
+    {
+      "start": 461.52,
+      "end": 462.8,
+      "en": "My morning was normal.",
+      "zh": "我的一天很平常。"
+    },
+    {
+      "start": 462.8,
+      "end": 465.44,
+      "en": "I came to the studio early to prepare.",
+      "zh": "我早早来到工作室做准备。"
+    },
+    {
+      "start": 465.44,
+      "end": 467.04,
+      "en": "And you did a great job.",
+      "zh": "你做得很棒。"
+    },
+    {
+      "start": 467.04,
+      "end": 468.72,
+      "en": "So what about this weekend?",
+      "zh": "那这个周末呢？"
+    },
+    {
+      "start": 468.72,
+      "end": 469.72,
+      "en": "Any plans?",
+      "zh": "有什么计划吗？"
+    },
+    {
+      "start": 469.72,
+      "end": 475.04,
+      "en": "Well, tomorrow, Saturday, I want to try a recipe for my new cookbook.",
+      "zh": "嗯，明天周六，我想试做一本新食谱里的菜。"
+    },
+    {
+      "start": 475.04,
+      "end": 476.04,
+      "en": "The Thai Femme?",
+      "zh": "泰式法式？"
+    },
+    {
+      "start": 476.04,
+      "end": 477.04,
+      "en": "Yes!",
+      "zh": "对！"
+    },
+    {
+      "start": 477.04,
+      "end": 478.04,
+      "en": "Green Curry!",
+      "zh": "绿咖喱！"
+    },
+    {
+      "start": 478.04,
+      "end": 481.18,
+      "en": "Do you want to come and be a tester?",
+      "zh": "你想来当试吃员吗？"
+    },
+    {
+      "start": 481.18,
+      "end": 483.28,
+      "en": "Do I want to eat your food?",
+      "zh": "你想吃我的菜吗？"
+    },
+    {
+      "start": 483.28,
+      "end": 484.28,
+      "en": "Always.",
+      "zh": "当然。"
+    },
+    {
+      "start": 484.28,
+      "end": 485.28,
+      "en": "Yes, please.",
+      "zh": "好的，请。"
+    },
+    {
+      "start": 485.28,
+      "end": 486.28,
+      "en": "I can bring some rice.",
+      "zh": "我可以带些米饭来。"
+    },
+    {
+      "start": 486.28,
+      "end": 491.92,
+      "en": "perfect. And on Sunday, I think I will visit my parents. Maybe go for a walk with them?",
+      "zh": "完美。周日我想去看望父母，也许和他们一起散散步？"
+    },
+    {
+      "start": 491.92,
+      "end": 497.04,
+      "en": "That sounds lovely. My weekend plans are simple. Football on Saturday morning, then you're",
+      "zh": "听起来很棒。我的周末计划很简单。周六上午踢足球，然后你"
+    },
+    {
+      "start": 497.04,
+      "end": 500.72,
+      "en": "curry. Sunday, I need to relax. Maybe read a book.",
+      "zh": "咖喱。周日我需要放松一下。也许读读书。"
+    },
+    {
+      "start": 500.72,
+      "end": 507.52,
+      "en": "A good weekend. So your week was a mix. A normal Monday, a great Tuesday, a terrible",
+      "zh": "一个美好的周末。所以你的这一周是混合的。周一很平常，周二很棒，周三很糟糕"
+    },
+    {
+      "start": 507.52,
+      "end": 511.4,
+      "en": "Wednesday, a good Thursday, and a happy Friday.",
+      "zh": "周四不错，周五很开心。"
+    },
+    {
+      "start": 511.4,
+      "end": 519.0,
+      "en": "Yes, that's exactly it. A real mix. Your week was more steady. Good, quiet, interesting,",
+      "zh": "是的，完全正确。真是混合的一周。你的周更平稳。好、安静、有趣、"
+    },
+    {
+      "start": 519.0,
+      "end": 525.4,
+      "en": "busy, and normal. I like steady weeks, but your weeks are never boring, Jack.",
+      "zh": "忙碌，平常。我喜欢平稳的一周，但你的周从不无聊，杰克。"
+    },
+    {
+      "start": 526.2,
+      "end": 530.2,
+      "en": "That's true. Maybe next week I will have a quiet, steady week.",
+      "zh": "确实如此。也许下周我会度过安静、平稳的一周。"
+    },
+    {
+      "start": 530.84,
+      "end": 534.44,
+      "en": "Maybe, but I don't think so. You know me too well.",
+      "zh": "也许吧，但我不这么认为。你太了解我了。"
+    },
+    {
+      "start": 535.08,
+      "end": 538.28,
+      "en": "Should we practice asking questions again for our friends?",
+      "zh": "我们要不要再练习一下向朋友提问？"
+    },
+    {
+      "start": 538.28,
+      "end": 546.44,
+      "en": "Yes. Good idea. So everyone, you can ask, how was your Monday? Or what did you do on Tuesday?",
+      "zh": "好。好主意。所以，大家可以用‘你周一过得怎么样？’或者‘你周二做了什么？’来提问。"
+    },
+    {
+      "start": 546.44,
+      "end": 552.6,
+      "en": "And you can answer with, it was busy. Or on Wednesday, I had a bad day. Or on Thursday,",
+      "zh": "回答时可以说‘挺忙的’，或者说‘周三我过得不好’，或者‘周四，"
+    },
+    {
+      "start": 552.6,
+      "end": 558.6,
+      "en": "I cleaned my apartment. Perfect. Try to talk about your week with a friend. It's good practice.",
+      "zh": "我打扫了公寓。完美。试着和朋友聊聊你的一周。这是很好的练习。"
+    },
+    {
+      "start": 558.6,
+      "end": 563.4,
+      "en": "And remember, even a bad Wednesday is okay, because Thursday can be better.",
+      "zh": "记住，即使是糟糕的周三也没关系，因为周四可能会更好。"
+    },
+    {
+      "start": 563.4,
+      "end": 568.36,
+      "en": "always. Thank you for listening to our long conversation about our week.",
+      "zh": "一定会的。感谢收听我们关于一周生活的长对话。"
+    },
+    {
+      "start": 568.36,
+      "end": 572.04,
+      "en": "Let's take a short break and then we will give you some practical examples.",
+      "zh": "我们先休息一下，然后会给大家一些实用的例子。"
+    },
+    {
+      "start": 572.04,
+      "end": 578.84,
+      "en": "Okay, let's take what we just did and break it down into simple, useful pieces. We'll give you",
+      "zh": "好的，我们把刚才的内容拆解成简单、实用的部分。我们会提供"
+    },
+    {
+      "start": 578.84,
+      "end": 585.88,
+      "en": "sentences you can really use. Yes, let's be practical. The goal is, next week, you can talk",
+      "zh": "真正能用的句子。对，我们要实用。目标是，下周你能用英语"
+    },
+    {
+      "start": 585.88,
+      "end": 591.88,
+      "en": "about your week in English. Ready? Ready. Let's start with the most important question.",
+      "zh": "谈论你的一周。准备好了吗？准备好了。我们从最重要的问题开始。"
+    },
+    {
+      "start": 591.88,
+      "end": 594.6,
+      "en": "How you ask someone about their week?",
+      "zh": "你如何询问别人的一周过得怎样？"
+    },
+    {
+      "start": 594.6,
+      "end": 597.34,
+      "en": "The easiest way, how was your week?",
+      "zh": "最简单的方式是：‘你的一周过得怎么样？’"
+    },
+    {
+      "start": 597.34,
+      "end": 598.64,
+      "en": "Very simple.",
+      "zh": "非常简单。"
+    },
+    {
+      "start": 598.64,
+      "end": 601.84,
+      "en": "Right, and you can ask about a specific day.",
+      "zh": "没错，你还可以询问特定的一天。"
+    },
+    {
+      "start": 601.84,
+      "end": 605.72,
+      "en": "How was your Monday, or how was your weekend?",
+      "zh": "比如‘你周一过得怎么样？’或者‘你周末过得怎么样？’"
+    },
+    {
+      "start": 605.72,
+      "end": 607.24,
+      "en": "Let's practice that.",
+      "zh": "我们来练习一下。"
+    },
+    {
+      "start": 607.24,
+      "end": 609.2,
+      "en": "Emma, how was your week?",
+      "zh": "艾玛，你的一周过得怎么样？"
+    },
+    {
+      "start": 609.2,
+      "end": 610.88,
+      "en": "It was good, thanks.",
+      "zh": "挺好的，谢谢。"
+    },
+    {
+      "start": 610.88,
+      "end": 612.72,
+      "en": "A bit busy, see?",
+      "zh": "有点忙，看吧？"
+    },
+    {
+      "start": 612.72,
+      "end": 614.04,
+      "en": "Simple answer.",
+      "zh": "简单的回答。"
+    },
+    {
+      "start": 614.04,
+      "end": 617.2,
+      "en": "Now you try Jack, how was your weekend?",
+      "zh": "现在轮到你了，杰克，你周末过得怎么样？"
+    },
+    {
+      "start": 617.2,
+      "end": 619.64,
+      "en": "It was great, I relaxed.",
+      "zh": "很棒，我休息了一下。"
+    },
+    {
+      "start": 619.64,
+      "end": 620.52,
+      "en": "Perfect.",
+      "zh": "完美。"
+    },
+    {
+      "start": 620.52,
+      "end": 623.4,
+      "en": "Now, sometimes we want a little more.",
+      "zh": "现在，有时候我们想要多一点内容。"
+    },
+    {
+      "start": 623.4,
+      "end": 626.08,
+      "en": "We can ask, what did you do this week?",
+      "zh": "我们可以问：你这周做了什么？"
+    },
+    {
+      "start": 626.08,
+      "end": 628.32,
+      "en": "Or what did you do on Saturday?",
+      "zh": "或者：你周六做了什么？"
+    },
+    {
+      "start": 628.32,
+      "end": 629.32,
+      "en": "Good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 629.32,
+      "end": 632.72,
+      "en": "So, Jack, what did you do on Tuesday?",
+      "zh": "那么，杰克，你周二做了什么？"
+    },
+    {
+      "start": 632.72,
+      "end": 635.6,
+      "en": "On Tuesday, I played football with friends.",
+      "zh": "周二，我和朋友踢了足球。"
+    },
+    {
+      "start": 635.6,
+      "end": 636.76,
+      "en": "Excellent.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 636.76,
+      "end": 640.4,
+      "en": "Now let's talk about how to describe your week or your day.",
+      "zh": "现在我们来谈谈如何描述你的一周或一天。"
+    },
+    {
+      "start": 640.4,
+      "end": 643.12,
+      "en": "We need some good adjectives.",
+      "zh": "我们需要一些好的形容词。"
+    },
+    {
+      "start": 643.12,
+      "end": 649.72,
+      "en": "For a good day, you can say, it was great, it was good, it was nice, it was fun, it was",
+      "zh": "对于美好的一天，你可以说：很棒，很好，不错，很有趣，"
+    },
+    {
+      "start": 649.72,
+      "end": 660.84,
+      "en": "perfect. For a not-so-good day, it was okay. It was not so good. It was busy. It was tiring.",
+      "zh": "完美。对于不太美好的一天，可以说：还行。不太好。很忙。很累人。"
+    },
+    {
+      "start": 660.84,
+      "end": 668.88,
+      "en": "It was a long day. And for a bad day, it was terrible. It was awful. It was a difficult",
+      "zh": "漫长的一天。而对于糟糕的一天，可以说：太糟了。糟透了。"
+    },
+    {
+      "start": 668.88,
+      "end": 677.08,
+      "en": "day. It was a disaster, like my Wednesday. Yes, like your Wednesday. Let's mix them.",
+      "zh": "艰难的一天。简直是一场灾难，就像我的周三。是的，就像你的周三。让我们把它们结合起来。"
+    },
+    {
+      "start": 677.08,
+      "end": 680.04,
+      "en": "Jack, how was your Thursday?",
+      "zh": "杰克，你周四过得怎么样？"
+    },
+    {
+      "start": 680.04,
+      "end": 681.04,
+      "en": "It was good.",
+      "zh": "还不错。"
+    },
+    {
+      "start": 681.04,
+      "end": 682.68,
+      "en": "I cleaned my apartment.",
+      "zh": "我打扫了公寓。"
+    },
+    {
+      "start": 682.68,
+      "end": 684.6,
+      "en": "How was your Wednesday?",
+      "zh": "你周三过得怎么样？"
+    },
+    {
+      "start": 684.6,
+      "end": 685.96,
+      "en": "It was a disaster.",
+      "zh": "简直是一场灾难。"
+    },
+    {
+      "start": 685.96,
+      "end": 688.52,
+      "en": "I was late and I forgot my lunch.",
+      "zh": "我迟到了，还忘了带午餐。"
+    },
+    {
+      "start": 688.52,
+      "end": 692.14,
+      "en": "Now it's important to say why you felt that way.",
+      "zh": "现在，重要的是说明你为什么会那样感觉。"
+    },
+    {
+      "start": 692.14,
+      "end": 694.64,
+      "en": "We use the word because.",
+      "zh": "我们使用“因为”这个词。"
+    },
+    {
+      "start": 694.64,
+      "end": 697.32,
+      "en": "Repeat after us, because.",
+      "zh": "跟着我们重复：因为。"
+    },
+    {
+      "start": 697.32,
+      "end": 698.32,
+      "en": "Because.",
+      "zh": "因为。"
+    },
+    {
+      "start": 698.32,
+      "end": 701.8,
+      "en": "Say, it was great because I saw my friends.",
+      "zh": "说：很棒，因为我去见了朋友。"
+    },
+    {
+      "start": 701.8,
+      "end": 705.16,
+      "en": "It was tiring because I worked for ten hours.",
+      "zh": "很累人，因为我工作了十个小时。"
+    },
+    {
+      "start": 705.16,
+      "end": 706.32,
+      "en": "My turn.",
+      "zh": "轮到我了。"
+    },
+    {
+      "start": 706.32,
+      "end": 710.24,
+      "en": "My Monday was good because I finished work early.",
+      "zh": "我周一过得不错，因为我提前完成了工作。"
+    },
+    {
+      "start": 710.24,
+      "end": 714.0,
+      "en": "I was stressed because I had a big project.",
+      "zh": "我之前压力很大，因为我有一个大项目。"
+    },
+    {
+      "start": 714.0,
+      "end": 715.0,
+      "en": "You try, everyone.",
+      "zh": "大家都来试试。"
+    },
+    {
+      "start": 715.0,
+      "end": 720.96,
+      "en": "Say, my day was good slash bad because I did something.",
+      "zh": "说说看，我这一天过得好还是不好，因为我做了一件事。"
+    },
+    {
+      "start": 720.96,
+      "end": 723.84,
+      "en": "Now, let's talk about the past.",
+      "zh": "现在，我们来聊聊过去。"
+    },
+    {
+      "start": 723.84,
+      "end": 728.56,
+      "en": "When we talk about last week, we often use the past tense.",
+      "zh": "当我们谈论上周时，经常使用过去时。"
+    },
+    {
+      "start": 728.56,
+      "end": 731.2,
+      "en": "Don't worry, we'll use simple verbs.",
+      "zh": "别担心，我们会使用简单的动词。"
+    },
+    {
+      "start": 731.2,
+      "end": 734.84,
+      "en": "Jack, what are some common past tense verbs?",
+      "zh": "杰克，一些常见的过去时动词有哪些？"
+    },
+    {
+      "start": 734.84,
+      "end": 735.84,
+      "en": "I worked.",
+      "zh": "我工作了。"
+    },
+    {
+      "start": 735.84,
+      "end": 744.64,
+      "en": "I watched. I played. I visited. I talked. I cleaned. I cooked. I went. Like, I went to",
+      "zh": "我看了。我玩了。我参观了。我聊了。我打扫了。我做饭了。我去了。比如，我去了"
+    },
+    {
+      "start": 744.64,
+      "end": 747.28,
+      "en": "the cinema. I watched a movie.",
+      "zh": "电影院。我看了一部电影。"
+    },
+    {
+      "start": 747.28,
+      "end": 753.84,
+      "en": "And for things you do often, you can use I had. I had a meeting. I had a class. I had",
+      "zh": "对于经常做的事，你可以用‘我有个……’。我有个会议。我有个课。我"
+    },
+    {
+      "start": 753.84,
+      "end": 757.22,
+      "en": "lunch with Anna. I had a problem.",
+      "zh": "和安娜吃了午饭。我有个问题。"
+    },
+    {
+      "start": 757.22,
+      "end": 761.88,
+      "en": "Let's make a full sentence. Emma, tell me about your last Wednesday.",
+      "zh": "我们来造个完整的句子。艾玛，跟我说说你上周三的事。"
+    },
+    {
+      "start": 761.88,
+      "end": 764.76,
+      "en": "Last Wednesday, I had lunch with my colleague.",
+      "zh": "上周三，我和同事吃了午饭。"
+    },
+    {
+      "start": 764.76,
+      "end": 766.36,
+      "en": "We talked for an hour.",
+      "zh": "我们聊了一个小时。"
+    },
+    {
+      "start": 766.36,
+      "end": 767.36,
+      "en": "It was interesting.",
+      "zh": "很有趣。"
+    },
+    {
+      "start": 767.36,
+      "end": 768.36,
+      "en": "Great.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 768.36,
+      "end": 771.52,
+      "en": "Now, let's also learn how to talk about the future week.",
+      "zh": "现在，我们再学学怎么谈论下周。"
+    },
+    {
+      "start": 771.52,
+      "end": 772.68,
+      "en": "That's your plans.",
+      "zh": "那是你的计划。"
+    },
+    {
+      "start": 772.68,
+      "end": 773.68,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 773.68,
+      "end": 780.92,
+      "en": "For plans, we can use I am going to, or I will, or I plan to.",
+      "zh": "对于计划，我们可以用‘我打算’，或者‘我将’，或者‘我计划’。"
+    },
+    {
+      "start": 780.92,
+      "end": 782.96,
+      "en": "Very useful for Fridays.",
+      "zh": "在周五非常有用。"
+    },
+    {
+      "start": 782.96,
+      "end": 785.04,
+      "en": "Ask me about my plans, Emma.",
+      "zh": "问我关于我的计划，艾玛。"
+    },
+    {
+      "start": 785.04,
+      "end": 787.4,
+      "en": "What are you going to do this weekend, Jack?",
+      "zh": "杰克，你这个周末打算做什么？"
+    },
+    {
+      "start": 787.4,
+      "end": 789.56,
+      "en": "I'm going to play football on Saturday.",
+      "zh": "我打算周六去踢足球。"
+    },
+    {
+      "start": 789.56,
+      "end": 791.76,
+      "en": "I'll probably relax on Sunday.",
+      "zh": "周日我可能会放松一下。"
+    },
+    {
+      "start": 791.76,
+      "end": 793.24,
+      "en": "I plan to read a book.",
+      "zh": "我计划读一本书。"
+    },
+    {
+      "start": 793.24,
+      "end": 794.4,
+      "en": "Perfect.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 794.4,
+      "end": 798.68,
+      "en": "You can also use I might, which means maybe.",
+      "zh": "你也可以用 I might，意思是也许。"
+    },
+    {
+      "start": 798.68,
+      "end": 800.48,
+      "en": "I might go to the park.",
+      "zh": "我可能会去公园。"
+    },
+    {
+      "start": 800.48,
+      "end": 802.0,
+      "en": "I'm not sure.",
+      "zh": "我还不确定。"
+    },
+    {
+      "start": 802.0,
+      "end": 804.84,
+      "en": "Let's put it all together in a mini conversation.",
+      "zh": "我们把它们组合成一段简短的对话吧。"
+    },
+    {
+      "start": 804.84,
+      "end": 807.88,
+      "en": "I'll be person A, you be person B, Emma.",
+      "zh": "我来扮演角色 A，你来扮演角色 B，艾玛。"
+    },
+    {
+      "start": 807.88,
+      "end": 808.88,
+      "en": "Okay.",
+      "zh": "好的。"
+    },
+    {
+      "start": 808.88,
+      "end": 809.88,
+      "en": "Hi.",
+      "zh": "嗨。"
+    },
+    {
+      "start": 809.88,
+      "end": 810.88,
+      "en": "How was your week?",
+      "zh": "你这一周过得怎么样？"
+    },
+    {
+      "start": 810.88,
+      "end": 811.88,
+      "en": "It was pretty good.",
+      "zh": "过得还不错。"
+    },
+    {
+      "start": 811.88,
+      "end": 812.88,
+      "en": "A little busy.",
+      "zh": "有点忙。"
+    },
+    {
+      "start": 812.88,
+      "end": 813.88,
+      "en": "How about you?",
+      "zh": "你呢？"
+    },
+    {
+      "start": 813.88,
+      "end": 814.88,
+      "en": "It was okay.",
+      "zh": "还行吧。"
+    },
+    {
+      "start": 814.88,
+      "end": 819.36,
+      "en": "Wednesday was terrible because I lost my keys, but Friday was great.",
+      "zh": "周三糟透了，因为我丢了钥匙，但周五很棒。"
+    },
+    {
+      "start": 819.36,
+      "end": 820.36,
+      "en": "Oh no.",
+      "zh": "哦，不。"
+    },
+    {
+      "start": 820.36,
+      "end": 823.24,
+      "en": "Well, I'm glad Friday was good.",
+      "zh": "嗯，很高兴周五过得不错。"
+    },
+    {
+      "start": 823.24,
+      "end": 825.2,
+      "en": "What are you going to do this weekend?",
+      "zh": "你这个周末打算做什么？"
+    },
+    {
+      "start": 825.2,
+      "end": 827.72,
+      "en": "I'm going to visit my family on Saturday.",
+      "zh": "我打算周六去探望家人。"
+    },
+    {
+      "start": 827.72,
+      "end": 830.2,
+      "en": "On Sunday, I might clean my car.",
+      "zh": "周日我可能会洗洗车。"
+    },
+    {
+      "start": 830.2,
+      "end": 831.2,
+      "en": "What about you?",
+      "zh": "你呢？"
+    },
+    {
+      "start": 831.2,
+      "end": 834.92,
+      "en": "I'm going to try a new recipe I plan to make a curry.",
+      "zh": "我打算尝试一个新菜谱，我想做咖喱。"
+    },
+    {
+      "start": 834.92,
+      "end": 836.5,
+      "en": "Wow, delicious.",
+      "zh": "哇，听起来很好吃。"
+    },
+    {
+      "start": 836.5,
+      "end": 837.6,
+      "en": "Have a good weekend.",
+      "zh": "周末愉快。"
+    },
+    {
+      "start": 837.6,
+      "end": 838.6,
+      "en": "You too.",
+      "zh": "你也是。"
+    },
+    {
+      "start": 838.6,
+      "end": 839.6,
+      "en": "See?",
+      "zh": "看吧？"
+    },
+    {
+      "start": 839.6,
+      "end": 840.96,
+      "en": "A full natural chat.",
+      "zh": "一段完整的自然对话。"
+    },
+    {
+      "start": 840.96,
+      "end": 841.96,
+      "en": "You can do this.",
+      "zh": "你也可以做到。"
+    },
+    {
+      "start": 841.96,
+      "end": 845.04,
+      "en": "Let's try one more, switching the roles.",
+      "zh": "我们再试一次，交换角色。"
+    },
+    {
+      "start": 845.04,
+      "end": 846.84,
+      "en": "I'll ask you this time.",
+      "zh": "这次我来问你。"
+    },
+    {
+      "start": 846.84,
+      "end": 847.84,
+      "en": "Okay.",
+      "zh": "好的。"
+    },
+    {
+      "start": 847.84,
+      "end": 851.12,
+      "en": "So Jack, what did you do last weekend?",
+      "zh": "那么杰克，你上个周末做了什么？"
+    },
+    {
+      "start": 851.12,
+      "end": 852.12,
+      "en": "Last weekend?",
+      "zh": "上个周末？"
+    },
+    {
+      "start": 852.12,
+      "end": 854.02,
+      "en": "I went for a long walk on Saturday.",
+      "zh": "周六我去散了个长步。"
+    },
+    {
+      "start": 854.02,
+      "end": 855.72,
+      "en": "It was very relaxing.",
+      "zh": "非常放松。"
+    },
+    {
+      "start": 855.72,
+      "end": 858.24,
+      "en": "On Sunday, I just watched TV at home.",
+      "zh": "周日我就在家看电视。"
+    },
+    {
+      "start": 858.24,
+      "end": 859.74,
+      "en": "That sounds nice.",
+      "zh": "听起来不错。"
+    },
+    {
+      "start": 859.74,
+      "end": 861.6,
+      "en": "What are your plans for next week?",
+      "zh": "你下周有什么计划？"
+    },
+    {
+      "start": 861.6,
+      "end": 862.88,
+      "en": "Anything special?",
+      "zh": "有什么特别的吗？"
+    },
+    {
+      "start": 862.88,
+      "end": 865.44,
+      "en": "Next week, I have a big meeting on Tuesday.",
+      "zh": "下周，我周二有个重要的会议。"
+    },
+    {
+      "start": 865.44,
+      "end": 867.48,
+      "en": "I'm a bit nervous because of it.",
+      "zh": "我有点紧张，因为那个会议。"
+    },
+    {
+      "start": 867.48,
+      "end": 871.28,
+      "en": "But on Thursday, I'm going to a concert with friends, so that's exciting.",
+      "zh": "但周四，我要和朋友去听音乐会，所以很令人兴奋。"
+    },
+    {
+      "start": 871.28,
+      "end": 872.52,
+      "en": "A concert?",
+      "zh": "音乐会？"
+    },
+    {
+      "start": 872.52,
+      "end": 873.78,
+      "en": "That'll be fun.",
+      "zh": "那一定很有趣。"
+    },
+    {
+      "start": 873.78,
+      "end": 875.36,
+      "en": "Good luck with your meeting.",
+      "zh": "祝你会议顺利。"
+    },
+    {
+      "start": 875.36,
+      "end": 876.36,
+      "en": "Thanks.",
+      "zh": "谢谢。"
+    },
+    {
+      "start": 876.36,
+      "end": 884.8,
+      "en": "Everyone. We practiced asking about the week, describing days with adjectives, using because,",
+      "zh": "大家，我们练习了询问一周的情况，用形容词描述日子，使用因为，"
+    },
+    {
+      "start": 884.8,
+      "end": 889.04,
+      "en": "talking about past activities, and future plans.",
+      "zh": "谈论过去的活动和未来的计划。"
+    },
+    {
+      "start": 889.04,
+      "end": 893.96,
+      "en": "Try to remember just two or three of these sentences. Write them down. Use them this",
+      "zh": "试着记住其中两三个句子。把它们写下来。这周就用它们。"
+    },
+    {
+      "start": 893.96,
+      "end": 894.96,
+      "en": "week.",
+      "zh": "这周。"
+    },
+    {
+      "start": 894.96,
+      "end": 900.68,
+      "en": "Exactly. Small steps. You don't need to say everything, just start with how was your",
+      "zh": "没错。小步前进。你不需要说所有的话，先从“你这一周过得怎么样”开始。第一次这样就够了。"
+    },
+    {
+      "start": 900.68,
+      "end": 903.16,
+      "en": "week. That's enough for the first time.",
+      "zh": "你这一周过得怎么样。第一次这样就够了。"
+    },
+    {
+      "start": 903.16,
+      "end": 904.16,
+      "en": "We believe in you.",
+      "zh": "我们相信你。"
+    },
+    {
+      "start": 904.16,
+      "end": 908.0,
+      "en": "Now, let's move on to see how this works in a different situation.",
+      "zh": "现在，我们来看看这在另一种情境下是如何运作的。"
+    },
+    {
+      "start": 908.0,
+      "end": 911.6,
+      "en": "Okay, time for our vocabulary review.",
+      "zh": "好的，该进行我们的词汇复习了。"
+    },
+    {
+      "start": 911.6,
+      "end": 915.92,
+      "en": "We used a lot of useful words today when talking about our week.",
+      "zh": "今天我们在谈论一周的情况时，用到了很多有用的词。"
+    },
+    {
+      "start": 915.92,
+      "end": 920.0,
+      "en": "Let's go through them one by one, explain them simply, and practice.",
+      "zh": "让我们一个一个过一遍，简单解释一下，然后练习。"
+    },
+    {
+      "start": 920.0,
+      "end": 921.0,
+      "en": "Sound good?",
+      "zh": "听起来不错？"
+    },
+    {
+      "start": 921.0,
+      "end": 922.0,
+      "en": "Perfect.",
+      "zh": "完美。"
+    },
+    {
+      "start": 922.0,
+      "end": 925.36,
+      "en": "Let's start with a very basic but important pair.",
+      "zh": "我们先从一个非常基础但很重要的一对词开始。"
+    },
+    {
+      "start": 925.36,
+      "end": 927.8,
+      "en": "Word number one, weekday.",
+      "zh": "第一个词，工作日。"
+    },
+    {
+      "start": 927.8,
+      "end": 928.8,
+      "en": "Weekday.",
+      "zh": "工作日。"
+    },
+    {
+      "start": 928.8,
+      "end": 932.88,
+      "en": "This word means Monday, Tuesday, Wednesday, Thursday, and Friday.",
+      "zh": "这个词的意思是星期一、星期二、星期三、星期四和星期五。"
+    },
+    {
+      "start": 932.88,
+      "end": 937.04,
+      "en": "Right. The days most people work or go to school. So you can say,",
+      "zh": "对。大多数人工作或上学的那些天。所以你可以说，"
+    },
+    {
+      "start": 937.04,
+      "end": 939.76,
+      "en": "on a weekday, I wake up early.",
+      "zh": "在工作日，我起得很早。"
+    },
+    {
+      "start": 939.76,
+      "end": 943.6,
+      "en": "My sentence? I'm usually very busy on weekdays.",
+      "zh": "我的句子？我在工作日通常很忙。"
+    },
+    {
+      "start": 943.6,
+      "end": 948.32,
+      "en": "Good. And the opposite is our next word, weekend.",
+      "zh": "好。而它的反义词是我们下一个词，周末。"
+    },
+    {
+      "start": 948.32,
+      "end": 951.2,
+      "en": "Weekend. This is Saturday and Sunday.",
+      "zh": "周末。这是星期六和星期日。"
+    },
+    {
+      "start": 951.2,
+      "end": 957.6,
+      "en": "Yes. The days for rest and fun. I love the weekend because I can sleep late.",
+      "zh": "是的。休息和娱乐的日子。我喜欢周末，因为我可以睡懒觉。"
+    },
+    {
+      "start": 957.6,
+      "end": 961.12,
+      "en": "What are your plans for the weekend? That's a very useful question.",
+      "zh": "你周末有什么计划？这是一个非常实用的问题。"
+    },
+    {
+      "start": 961.12,
+      "end": 964.96,
+      "en": "It is. Okay, word three. Busy.",
+      "zh": "确实。好的，第三个词。忙。"
+    },
+    {
+      "start": 964.96,
+      "end": 970.4,
+      "en": "Busy. This means you have many things to do. No free time. You are not free.",
+      "zh": "忙。这意味着你有很多事情要做。没有空闲时间。你没空。"
+    },
+    {
+      "start": 970.4,
+      "end": 975.44,
+      "en": "For example, my Monday was very busy. I had many meetings.",
+      "zh": "例如，我星期一很忙。我有很多会议。"
+    },
+    {
+      "start": 975.44,
+      "end": 978.16,
+      "en": "Or I can't talk now. I'm busy.",
+      "zh": "或者我现在没法说话，我很忙。"
+    },
+    {
+      "start": 978.16,
+      "end": 982.8,
+      "en": "The opposite of busy is word four. Quiet.",
+      "zh": "“忙”的反义词是第四个词：安静。"
+    },
+    {
+      "start": 982.8,
+      "end": 988.48,
+      "en": "Quiet. In this case, it means not busy. Calm with not many things happening.",
+      "zh": "安静。在这里的意思是没事做，平静，没什么事发生。"
+    },
+    {
+      "start": 988.48,
+      "end": 991.76,
+      "en": "I hope tomorrow is a quiet day at the office.",
+      "zh": "我希望明天在办公室是个清闲的日子。"
+    },
+    {
+      "start": 991.76,
+      "end": 994.12,
+      "en": "Now a word about future things.",
+      "zh": "现在说说关于未来事情的词。"
+    },
+    {
+      "start": 994.12,
+      "end": 996.44,
+      "en": "Word five, plans.",
+      "zh": "第五个词：计划。"
+    },
+    {
+      "start": 996.44,
+      "end": 999.88,
+      "en": "Plans are the things you want to do in the future.",
+      "zh": "计划是你想在将来做的事情。"
+    },
+    {
+      "start": 999.88,
+      "end": 1001.6,
+      "en": "Your ideas for later.",
+      "zh": "你对以后的一些想法。"
+    },
+    {
+      "start": 1001.6,
+      "end": 1003.52,
+      "en": "What are your plans for tonight?",
+      "zh": "你今晚有什么计划？"
+    },
+    {
+      "start": 1003.52,
+      "end": 1006.36,
+      "en": "My plans for the weekend are to relax.",
+      "zh": "我周末的计划是放松一下。"
+    },
+    {
+      "start": 1006.36,
+      "end": 1009.52,
+      "en": "Notice we often say plans for.",
+      "zh": "注意我们经常说“for plans”。"
+    },
+    {
+      "start": 1009.52,
+      "end": 1010.24,
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "start": 1010.24,
+      "end": 1013.32,
+      "en": "Now a word about feelings from our conversation.",
+      "zh": "现在说说我们对话中涉及的感觉的词。"
+    },
+    {
+      "start": 1013.32,
+      "end": 1015.64,
+      "en": "Word six, relieved.",
+      "zh": "第六个词：如释重负。"
+    },
+    {
+      "start": 1015.64,
+      "end": 1018.2,
+      "en": "Relieved. This is a feeling.",
+      "zh": "如释重负。这是一种感觉。"
+    },
+    {
+      "start": 1018.2,
+      "end": 1023.56,
+      "en": "You feel relieved when you are happy because a problem or something difficult is finished.",
+      "zh": "当问题或困难的事情结束时，你会感到如释重负，心里很高兴。"
+    },
+    {
+      "start": 1023.56,
+      "end": 1027.0,
+      "en": "I felt relieved when I finished my big work project.",
+      "zh": "完成那个大项目后，我感到如释重负。"
+    },
+    {
+      "start": 1027.0,
+      "end": 1029.8,
+      "en": "I was relieved when I found my lost keys.",
+      "zh": "找到我丢失的钥匙时，我感到如释重负。"
+    },
+    {
+      "start": 1029.8,
+      "end": 1033.16,
+      "en": "It's a happy, relaxed feeling after worry.",
+      "zh": "这是一种在担忧之后感到高兴、放松的感觉。"
+    },
+    {
+      "start": 1033.16,
+      "end": 1034.92,
+      "en": "Word 7, stressed.",
+      "zh": "第七个词：有压力的。"
+    },
+    {
+      "start": 1035.64,
+      "end": 1039.64,
+      "en": "Stressed. This is another feeling, the opposite of relieved.",
+      "zh": "有压力的。这是另一种感觉，是如释重负的反义词。"
+    },
+    {
+      "start": 1039.64,
+      "end": 1043.64,
+      "en": "You feel stressed when you have too much to do or a big problem.",
+      "zh": "当你事情太多或遇到大问题时会感到有压力。"
+    },
+    {
+      "start": 1043.64,
+      "end": 1046.04,
+      "en": "It's a feeling of pressure or worry.",
+      "zh": "这是一种感到压力或担忧的情绪。"
+    },
+    {
+      "start": 1046.04,
+      "end": 1048.84,
+      "en": "I feel stressed before a big exam.",
+      "zh": "在大考前我会感到有压力。"
+    },
+    {
+      "start": 1048.84,
+      "end": 1052.04,
+      "en": "She was stressed because her computer wasn't working.",
+      "zh": "她因为电脑坏了而感到有压力。"
+    },
+    {
+      "start": 1052.04,
+      "end": 1053.84,
+      "en": "Let's talk about activities.",
+      "zh": "我们来谈谈活动。"
+    },
+    {
+      "start": 1053.84,
+      "end": 1055.04,
+      "en": "Word 8.",
+      "zh": "单词8。"
+    },
+    {
+      "start": 1055.04,
+      "end": 1056.24,
+      "en": "Manage.",
+      "zh": "Manage（管理/应付）。"
+    },
+    {
+      "start": 1056.24,
+      "end": 1057.24,
+      "en": "Manage.",
+      "zh": "Manage（管理/应付）。"
+    },
+    {
+      "start": 1057.24,
+      "end": 1061.94,
+      "en": "This means to handle something, to deal with it, often when it is difficult.",
+      "zh": "它的意思是处理某事，应对某事，通常指在困难的情况下。"
+    },
+    {
+      "start": 1061.94,
+      "end": 1065.24,
+      "en": "I have to manage my time carefully when I'm busy.",
+      "zh": "我忙的时候必须仔细管理我的时间。"
+    },
+    {
+      "start": 1065.24,
+      "end": 1067.34,
+      "en": "Did you manage to fix your computer?",
+      "zh": "你设法修好你的电脑了吗？"
+    },
+    {
+      "start": 1067.34,
+      "end": 1069.64,
+      "en": "It's like, were you able to do it?",
+      "zh": "就像问，你有没有做到？"
+    },
+    {
+      "start": 1069.64,
+      "end": 1070.84,
+      "en": "Word 9.",
+      "zh": "单词9。"
+    },
+    {
+      "start": 1070.84,
+      "end": 1071.84,
+      "en": "Productive.",
+      "zh": "Productive（多产的/富有成效的）。"
+    },
+    {
+      "start": 1071.84,
+      "end": 1072.84,
+      "en": "Productive.",
+      "zh": "Productive（多产的/富有成效的）。"
+    },
+    {
+      "start": 1072.84,
+      "end": 1074.04,
+      "en": "A great word.",
+      "zh": "一个很棒的词。"
+    },
+    {
+      "start": 1074.04,
+      "end": 1078.2,
+      "en": "It means you did a lot of useful work. You finished many things.",
+      "zh": "它的意思是做了很多有用的工作，完成了很多事情。"
+    },
+    {
+      "start": 1078.2,
+      "end": 1081.96,
+      "en": "I had a very productive day. I wrote three reports.",
+      "zh": "我度过了非常富有成效的一天，我写了三份报告。"
+    },
+    {
+      "start": 1081.96,
+      "end": 1085.4,
+      "en": "I hope tomorrow is more productive than today was.",
+      "zh": "我希望明天比今天更有成效。"
+    },
+    {
+      "start": 1085.4,
+      "end": 1091.32,
+      "en": "And finally, a very common and useful word, word ten, already.",
+      "zh": "最后，一个非常常见且有用的词，单词10，already（已经）。"
+    },
+    {
+      "start": 1091.32,
+      "end": 1097.48,
+      "en": "Already. We use this to say something happened before now, or sooner than we expected.",
+      "zh": "Already（已经）。我们用这个词来表示某事发生在现在之前，或者比我们预期的更早。"
+    },
+    {
+      "start": 1097.48,
+      "end": 1100.76,
+      "en": "It's only 9 a.m. and I'm already tired.",
+      "zh": "现在才早上9点，我就已经累了。"
+    },
+    {
+      "start": 1100.76,
+      "end": 1106.28,
+      "en": "I've already finished my lunch. It's a small word that's very common in conversation.",
+      "zh": "我已经吃完午饭了。这是一个在对话中非常常见的小词。"
+    },
+    {
+      "start": 1106.28,
+      "end": 1109.72,
+      "en": "Let's do a quick recap. Repeat after us, everyone.",
+      "zh": "我们来快速回顾一下。大家跟着我们重复。"
+    },
+    {
+      "start": 1109.72,
+      "end": 1112.76,
+      "en": "Weekday. On a weekday, I work.",
+      "zh": "Weekday（工作日）。在工作日，我工作。"
+    },
+    {
+      "start": 1112.76,
+      "end": 1115.4,
+      "en": "Weekend. I relax on the weekend.",
+      "zh": "Weekend（周末）。我在周末放松。"
+    },
+    {
+      "start": 1115.4,
+      "end": 1118.04,
+      "en": "Busy. I am busy on Thursday.",
+      "zh": "Busy（忙碌）。我在周四很忙。"
+    },
+    {
+      "start": 1118.04,
+      "end": 1121.0,
+      "en": "Quiet. I hope Saturday is quiet.",
+      "zh": "Quiet（安静）。我希望周六很安静。"
+    },
+    {
+      "start": 1121.0,
+      "end": 1123.32,
+      "en": "Plans. What are your plans?",
+      "zh": "Plans（计划）。你有什么计划？"
+    },
+    {
+      "start": 1123.32,
+      "end": 1126.52,
+      "en": "Relieved. I felt relieved after the meeting.",
+      "zh": "松了口气。开完会后，我感到轻松多了。"
+    },
+    {
+      "start": 1126.52,
+      "end": 1129.8,
+      "en": "Stressed. I am stressed before I travel.",
+      "zh": "压力大。我出门旅行前总是压力很大。"
+    },
+    {
+      "start": 1129.8,
+      "end": 1132.68,
+      "en": "Manage. Can you manage all that work?",
+      "zh": "应付得来。你能应付得了所有那些工作吗？"
+    },
+    {
+      "start": 1132.68,
+      "end": 1136.12,
+      "en": "Productive. Tuesday was a productive day.",
+      "zh": "高效。周二那天我效率很高。"
+    },
+    {
+      "start": 1136.12,
+      "end": 1139.4,
+      "en": "Already. I've already seen that movie.",
+      "zh": "已经。那部电影我已经看过了。"
+    },
+    {
+      "start": 1139.4,
+      "end": 1143.4,
+      "en": "Wonderful. Try to use just one or two of these words this week.",
+      "zh": "太棒了。这周试着只用其中一两个词。"
+    },
+    {
+      "start": 1143.4,
+      "end": 1145.0,
+      "en": "It will help you remember.",
+      "zh": "这样能帮你记住。"
+    },
+    {
+      "start": 1145.0,
+      "end": 1148.92,
+      "en": "Yes, learning is like building a house, one word at a time.",
+      "zh": "没错，学习就像盖房子，一次只砌一块砖。"
+    },
+    {
+      "start": 1148.92,
+      "end": 1149.88,
+      "en": "You're all doing great.",
+      "zh": "你们大家都做得很棒。"
+    },
+    {
+      "start": 1151.48,
+      "end": 1154.92,
+      "en": "Wow, we have talked for a long time.",
+      "zh": "哇，我们聊了好久了。"
+    },
+    {
+      "start": 1154.92,
+      "end": 1158.12,
+      "en": "We really have, but it was so much fun.",
+      "zh": "确实聊了很久，但特别开心。"
+    },
+    {
+      "start": 1158.12,
+      "end": 1161.32,
+      "en": "I feel like I know your week very well now, Emma.",
+      "zh": "我现在感觉非常了解你这一周的情况了，艾玛。"
+    },
+    {
+      "start": 1161.32,
+      "end": 1165.72,
+      "en": "And I know all about your rainy Wednesday and your football victory.",
+      "zh": "我也全都知道你那个下雨的周三和你的足球胜利了。"
+    },
+    {
+      "start": 1165.72,
+      "end": 1169.8,
+      "en": "But more importantly, I hope our friends watching feel more confident.",
+      "zh": "但更重要的是，我希望正在观看的朋友们能更自信。"
+    },
+    {
+      "start": 1169.8,
+      "end": 1170.8,
+      "en": "Absolutely.",
+      "zh": "当然。"
+    },
+    {
+      "start": 1170.8,
+      "end": 1173.32,
+      "en": "Let's take a moment to wrap everything up.",
+      "zh": "让我们花点时间总结一下。"
+    },
+    {
+      "start": 1173.32,
+      "end": 1175.6,
+      "en": "What was the big goal of today's lesson?",
+      "zh": "今天课程的主要目标是什么？"
+    },
+    {
+      "start": 1175.6,
+      "end": 1179.12,
+      "en": "The goal was to learn how to talk about your week in English.",
+      "zh": "目标是学习如何用英语谈论你的一周。"
+    },
+    {
+      "start": 1179.12,
+      "end": 1182.24,
+      "en": "It's something we do all the time in real life.",
+      "zh": "这是我们在现实生活中经常做的事。"
+    },
+    {
+      "start": 1182.24,
+      "end": 1183.24,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1183.24,
+      "end": 1184.44,
+      "en": "So what did we practice?",
+      "zh": "那我们练习了什么？"
+    },
+    {
+      "start": 1184.44,
+      "end": 1186.56,
+      "en": "First, we learned the key questions.",
+      "zh": "首先，我们学习了关键问题。"
+    },
+    {
+      "start": 1186.56,
+      "end": 1188.0,
+      "en": "Can you remember one, Emma?",
+      "zh": "你能记得一个吗，艾玛？"
+    },
+    {
+      "start": 1188.0,
+      "end": 1194.0,
+      "en": "Of course, the simplest one, how was your week, or how was your Monday?",
+      "zh": "当然，最简单的那个：你这一周过得怎么样，或者你周一过得怎么样？"
+    },
+    {
+      "start": 1194.0,
+      "end": 1195.0,
+      "en": "Perfect start.",
+      "zh": "完美的开始。"
+    },
+    {
+      "start": 1195.0,
+      "end": 1197.68,
+      "en": "Then we learned how to answer with some simple descriptions.",
+      "zh": "然后我们学习了如何用简单的描述来回答。"
+    },
+    {
+      "start": 1197.68,
+      "end": 1205.04,
+      "en": "We used words like busy, quiet, good, great, and my favorite, disaster.",
+      "zh": "我们用了忙碌、安静、好、很棒这些词，还有我最喜欢的词——糟糕透顶。"
+    },
+    {
+      "start": 1205.04,
+      "end": 1207.92,
+      "en": "Let's hope your next week has fewer disasters.",
+      "zh": "希望你的下一周少一些糟糕的事。"
+    },
+    {
+      "start": 1207.92,
+      "end": 1211.4,
+      "en": "We also practiced using because to give a reason.",
+      "zh": "我们还练习了用 because 来给出理由。"
+    },
+    {
+      "start": 1211.4,
+      "end": 1214.24,
+      "en": "It was good because I saw my friend.",
+      "zh": "那周很好，因为我见到了我的朋友。"
+    },
+    {
+      "start": 1214.24,
+      "end": 1217.4,
+      "en": "It was stressful because I had a meeting.",
+      "zh": "那周压力很大，因为我有个会议。"
+    },
+    {
+      "start": 1217.4,
+      "end": 1219.36,
+      "en": "That's a powerful little word.",
+      "zh": "这是一个很有用的小词。"
+    },
+    {
+      "start": 1219.36,
+      "end": 1221.56,
+      "en": "It makes your talking more interesting.",
+      "zh": "它能让你的谈话更有趣。"
+    },
+    {
+      "start": 1221.56,
+      "end": 1223.68,
+      "en": "Then we moved into different times.",
+      "zh": "然后我们进入了不同的时态。"
+    },
+    {
+      "start": 1223.68,
+      "end": 1224.68,
+      "en": "Past and future.",
+      "zh": "过去和将来。"
+    },
+    {
+      "start": 1224.68,
+      "end": 1225.68,
+      "en": "Right.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1225.68,
+      "end": 1228.0,
+      "en": "For the past, we talked about what we did.",
+      "zh": "对于过去，我们谈论了我们做了什么。"
+    },
+    {
+      "start": 1228.0,
+      "end": 1229.0,
+      "en": "I worked.",
+      "zh": "我工作了。"
+    },
+    {
+      "start": 1229.0,
+      "end": 1230.0,
+      "en": "I cleaned.",
+      "zh": "我打扫了卫生。"
+    },
+    {
+      "start": 1230.0,
+      "end": 1231.0,
+      "en": "I went hiking.",
+      "zh": "我去徒步旅行了。"
+    },
+    {
+      "start": 1231.0,
+      "end": 1232.0,
+      "en": "I watched a movie.",
+      "zh": "我看了一部电影。"
+    },
+    {
+      "start": 1232.0,
+      "end": 1234.4,
+      "en": "And for the future, we talked about plans.",
+      "zh": "对于将来，我们谈论了计划。"
+    },
+    {
+      "start": 1234.4,
+      "end": 1241.72,
+      "en": "I'm going to, or I plan to, or I might visit my family, cook a curry, watch a football",
+      "zh": "我打算，或者我计划，或者我可能会去看望家人、做咖喱、看足球"
+    },
+    {
+      "start": 1241.72,
+      "end": 1242.95,
+      "en": "match.",
+      "zh": "比赛。"
+    },
+    {
+      "start": 1242.95,
+      "end": 1246.71,
+      "en": "We saw it in a long, natural conversation between us.",
+      "zh": "我们在我们之间的一段自然长对话中看到了这些用法。"
+    },
+    {
+      "start": 1246.71,
+      "end": 1251.23,
+      "en": "Then we saw how it works in a different place, like at the office water cooler.",
+      "zh": "然后我们看到了它在不同场景下的用法，比如在办公室的水房。"
+    },
+    {
+      "start": 1251.23,
+      "end": 1256.65,
+      "en": "And we learned some super useful vocabulary words like weekday, weekend, relieved, and",
+      "zh": "我们还学习了一些非常实用的词汇，比如工作日、周末、如释重负和"
+    },
+    {
+      "start": 1256.65,
+      "end": 1257.65,
+      "en": "productive.",
+      "zh": "富有成效的。"
+    },
+    {
+      "start": 1257.65,
+      "end": 1262.31,
+      "en": "I think if you can remember just half of that, you'll be able to have a real conversation",
+      "zh": "我觉得如果你能记住其中的一半，你就能就你的周情况进行真正的对话"
+    },
+    {
+      "start": 1262.31,
+      "end": 1263.59,
+      "en": "about your week.",
+      "zh": "了。"
+    },
+    {
+      "start": 1263.59,
+      "end": 1264.59,
+      "en": "I agree.",
+      "zh": "我同意。"
+    },
+    {
+      "start": 1264.59,
+      "end": 1266.99,
+      "en": "The most important thing is to try.",
+      "zh": "最重要的是去尝试。"
+    },
+    {
+      "start": 1266.99,
+      "end": 1268.19,
+      "en": "Don't worry about being perfect.",
+      "zh": "别担心是否完美。"
+    },
+    {
+      "start": 1268.19,
+      "end": 1269.95,
+      "en": "My English isn't perfect.",
+      "zh": "我的英语并不完美。"
+    },
+    {
+      "start": 1269.95,
+      "end": 1271.91,
+      "en": "It's true, it's not.",
+      "zh": "确实，它不完美。"
+    },
+    {
+      "start": 1271.91,
+      "end": 1273.5,
+      "en": "Hey!",
+      "zh": "嘿！"
+    },
+    {
+      "start": 1273.5,
+      "end": 1276.44,
+      "en": "But really, the goal is communication.",
+      "zh": "但说真的，目标是交流。"
+    },
+    {
+      "start": 1276.44,
+      "end": 1279.08,
+      "en": "If someone understands you, that's a win.",
+      "zh": "如果别人能听懂你，那就是胜利。"
+    },
+    {
+      "start": 1279.08,
+      "end": 1280.68,
+      "en": "A big win.",
+      "zh": "大胜利。"
+    },
+    {
+      "start": 1280.68,
+      "end": 1284.12,
+      "en": "Now before we finish, it's time for our favorite part.",
+      "zh": "现在，在结束之前，到了我们最喜欢的环节。"
+    },
+    {
+      "start": 1284.12,
+      "end": 1286.44,
+      "en": "The question of the day.",
+      "zh": "今日一问。"
+    },
+    {
+      "start": 1286.44,
+      "end": 1289.42,
+      "en": "Today's question is very connected to our topic.",
+      "zh": "今天的问题与我们的主题紧密相关。"
+    },
+    {
+      "start": 1289.42,
+      "end": 1291.64,
+      "en": "We want you to answer in the comments.",
+      "zh": "我们希望你在评论区回答。"
+    },
+    {
+      "start": 1291.64,
+      "end": 1297.68,
+      "en": "Today's question is, what is one thing that made you happy or smile this week?",
+      "zh": "今天的问题是：这周有什么事让你感到开心或微笑？"
+    },
+    {
+      "start": 1297.68,
+      "end": 1300.2,
+      "en": "It can be anything, big or small.",
+      "zh": "什么都行，大事小事都可以。"
+    },
+    {
+      "start": 1300.2,
+      "end": 1305.54,
+      "en": "Maybe you had a nice coffee, maybe you talked to a friend, maybe you finished some work.",
+      "zh": "也许你喝了一杯好咖啡，也许你和朋友聊了天，也许你完成了一些工作。"
+    },
+    {
+      "start": 1305.54,
+      "end": 1309.62,
+      "en": "Maybe you didn't lose your lunch or get caught in the rain like a certain someone.",
+      "zh": "也许你没有像某人那样把午饭弄洒或淋成落汤鸡。"
+    },
+    {
+      "start": 1309.62,
+      "end": 1310.62,
+      "en": "Very funny.",
+      "zh": "真幽默。"
+    },
+    {
+      "start": 1310.62,
+      "end": 1312.46,
+      "en": "Please, tell us your happy thing.",
+      "zh": "请告诉我们你的开心事。"
+    },
+    {
+      "start": 1312.46,
+      "end": 1315.74,
+      "en": "We love reading your comments and learning about your weeks.",
+      "zh": "我们喜欢阅读你们的评论，了解你们的一周。"
+    },
+    {
+      "start": 1315.74,
+      "end": 1320.9,
+      "en": "It makes us feel connected to all of you all over the world, so please say hello down there.",
+      "zh": "这让我们感觉与全球各地的你们紧密相连，所以请在下面打个招呼。"
+    },
+    {
+      "start": 1320.9,
+      "end": 1325.38,
+      "en": "And while you're there, if you found this video helpful, please give it a thumbs up.",
+      "zh": "既然你都在那儿了，如果觉得这个视频有帮助，请点个赞。"
+    },
+    {
+      "start": 1325.38,
+      "end": 1327.78,
+      "en": "It helps other learners find us.",
+      "zh": "这能帮其他学习者找到我们。"
+    },
+    {
+      "start": 1327.78,
+      "end": 1331.54,
+      "en": "And if you haven't yet, hit that subscribe button and little bell.",
+      "zh": "如果你还没订阅，请点击订阅按钮和小铃铛。"
+    },
+    {
+      "start": 1331.54,
+      "end": 1336.68,
+      "en": "That way, you won't miss our next video where we practice another everyday conversation.",
+      "zh": "这样你就不会错过我们的下一个视频，在那里我们将练习另一段日常对话。"
+    },
+    {
+      "start": 1336.68,
+      "end": 1338.98,
+      "en": "What are we doing next time, Jack?",
+      "zh": "下次我们要做什么，杰克？"
+    },
+    {
+      "start": 1338.98,
+      "end": 1343.1,
+      "en": "Next time, we're going to learn how to talk about our hobbies and what we like to do for",
+      "zh": "下次，我们将学习如何谈论我们的爱好以及我们喜欢做的"
+    },
+    {
+      "start": 1343.1,
+      "end": 1344.1,
+      "en": "fun.",
+      "zh": "娱乐活动。"
+    },
+    {
+      "start": 1344.1,
+      "end": 1345.1,
+      "en": "Oh, that's a good one.",
+      "zh": "哦，这个主意不错。"
+    },
+    {
+      "start": 1345.1,
+      "end": 1347.82,
+      "en": "I can talk about football for hours.",
+      "zh": "我可以聊好几个小时的足球。"
+    },
+    {
+      "start": 1347.82,
+      "end": 1348.82,
+      "en": "I know you can.",
+      "zh": "我知道你可以。"
+    },
+    {
+      "start": 1348.82,
+      "end": 1351.96,
+      "en": "We'll have to manage your time.",
+      "zh": "我们得帮你控制一下时间。"
+    },
+    {
+      "start": 1351.96,
+      "end": 1357.68,
+      "en": "So from both of us, thank you so, so much for spending this time with us today practicing",
+      "zh": "所以，我们俩都要非常感谢你今天抽出时间和我们在一起练习"
+    },
+    {
+      "start": 1357.68,
+      "end": 1359.0,
+      "en": "your English.",
+      "zh": "英语。"
+    },
+    {
+      "start": 1359.0,
+      "end": 1362.54,
+      "en": "You are doing something amazing by learning a new language.",
+      "zh": "学习一门新语言，你正在做一件了不起的事。"
+    },
+    {
+      "start": 1362.54,
+      "end": 1364.42,
+      "en": "Be proud of yourself.",
+      "zh": "为你自己感到骄傲吧。"
+    },
+    {
+      "start": 1364.42,
+      "end": 1365.54,
+      "en": "Keep practicing.",
+      "zh": "继续练习。"
+    },
+    {
+      "start": 1365.54,
+      "end": 1368.62,
+      "en": "Try asking one person, how is your week this week?",
+      "zh": "试着问一个人：你这周过得怎么样？"
+    },
+    {
+      "start": 1368.62,
+      "end": 1369.62,
+      "en": "In English.",
+      "zh": "用英语问。"
+    },
+    {
+      "start": 1369.62,
+      "end": 1370.62,
+      "en": "Yes.",
+      "zh": "对。"
+    },
+    {
+      "start": 1370.62,
+      "end": 1372.3,
+      "en": "Take that small step.",
+      "zh": "迈出这小小的一步。"
+    },
+    {
+      "start": 1372.3,
+      "end": 1373.54,
+      "en": "We believe in you.",
+      "zh": "我们相信你。"
+    },
+    {
+      "start": 1373.54,
+      "end": 1374.54,
+      "en": "Okay.",
+      "zh": "好的。"
+    },
+    {
+      "start": 1374.54,
+      "end": 1375.74,
+      "en": "I think that's everything.",
+      "zh": "我想就这样了。"
+    },
+    {
+      "start": 1375.74,
+      "end": 1377.58,
+      "en": "Have a wonderful week, everyone.",
+      "zh": "祝大家度过美好的一周。"
+    },
+    {
+      "start": 1377.58,
+      "end": 1378.86,
+      "en": "Be kind to yourselves.",
+      "zh": "善待自己。"
+    },
+    {
+      "start": 1378.86,
+      "end": 1379.46,
+      "en": "Goodbye.",
+      "zh": "再见。"
+    }
+  ],
+  "expressions": [
+    {
+      "sentence": 20,
+      "en": "My week was a real mix, you know?",
+      "zh": "我这周真是好坏参半，你知道吗？",
+      "usage": "描述一周经历有好有坏",
+      "id": 1
+    },
+    {
+      "sentence": 38,
+      "en": "Your fingers must be tired.",
+      "zh": "你的手指肯定累坏了。",
+      "usage": "推测对方身体状态，表达同情",
+      "id": 2
+    },
+    {
+      "sentence": 46,
+      "en": "I need to finish it next week, so I felt a little stressed on Monday evening.",
+      "zh": "所以我周一晚上感到有点压力。",
+      "usage": "解释感到压力的原因",
+      "id": 3
+    },
+    {
+      "sentence": 58,
+      "en": "That sounds fun, and maybe delicious for me.",
+      "zh": "听起来很有趣，也许对我来说会很美味。",
+      "usage": "对别人的计划表示期待和兴趣",
+      "id": 4
+    },
+    {
+      "sentence": 81,
+      "en": "Everything went wrong.",
+      "zh": "一切都不顺利。",
+      "usage": "描述糟糕的一天或经历",
+      "id": 5
+    },
+    {
+      "sentence": 101,
+      "en": "Your Wednesday was a disaster.",
+      "zh": "你的周三简直是一场灾难。",
+      "usage": "形容非常糟糕的一天",
+      "id": 6
+    },
+    {
+      "sentence": 129,
+      "en": "After a bad day, a good day always comes.",
+      "zh": "糟糕的一天过后，好日子总会到来。",
+      "usage": "安慰他人，表达乐观态度",
+      "id": 7
+    },
+    {
+      "sentence": 142,
+      "en": "You mean you are sore today?",
+      "zh": "你的意思是说你今天浑身酸痛？",
+      "usage": "确认对方身体感受（如运动后）",
+      "id": 8
+    },
+    {
+      "sentence": 187,
+      "en": "The easiest way, how was your week?",
+      "zh": "最简单的方法是问：你这一周过得怎么样？",
+      "usage": "询问对方一周的整体感受",
+      "id": 9
+    },
+    {
+      "sentence": 249,
+      "en": "What are you going to do this weekend, Jack?",
+      "zh": "杰克，你这周末打算做什么？",
+      "usage": "询问对方未来的周末计划",
+      "id": 10
+    },
+    {
+      "sentence": 251,
+      "en": "I'll probably relax on Sunday.",
+      "zh": "我周日可能会放松一下。",
+      "usage": "用 probably 表达对未来可能性的推测",
+      "id": 11
+    },
+    {
+      "sentence": 254,
+      "en": "You can also use I might, which means maybe.",
+      "zh": "你也可以用 I might，意思是也许。",
+      "usage": "介绍表达不确定性的口语句型",
+      "id": 12
+    },
+    {
+      "sentence": 261,
+      "en": "How was your week?",
+      "zh": "你这周过得怎么样？",
+      "usage": "最通用的询问近期生活/工作状态的开场白",
+      "id": 13
+    },
+    {
+      "sentence": 262,
+      "en": "It was pretty good.",
+      "zh": "过得还不错。",
+      "usage": "对近况给予积极但不过分夸张的评价",
+      "id": 14
+    },
+    {
+      "sentence": 266,
+      "en": "Wednesday was terrible because I lost my keys, but Friday was great.",
+      "zh": "周三糟透了，因为我丢了钥匙，但周五很棒。",
+      "usage": "使用 because 连接原因和结果，描述具体经历",
+      "id": 15
+    },
+    {
+      "sentence": 286,
+      "en": "It was very relaxing.",
+      "zh": "非常放松。",
+      "usage": "用形容词描述活动带来的感受",
+      "id": 16
+    },
+    {
+      "sentence": 289,
+      "en": "What are your plans for next week?",
+      "zh": "你下周有什么计划？",
+      "usage": "询问对方未来的安排",
+      "id": 17
+    },
+    {
+      "sentence": 292,
+      "en": "I'm a bit nervous because of it.",
+      "zh": "我有点紧张，因为要开会。",
+      "usage": "表达因特定事件产生的情绪",
+      "id": 18
+    },
+    {
+      "sentence": 321,
+      "en": "What are your plans for the weekend? That's a very useful question.",
+      "zh": "你周末有什么计划？这是个很实用的问题。",
+      "usage": "强调该句型在日常对话中的高频实用性",
+      "id": 19
+    },
+    {
+      "sentence": 398,
+      "en": "Of course, the simplest one, how was your week, or how was your Monday?",
+      "zh": "当然，最简单的一句是：你这周过得怎么样，或者你这周一过得怎么样？",
+      "usage": "总结并推荐最基础、最安全的寒暄问句",
+      "id": 20
+    }
+  ]
+}

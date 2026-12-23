@@ -1,0 +1,15 @@
+{
+  "name": "慢速英语 · 精听与复述",
+  "short_name": "慢速英语",
+  "description": "逐句精听、看中文复述、口语即时检验",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f7fa",
+  "theme_color": "#2563eb",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

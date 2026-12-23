@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#2563eb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="慢速英语">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<title>慢速英语 · 精听与复述</title>
+<style>
+:root{
+  --bg:#f5f7fa; --card:#ffffff; --line:#e5e9f0; --text:#1f2937; --sub:#6b7280;
+  --blue:#2563eb; --blue-bg:#eff6ff; --green:#15803d; --green-bg:#f0fdf4;
+  --amber:#b45309; --amber-bg:#fffbeb; --red:#b91c1c; --red-bg:#fef2f2;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.app{max-width:480px;margin:0 auto;min-height:100vh;background:var(--bg);padding-bottom:76px}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:12px 16px;position:sticky;top:0;z-index:10}
+.eyebrow{font-size:12px;color:var(--blue);font-weight:600;letter-spacing:.02em}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font-size:16px;margin:2px 0 0;font-weight:600;line-height:1.35;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.icon-btn{border:1px solid var(--line);background:var(--card);color:var(--blue);border-radius:9px;padding:5px 10px;font:12px inherit;cursor:pointer;flex:none}
+main{padding:14px 16px}
+section{display:none}
+section.active{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.row{display:flex;align-items:center;gap:8px}
+.between{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.muted{color:var(--sub);font-size:13px}
+.small{font-size:12px}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;padding:8px 12px;font-size:14px;cursor:pointer;font-family:inherit}
+.btn:active{opacity:.7}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.pill{border-radius:999px;padding:6px 12px;font-size:13px}
+.btn.on{background:var(--blue-bg);border-color:var(--blue);color:var(--blue)}
+.btn:disabled{opacity:.45;cursor:default}
+.bar{height:5px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--blue);width:0;transition:width .2s}
+.sentence-en{font-size:21px;font-weight:600;line-height:1.45;margin:10px 0 8px;word-break:break-word}
+.sentence-zh{font-size:15px;color:var(--sub);line-height:1.6}
+.hidden{display:none!important}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.play{width:52px;height:52px;border-radius:50%;border:none;background:var(--blue);color:#fff;font-size:16px;font-weight:600;cursor:pointer;flex:none}
+.nav-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:16px;color:var(--text)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 11px;font-size:12px;color:var(--sub);cursor:pointer}
+.chip.on{background:var(--blue-bg);border-color:var(--blue);color:var(--blue);font-weight:600}
+.lines{max-height:330px;overflow-y:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.line{padding:9px 12px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13px;line-height:1.5}
+.line:last-child{border-bottom:none}
+.line .num{color:var(--sub);font-size:11px;margin-right:6px}
+.line.cur{background:var(--blue-bg);color:var(--blue);font-weight:600}
+.line .zh{display:block;color:var(--sub);font-size:12px;font-weight:400;margin-top:2px}
+.prompt{font-size:20px;font-weight:600;line-height:1.5;margin:8px 0 4px}
+.hint-box{background:var(--amber-bg);color:var(--amber);border-radius:10px;padding:10px 12px;font-size:14px;margin:10px 0;line-height:1.6;display:none}
+.hint-box.show{display:block}
+textarea{width:100%;min-height:76px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:15px/1.5 inherit;resize:vertical;background:var(--card);color:var(--text)}
+textarea:focus{outline:2px solid var(--blue-bg);border-color:var(--blue)}
+.feedback{border-radius:12px;padding:12px 14px;margin-top:12px;display:none}
+.feedback.show{display:block}
+.feedback.good{background:var(--green-bg);color:var(--green)}
+.feedback.mid{background:var(--amber-bg);color:var(--amber)}
+.feedback.bad{background:var(--red-bg);color:var(--red)}
+.feedback .ref{color:var(--text);font-size:15px;font-weight:600;margin-top:6px;line-height:1.5}
+.feedback .miss{color:var(--red);font-weight:600}
+.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:12px}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.metric .v{font-size:26px;font-weight:600;color:var(--blue);line-height:1.2}
+.metric .k{font-size:12px;color:var(--sub);margin-top:4px}
+.item{padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.item:last-child{border-bottom:none}
+.item .zh{font-weight:500}
+.item .en{color:var(--sub);font-size:13px;margin-top:2px}
+nav.tabbar{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;background:var(--card);border-top:1px solid var(--line);display:flex;z-index:20}
+nav.tabbar button{flex:1;border:none;background:none;padding:10px 0 12px;font:13px/1.3 inherit;color:var(--sub);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px}
+nav.tabbar button.active{color:var(--blue);font-weight:600}
+nav.tabbar .dot{width:20px;height:20px;border-radius:6px;border:1.6px solid currentColor;display:inline-block}
+.warn{background:var(--red-bg);color:var(--red);padding:10px 12px;border-radius:10px;font-size:13px}
+.mic.rec{background:var(--red);border-color:var(--red);color:#fff}
+.score{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+.score .big{font-size:24px;font-weight:600}
+.score .unit{font-size:12px;opacity:.85}
+.subscore{font-size:12px;line-height:1.7;opacity:.9}
+.tip{color:var(--sub);font-size:12px}
+input[type=search]{width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:14px inherit;background:var(--card);color:var(--text)}
+input[type=search]:focus{outline:2px solid var(--blue-bg);border-color:var(--blue)}
+.ep-list{max-height:60vh;overflow-y:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.ep-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line);cursor:pointer}
+.ep-item:last-child{border-bottom:none}
+.ep-item.cur{background:var(--blue-bg)}
+.ep-no{font-size:13px;font-weight:700;color:var(--blue);background:var(--blue-bg);border-radius:7px;padding:3px 7px;flex:none;min-width:34px;text-align:center}
+.ep-item.cur .ep-no{background:var(--blue);color:#fff}
+.ep-main{flex:1;min-width:0}
+.ep-title{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ep-sub{font-size:11px;color:var(--sub);margin-top:2px}
+.ep-prog{width:46px;height:4px;background:var(--line);border-radius:99px;overflow:hidden;flex:none}
+.ep-prog i{display:block;height:100%;background:var(--green)}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <div class="eyebrow" id="epLabel">第 01 集 · 逐句精听与复述</div>
+  <div class="header-row">
+    <h1 id="epTitle">正在加载课程…</h1>
+    <button class="icon-btn" id="catalogBtn">选集 ▾</button>
+  </div>
+  <div class="bar"><i id="topBar"></i></div>
+</header>
+<main>
+  <section id="tab-listen" class="active">
+    <div class="card">
+      <div class="between">
+        <span class="muted" id="sentPos">第 1 / 1 句</span>
+        <span class="muted small" id="timeLabel">00:00 / 00:00</span>
+      </div>
+      <div class="sentence-en" id="curEn">正在加载课程内容…</div>
+      <div class="sentence-zh" id="curZh"></div>
+      <div class="controls">
+        <button class="nav-btn" id="prevBtn" title="上一句">‹</button>
+        <button class="play" id="playBtn">播放</button>
+        <button class="nav-btn" id="nextBtn" title="下一句">›</button>
+      </div>
+      <div class="chips">
+        <button class="chip on" id="rateBtn">0.8x</button>
+        <button class="chip" id="loopBtn">单句循环</button>
+        <button class="chip" id="abBtn">A-B 复读</button>
+        <button class="chip on" id="subBtn">显示中文</button>
+      </div>
+      <div class="muted small" id="abTip" style="margin-top:8px"></div>
+    </div>
+    <div class="card" style="padding:12px">
+      <div class="between" style="margin-bottom:8px">
+        <span class="muted small">全部句子（点击任意句跳转）</span>
+        <span class="muted small" id="heardCount">已听 0 句</span>
+      </div>
+      <div class="lines" id="lineList"></div>
+    </div>
+    <div class="row" style="justify-content:space-between">
+      <button class="btn" id="prevEpBtn">‹ 上一集</button>
+      <button class="btn" id="nextEpBtn">下一集 ›</button>
+    </div>
+  </section>
+
+  <section id="tab-speak">
+    <div class="card">
+      <div class="between">
+        <span class="muted" id="exprPos">表达 1 / 20</span>
+        <span class="muted small" id="usage"></span>
+      </div>
+      <div class="prompt" id="exprZh">加载中…</div>
+      <div class="row" style="margin:10px 0;flex-wrap:wrap">
+        <button class="btn pill" id="playExprBtn">听原句</button>
+        <button class="btn pill" id="hint1Btn">给首字母</button>
+        <button class="btn pill" id="hint2Btn">给前半句</button>
+        <button class="btn pill" id="hint3Btn">看答案</button>
+      </div>
+      <div class="row" style="margin:10px 0;flex-wrap:wrap">
+        <button class="btn pill mic" id="voiceBtn">语音输入</button>
+        <button class="btn pill hidden" id="replayBtn">回放我的录音</button>
+        <span class="tip" id="voiceTip"></span>
+      </div>
+      <div class="hint-box" id="hintBox"></div>
+      <textarea id="answer" placeholder="输入你回想出的英文，再点「对照检验」…"></textarea>
+      <div class="row" style="margin-top:10px">
+        <button class="btn primary" id="checkBtn" style="flex:1">对照检验</button>
+        <button class="btn" id="skipBtn">跳过</button>
+      </div>
+      <div class="feedback" id="feedback"></div>
+      <div class="row" style="margin-top:12px;justify-content:flex-end">
+        <button class="btn" id="prevExprBtn">上一题</button>
+        <button class="btn" id="nextExprBtn">下一题</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-stats">
+    <div class="metrics">
+      <div class="metric"><div class="v" id="mHeard">0</div><div class="k">本集已听句子 / <span id="mTotalSent">0</span></div></div>
+      <div class="metric"><div class="v" id="mMastered">0</div><div class="k">本集已掌握表达 / <span id="mTotalExpr">0</span></div></div>
+      <div class="metric"><div class="v" id="mAcc">--</div><div class="k">本集平均复述得分</div></div>
+      <div class="metric"><div class="v" id="mWrong">0</div><div class="k">本集待复习错句</div></div>
+    </div>
+    <div class="card">
+      <div class="between" style="margin-bottom:6px">
+        <span style="font-weight:600">累计成效</span>
+        <span class="muted small" id="mAllEp">已学 0 集</span>
+      </div>
+      <div class="muted small" id="mAllText">跨集累计掌握表达与已听句子，全部保存在本机浏览器。</div>
+    </div>
+    <div class="card">
+      <div class="between" style="margin-bottom:6px">
+        <span style="font-weight:600">本集错句本</span>
+        <button class="btn pill" id="resetBtn">清空本集记录</button>
+      </div>
+      <div class="muted small">答错或主动看答案的表达会自动收进这里，点击可重新练习。</div>
+      <div id="wrongList" style="margin-top:8px"></div>
+    </div>
+    <div class="card">
+      <div class="between" style="margin-bottom:6px">
+        <span style="font-weight:600">离线缓存</span>
+        <span class="muted small" id="cacheCount">已缓存 0 集音频</span>
+      </div>
+      <div class="row" style="flex-wrap:wrap;margin:8px 0">
+        <button class="btn pill" id="cacheBtn">缓存本集音频</button>
+        <button class="btn pill" id="cacheAllTextBtn">缓存全部文本</button>
+      </div>
+      <div class="muted small" id="cacheTip">缓存后无网络也可精听和复述；学习记录保存在本机浏览器，无需登录、无需服务器算力。</div>
+    </div>
+  </section>
+
+  <section id="tab-catalog">
+    <div class="card" style="padding:12px">
+      <input type="search" id="searchInput" placeholder="搜索集号或英文主题，如 12 或 Bank">
+      <div class="between" style="margin-top:8px">
+        <span class="muted small" id="catalogCount">共 0 集</span>
+        <span class="muted small">点任意集开始练习</span>
+      </div>
+    </div>
+    <div class="ep-list" id="catalogList"></div>
+  </section>
+</main>
+<nav class="tabbar">
+  <button class="active" data-tab="listen"><span class="dot"></span>精听</button>
+  <button data-tab="speak"><span class="dot"></span>复述</button>
+  <button data-tab="stats"><span class="dot"></span>成效</button>
+  <button data-tab="catalog"><span class="dot"></span>课程</button>
+</nav>
+</div>
+<audio id="audio" src="" preload="metadata"></audio>
+<script src="data/catalog.js"></script>
+<script>
+const CATALOG = window.LESSON_CATALOG || [];
+const $ = id => document.getElementById(id);
+const audio = $('audio');
+const STOP = new Set('a an the is are was were be been being am do does did doing have has had having i you we they he she it me him her us them my your our their his its this that these those to of in on at for with by from as and but or so if then than not no yes please thank thanks very really just too also about up out down over into can could will would should may might must let us lets its don doesn didn won isn aren wasn weren'.split(' '));
+const CACHE_NAME = 'slow-english-static-v2';
+const fmt = t => { t = Math.max(0, Math.floor(t||0)); return String(Math.floor(t/60)).padStart(2,'0') + ':' + String(t%60).padStart(2,'0'); };
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = w => w.toLowerCase().replace(/[^a-z']/g,'').replace(/(ing|ed|es|s)$/,'');
+const contentWords = s => (s.toLowerCase().match(/[a-z']+/g)||[]).filter(w => w.length>1 && !STOP.has(w)).map(norm);
+const stateKey = no => 'slow_english_v2_ep' + no;
+const blankState = () => ({listened:[], mastered:[], wrong:[], hits:[]});
+
+let D = null, S = [], E = [], curEp = 0, state = blankState();
+let cur = 0, loopOne = false, abStart = null, abEnd = null, rates = [0.6,0.8,1.0,1.2], rateIdx = 1, showZh = true;
+let exprIdx = 0, hintLevel = 0, checked = false, exprPlayEnd = null;
+let mediaRec = null, recChunks = [], voiceBlob = null, voiceUrl = null, voiceSec = 0, voiceUsed = false, voiceGen = 0;
+let recog = null, recognizing = false;
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+function loadState(no){
+  try { return Object.assign(blankState(), JSON.parse(localStorage.getItem(stateKey(no)) || '{}')); } catch(e){ return blankState(); }
+}
+function save(){ localStorage.setItem(stateKey(curEp), JSON.stringify(state)); }
+function loadScript(src){
+  return new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = src; s.onload = () => { s.remove(); resolve(); };
+    s.onerror = () => { s.remove(); reject(new Error('加载失败: ' + src)); };
+    document.head.appendChild(s);
+  });
+}
+
+async function loadEpisode(no){
+  if (no < 1 || no > CATALOG.length) return;
+  audio.pause(); stopVoice(); exprPlayEnd = null;
+  $('playExprBtn').textContent = '听原句';
+  curEp = no; state = loadState(no);
+  window.LESSON_DATA = null;
+  try {
+    await loadScript(`data/ep${String(no).padStart(2,'0')}_data.js`);
+  } catch(err) {
+    $('curEn').innerHTML = `<span class="warn">第 ${no} 集课程数据未就绪：${esc(err.message)}</span>`;
+    return;
+  }
+  D = window.LESSON_DATA;
+  S = D.sentences || []; E = D.expressions || [];
+  cur = 0; exprIdx = 0; loopOne = false; abStart = abEnd = null; rateIdx = 1; showZh = true;
+  $('loopBtn').classList.remove('on'); $('abBtn').classList.remove('on'); $('abTip').textContent = '';
+  $('rateBtn').textContent = '0.8x'; $('subBtn').classList.add('on'); $('subBtn').textContent = '显示中文';
+  audio.pause(); audio.src = D.audio || `audio/ep${String(no).padStart(2,'0')}.m4a`; audio.load();
+  audio.playbackRate = rates[rateIdx];
+  $('epLabel').textContent = `第 ${String(no).padStart(2,'0')} 集 · 逐句精听与复述`;
+  $('epTitle').textContent = D.title || (CATALOG[no-1] && CATALOG[no-1].title) || '';
+  $('topBar').style.width = '0%';
+  $('timeLabel').textContent = `00:00 / ${fmt(S.length ? S[S.length-1].end : 0)}`;
+  $('heardCount').textContent = `已听 ${state.listened.length} 句`;
+  $('prevEpBtn').disabled = no <= 1;
+  $('nextEpBtn').disabled = no >= CATALOG.length;
+  renderList();
+  if (S.length) showSentence(0);
+  showExpr(); renderStats(); renderCatalog();
+  try { localStorage.setItem('slow_english_last_ep', String(no)); } catch(e){}
+}
+
+function renderList(){
+  const box = $('lineList');
+  box.innerHTML = S.map((s,i) => `<div class="line" data-i="${i}"><span class="num">${i+1}</span>${esc(s.en)}${showZh && s.zh ? `<span class="zh">${esc(s.zh)}</span>`:''}</div>`).join('');
+  box.querySelectorAll('.line').forEach(el => el.onclick = () => jumpTo(+el.dataset.i, true));
+  highlight();
+}
+function highlight(){
+  document.querySelectorAll('.line.cur').forEach(x => x.classList.remove('cur'));
+  const el = document.querySelector(`.line[data-i="${cur}"]`);
+  if (el) { el.classList.add('cur'); el.scrollIntoView({block:'nearest'}); }
+}
+function showSentence(i){
+  cur = i;
+  const s = S[i]; if (!s) return;
+  $('curEn').textContent = s.en;
+  $('curZh').textContent = showZh ? (s.zh || '') : '';
+  $('curZh').classList.toggle('hidden', !showZh || !s.zh);
+  $('sentPos').textContent = `第 ${i+1} / ${S.length} 句`;
+  highlight();
+  if (!state.listened.includes(i)) { state.listened.push(i); save(); $('heardCount').textContent = `已听 ${state.listened.length} 句`; }
+}
+function jumpTo(i, play){
+  if (i<0 || i>=S.length) return;
+  audio.currentTime = S[i].start + 0.01;
+  showSentence(i);
+  if (play) audio.play();
+}
+audio.ontimeupdate = () => {
+  if (!S.length) return;
+  const t = audio.currentTime;
+  if (exprPlayEnd !== null) {
+    if (t >= exprPlayEnd - 0.02 || audio.ended) {
+      audio.pause(); exprPlayEnd = null; $('playExprBtn').textContent = '听原句';
+    }
+    return;
+  }
+  $('timeLabel').textContent = `${fmt(t)} / ${fmt(audio.duration || S[S.length-1].end)}`;
+  $('topBar').style.width = (t/(audio.duration||1)*100) + '%';
+  if (abStart !== null && abEnd !== null && t >= S[abEnd].end) { jumpTo(abStart, true); return; }
+  if (loopOne && t >= S[cur].end - 0.05) { audio.currentTime = S[cur].start; return; }
+  let i = cur;
+  if (t < S[cur].start || t > S[cur].end + 0.2) {
+    for (let k=0;k<S.length;k++){ if (t >= S[k].start && t <= S[k].end + 0.2){ i=k; break; } }
+  }
+  if (i !== cur) showSentence(i);
+};
+$('playBtn').onclick = () => { if (!S.length) return; if (audio.paused) { if (abStart!==null && audio.currentTime>=S[abEnd].end) jumpTo(abStart,false); audio.play(); } else audio.pause(); };
+audio.onplay = () => $('playBtn').textContent = '暂停';
+audio.onpause = () => $('playBtn').textContent = '播放';
+$('prevBtn').onclick = () => jumpTo(Math.max(0,cur-1), !audio.paused);
+$('nextBtn').onclick = () => jumpTo(Math.min(S.length-1,cur+1), !audio.paused);
+$('rateBtn').onclick = () => { rateIdx = (rateIdx+1)%rates.length; audio.playbackRate = rates[rateIdx]; $('rateBtn').textContent = rates[rateIdx].toFixed(1) + 'x'; };
+$('loopBtn').onclick = () => { loopOne = !loopOne; $('loopBtn').classList.toggle('on', loopOne); };
+$('abBtn').onclick = () => {
+  if (abStart === null) { abStart = cur; abEnd = Math.min(S.length-1, cur+4); $('abBtn').classList.add('on'); $('abTip').textContent = `A-B 复读：第 ${abStart+1}–${abEnd+1} 句，再次点击取消`; }
+  else { abStart = abEnd = null; $('abBtn').classList.remove('on'); $('abTip').textContent = ''; }
+};
+$('subBtn').onclick = () => { showZh = !showZh; $('subBtn').classList.toggle('on', showZh); $('subBtn').textContent = showZh ? '显示中文' : '隐藏中文'; renderList(); showSentence(cur); };
+$('prevEpBtn').onclick = () => loadEpisode(curEp-1);
+$('nextEpBtn').onclick = () => loadEpisode(curEp+1);
+
+function stopVoice(){
+  if (recog) { try { recog.stop(); } catch(e){} recog = null; }
+  if (mediaRec && mediaRec.state !== 'inactive') { try { mediaRec.stop(); } catch(e){} }
+  recognizing = false;
+  $('voiceBtn').textContent = '语音输入';
+  $('voiceBtn').classList.remove('rec');
+}
+function resetVoice(){
+  voiceGen++;
+  stopVoice();
+  voiceBlob = null; voiceSec = 0; voiceUsed = false;
+  if (voiceUrl) { URL.revokeObjectURL(voiceUrl); voiceUrl = null; }
+  $('replayBtn').classList.add('hidden');
+  $('voiceTip').textContent = SR ? '支持语音识别与录音回放' : '当前浏览器不支持实时转写，可录音对照并手动输入';
+}
+function showExpr(){
+  const e = E[exprIdx]; if (!e) return;
+  checked = false; hintLevel = 0;
+  resetVoice();
+  $('exprPos').textContent = `表达 ${exprIdx+1} / ${E.length}`;
+  $('usage').textContent = e.usage || '';
+  $('exprZh').textContent = e.zh;
+  $('hintBox').classList.remove('show');
+  $('answer').value = '';
+  $('feedback').className = 'feedback';
+}
+function setHint(level){
+  const e = E[exprIdx]; if (!e) return;
+  hintLevel = Math.max(hintLevel, level);
+  const words = e.en.split(' ');
+  let txt = '';
+  if (hintLevel === 1) txt = words.map(w => w.replace(/^([A-Za-z])([A-Za-z']*)/, (m, c, rest) => c + rest.replace(/[a-z]/g, '_'))).join(' ');
+  else if (hintLevel === 2) txt = words.slice(0, Math.ceil(words.length/2)).join(' ') + ' …';
+  else txt = e.en;
+  $('hintBox').innerHTML = `<div class="small">${hintLevel===1?'首字母提示':hintLevel===2?'前半句提示':'参考答案'}</div><div>${esc(txt)}</div>`;
+  $('hintBox').classList.add('show');
+  if (hintLevel === 3) markWrong(e.id);
+}
+$('hint1Btn').onclick = () => setHint(1);
+$('hint2Btn').onclick = () => setHint(2);
+$('hint3Btn').onclick = () => setHint(3);
+
+$('playExprBtn').onclick = () => {
+  const e = E[exprIdx], s = e && S[e.sentence];
+  if (!s) return;
+  if (exprPlayEnd !== null) { audio.pause(); exprPlayEnd = null; $('playExprBtn').textContent = '听原句'; return; }
+  exprPlayEnd = s.end;
+  audio.currentTime = s.start + 0.01;
+  audio.play();
+  $('playExprBtn').textContent = '停止播放';
+};
+
+$('voiceBtn').onclick = async () => {
+  if (recognizing) { stopVoice(); return; }
+  voiceUsed = true;
+  const gen = voiceGen;
+  if (voiceUrl) { URL.revokeObjectURL(voiceUrl); voiceUrl = null; }
+  $('replayBtn').classList.add('hidden');
+  $('answer').value = '';
+  $('feedback').className = 'feedback';
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    recChunks = [];
+    mediaRec = new MediaRecorder(stream);
+    mediaRec.ondataavailable = ev => { if (ev.data.size) recChunks.push(ev.data); };
+    mediaRec.onstop = () => {
+      stream.getTracks().forEach(t => t.stop());
+      if (gen !== voiceGen || !recChunks.length) return;
+      voiceBlob = new Blob(recChunks, { type: mediaRec.mimeType || 'audio/webm' });
+      voiceSec = Math.max(0.1, (performance.now() - recStartedAt) / 1000);
+      voiceUrl = URL.createObjectURL(voiceBlob);
+      $('replayBtn').classList.remove('hidden');
+    };
+    var recStartedAt = performance.now();
+    mediaRec.start();
+  } catch(err) {
+    $('voiceTip').textContent = '无法访问麦克风，请检查权限';
+    return;
+  }
+  recognizing = true;
+  $('voiceBtn').textContent = '结束录音';
+  $('voiceBtn').classList.add('rec');
+  $('voiceTip').textContent = '正在听你说…';
+  if (SR) {
+    recog = new SR();
+    recog.lang = 'en-US';
+    recog.interimResults = true;
+    recog.continuous = false;
+    recog.onresult = ev => {
+      let txt = '';
+      for (let i = 0; i < ev.results.length; i++) txt += ev.results[i][0].transcript;
+      $('answer').value = txt.trim();
+      if (ev.results[ev.results.length - 1].isFinal) stopVoice();
+    };
+    recog.onerror = ev => {
+      $('voiceTip').textContent = ev.error === 'not-allowed' ? '语音识别权限被拒绝' : '实时转写不可用，可手动输入后对照检验';
+      stopVoice();
+    };
+    recog.onend = () => { if (recognizing) stopVoice(); };
+    try { recog.start(); } catch(err) { stopVoice(); }
+  } else {
+    $('voiceTip').textContent = '正在录音，说完点「结束录音」后手动输入或对照原句';
+  }
+};
+$('replayBtn').onclick = () => { if (voiceUrl) new Audio(voiceUrl).play(); };
+
+async function analyzeVoice(blob, refWords){
+  try {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const buf = await ctx.decodeAudioData(await blob.arrayBuffer());
+    const data = buf.getChannelData(0), frame = Math.floor(buf.sampleRate * 0.02);
+    let pauses = 0, inPause = false, quietFrames = 0, speechFrames = 0;
+    for (let i = 0; i < data.length; i += frame) {
+      let sum = 0, n = Math.min(frame, data.length - i);
+      for (let j = 0; j < n; j++) sum += data[i + j] * data[i + j];
+      if (Math.sqrt(sum / n) < 0.012) {
+        quietFrames++;
+        if (!inPause && quietFrames >= 15) { pauses++; inPause = true; }
+      } else { speechFrames++; inPause = false; quietFrames = 0; }
+    }
+    await ctx.close();
+    const speechSec = Math.max(0.3, speechFrames * 0.02);
+    const wpm = Math.round(refWords / (speechSec / 60));
+    const paceScore = wpm >= 85 && wpm <= 135 ? 100 : Math.max(40, 100 - Math.min(60, Math.abs(wpm - 110) * 0.8));
+    const fluency = Math.max(30, Math.round(paceScore - Math.min(20, pauses * 4)));
+    const paceLabel = wpm < 85 ? '偏慢' : wpm > 135 ? '偏快' : '适中';
+    return { wpm, pauses, fluency, paceLabel };
+  } catch(err) { return null; }
+}
+
+function markWrong(id){ if (!state.wrong.includes(id)) { state.wrong.push(id); save(); } }
+function markMastered(id){ state.wrong = state.wrong.filter(x => x !== id); if (!state.mastered.includes(id)) state.mastered.push(id); save(); }
+$('checkBtn').onclick = async () => {
+  if (checked) return;
+  const e = E[exprIdx], ans = $('answer').value.trim();
+  if (!ans) { $('answer').focus(); return; }
+  checked = true;
+  const ref = contentWords(e.en), got = new Set(contentWords(ans));
+  const hit = ref.filter(w => got.has(w)), miss = ref.filter(w => !got.has(w));
+  const rate = ref.length ? hit.length / ref.length : 1;
+  const contentScore = Math.round(rate * 100);
+  let total = contentScore, fluencyInfo = null;
+  if (voiceUsed && voiceBlob) {
+    fluencyInfo = await analyzeVoice(voiceBlob, ref.length);
+    if (fluencyInfo) total = Math.round(contentScore * 0.75 + fluencyInfo.fluency * 0.25);
+  }
+  state.hits.push(total);
+  if (total >= 80 || contentScore >= 80) markMastered(e.id); else markWrong(e.id);
+  save();
+  const cls = total >= 80 ? 'good' : total >= 55 ? 'mid' : 'bad';
+  const label = total >= 80 ? '掌握得不错' : total >= 55 ? '基本正确，注意遗漏词' : '再听一遍原句试试';
+  $('feedback').className = 'feedback show ' + cls;
+  $('feedback').innerHTML = `<div class="score"><span class="big">${total}</span><span class="unit">分 · ${label}</span></div>`
+    + `<div class="subscore">内容准确度 ${contentScore} 分（命中 ${hit.length}/${ref.length}）`
+    + (fluencyInfo ? `<br>口语流利度 ${fluencyInfo.fluency} 分 · 语速约 ${fluencyInfo.wpm} 词/分（${fluencyInfo.paceLabel}）· 停顿 ${fluencyInfo.pauses} 次` : '<br>点「语音输入」可增加口语流利度评分')
+    + '</div>'
+    + (miss.length ? `<div class="small" style="margin-top:6px">遗漏：<span class="miss">${esc(miss.join('、'))}</span></div>` : '')
+    + `<div class="ref">参考：${esc(e.en)}</div>`;
+};
+$('skipBtn').onclick = () => { if (E[exprIdx]) markWrong(E[exprIdx].id); exprIdx = (exprIdx+1) % E.length; showExpr(); };
+$('prevExprBtn').onclick = () => { exprIdx = (exprIdx - 1 + E.length) % E.length; showExpr(); };
+$('nextExprBtn').onclick = () => { exprIdx = (exprIdx + 1) % E.length; showExpr(); };
+
+function allProgress(){
+  let eps = 0, masters = 0, heard = 0;
+  for (let i = 1; i <= CATALOG.length; i++) {
+    const st = loadState(i);
+    if (st.listened.length || st.mastered.length || st.hits.length) eps++;
+    masters += st.mastered.length;
+    heard += st.listened.length;
+  }
+  return { eps, masters, heard };
+}
+function renderStats(){
+  $('mHeard').textContent = state.listened.length;
+  $('mTotalSent').textContent = S.length;
+  $('mMastered').textContent = state.mastered.length;
+  $('mTotalExpr').textContent = E.length;
+  $('mAcc').textContent = state.hits.length ? Math.round(state.hits.reduce((a,b)=>a+b,0)/state.hits.length) + '%' : '--';
+  $('mWrong').textContent = state.wrong.length;
+  const list = state.wrong.map(id => E.find(x => x.id === id)).filter(Boolean);
+  $('wrongList').innerHTML = list.length ? list.map(e => `<div class="item" data-id="${e.id}" style="cursor:pointer"><div class="zh">${esc(e.zh)}</div><div class="en">${esc(e.en)}</div></div>`).join('') : '<div class="muted small" style="padding-top:8px">暂无错句，继续保持。</div>';
+  $('wrongList').querySelectorAll('.item').forEach(el => el.onclick = () => { exprIdx = E.findIndex(x=>x.id===+el.dataset.id); switchTab('speak'); showExpr(); });
+  const p = allProgress();
+  $('mAllEp').textContent = `已学 ${p.eps} 集`;
+  $('mAllText').textContent = `跨集累计：已听 ${p.heard} 句 · 掌握 ${p.masters} 条表达，全部保存在本机浏览器。`;
+}
+$('resetBtn').onclick = () => { if (confirm('确定清空本集学习记录？')) { state = blankState(); save(); renderStats(); $('heardCount').textContent='已听 0 句'; renderCatalog(); } };
+
+function renderCatalog(){
+  const q = ($('searchInput').value || '').trim().toLowerCase();
+  const items = CATALOG.filter(x => !q || String(x.episode) === q || String(x.episode).padStart(2,'0') === q || (x.title||'').toLowerCase().includes(q));
+  $('catalogCount').textContent = `共 ${items.length} 集 / 全部 ${CATALOG.length} 集`;
+  $('catalogList').innerHTML = items.map(x => {
+    const st = loadState(x.episode);
+    const pct = x.sentences ? Math.round(st.listened.length / x.sentences * 100) : 0;
+    return `<div class="ep-item ${x.episode===curEp?'cur':''}" data-ep="${x.episode}">
+      <span class="ep-no">${String(x.episode).padStart(2,'0')}</span>
+      <div class="ep-main"><div class="ep-title">${esc(x.title)}</div>
+      <div class="ep-sub">${fmt(x.duration)} · ${x.sentences}句 · ${x.expressions}表达 · 已听 ${st.listened.length}/${x.sentences}</div></div>
+      <div class="ep-prog"><i style="width:${pct}%"></i></div></div>`;
+  }).join('') || '<div class="muted small" style="padding:16px">没有匹配的课程</div>';
+  $('catalogList').querySelectorAll('.ep-item').forEach(el => el.onclick = () => { loadEpisode(+el.dataset.ep); switchTab('listen'); });
+}
+$('searchInput').oninput = renderCatalog;
+$('catalogBtn').onclick = () => switchTab('catalog');
+
+function switchTab(name){
+  document.querySelectorAll('main section').forEach(s => s.classList.toggle('active', s.id === 'tab-'+name));
+  document.querySelectorAll('nav.tabbar button').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
+  if (name === 'listen' && exprPlayEnd !== null) { exprPlayEnd = null; $('playExprBtn').textContent = '听原句'; }
+  if (name === 'stats') renderStats();
+  if (name === 'catalog') renderCatalog();
+}
+document.querySelectorAll('nav.tabbar button').forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+
+if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+async function cachedAudioCount(){
+  if (!('caches' in window)) return 0;
+  const c = await caches.open(CACHE_NAME);
+  const keys = await c.keys();
+  return keys.filter(r => r.url.includes('/audio/') && r.url.endsWith('.m4a')).length;
+}
+async function refreshCacheCount(){
+  $('cacheCount').textContent = `已缓存 ${await cachedAudioCount()} 集音频`;
+}
+$('cacheBtn').onclick = async () => {
+  if (!('caches' in window)) { $('cacheTip').textContent = '当前环境不支持离线缓存，请通过 HTTPS 静态站点打开'; return; }
+  const src = audio.getAttribute('src');
+  $('cacheBtn').disabled = true;
+  $('cacheTip').textContent = '正在缓存本集音频…';
+  try {
+    const res = await fetch(src);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const cache = await caches.open(CACHE_NAME);
+    await cache.put(new URL(src, location.href).href, res);
+    await cache.put(new URL(`data/ep${String(curEp).padStart(2,'0')}_data.js`, location.href).href,
+      new Response(`window.LESSON_DATA = ${JSON.stringify(D)};`, { headers: {'Content-Type':'application/javascript'} }));
+    $('cacheTip').textContent = `第 ${curEp} 集已离线可用（含逐句对照与表达清单）。`;
+    await refreshCacheCount();
+  } catch (err) {
+    $('cacheTip').textContent = '缓存失败：' + err.message + '（需通过 HTTPS 静态站点打开）';
+  } finally { $('cacheBtn').disabled = false; }
+};
+$('cacheAllTextBtn').onclick = async () => {
+  if (!('caches' in window)) { $('cacheTip').textContent = '当前环境不支持离线缓存'; return; }
+  $('cacheAllTextBtn').disabled = true;
+  const cache = await caches.open(CACHE_NAME);
+  let ok = 0, fail = 0;
+  for (let i = 1; i <= CATALOG.length; i++) {
+    try {
+      const url = new URL(`data/ep${String(i).padStart(2,'0')}_data.js`, location.href).href;
+      if (!await cache.match(url)) {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        await cache.put(url, res);
+      }
+      ok++;
+    } catch(e){ fail++; }
+    if (i % 20 === 0) $('cacheTip').textContent = `正在缓存文本 ${i}/${CATALOG.length}…`;
+  }
+  $('cacheTip').textContent = `全部文本已缓存（${ok} 集成功${fail ? '，' + fail + ' 集失败' : ''}），无网络也能查看逐句对照与复述练习。`;
+  $('cacheAllTextBtn').disabled = false;
+};
+
+(async function init(){
+  renderCatalog();
+  await refreshCacheCount();
+  let last = 1;
+  try { last = parseInt(localStorage.getItem('slow_english_last_ep') || '1', 10) || 1; } catch(e){}
+  await loadEpisode(Math.min(Math.max(1, last), CATALOG.length || 1));
+})();
+</script>
+</body>
+</html>

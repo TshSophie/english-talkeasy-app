@@ -1,0 +1,3047 @@
+{
+  "episode": 11,
+  "title": "How to Talking About Cooking in English",
+  "audio": "audio/ep11.m4a",
+  "sentences": [
+    {
+      "start": 0.0,
+      "end": 4.34,
+      "en": "Hello. Welcome back to Daily English Talk.",
+      "zh": "你好。欢迎回到《每日英语对话》。"
+    },
+    {
+      "start": 4.34,
+      "end": 6.6,
+      "en": "Hi, everyone. It's good to see you.",
+      "zh": "大家好，很高兴见到你们。"
+    },
+    {
+      "start": 6.6,
+      "end": 8.4,
+      "en": "My name is Emma.",
+      "zh": "我是艾玛。"
+    },
+    {
+      "start": 8.4,
+      "end": 12.9,
+      "en": "And I'm Jack. We are here to help you practice English.",
+      "zh": "我是杰克。我们在这里帮助大家练习英语。"
+    },
+    {
+      "start": 12.9,
+      "end": 18.9,
+      "en": "Yes. Please help us by liking this video and subscribing to our channel.",
+      "zh": "是的。请通过点赞本视频并订阅我们的频道来支持我们。"
+    },
+    {
+      "start": 18.9,
+      "end": 21.4,
+      "en": "It really helps. Thank you.",
+      "zh": "这真的很有帮助。谢谢。"
+    },
+    {
+      "start": 21.4,
+      "end": 25.2,
+      "en": "Today, we are talking about a fun topic.",
+      "zh": "今天，我们要聊一个有趣的话题。"
+    },
+    {
+      "start": 25.2,
+      "end": 28.4,
+      "en": "We are talking about cooking. Let's begin.",
+      "zh": "我们要聊的是烹饪。我们开始吧。"
+    },
+    {
+      "start": 28.4,
+      "end": 31.16,
+      "en": "So, Emma, how are you today?",
+      "zh": "那么，艾玛，你今天怎么样？"
+    },
+    {
+      "start": 31.16,
+      "end": 34.4,
+      "en": "I am very good, thank you.",
+      "zh": "我很好，谢谢。"
+    },
+    {
+      "start": 34.4,
+      "end": 36.36,
+      "en": "The weather is nice today.",
+      "zh": "今天天气不错。"
+    },
+    {
+      "start": 36.36,
+      "end": 37.56,
+      "en": "I am happy.",
+      "zh": "我很开心。"
+    },
+    {
+      "start": 37.56,
+      "end": 39.28,
+      "en": "I am happy too.",
+      "zh": "我也很开心。"
+    },
+    {
+      "start": 39.28,
+      "end": 42.0,
+      "en": "What did you do this weekend?",
+      "zh": "你这个周末做了什么？"
+    },
+    {
+      "start": 42.0,
+      "end": 45.04,
+      "en": "This weekend, I visited my family.",
+      "zh": "这个周末，我拜访了我的家人。"
+    },
+    {
+      "start": 45.04,
+      "end": 47.84,
+      "en": "We had a small dinner.",
+      "zh": "我们吃了一顿简单的晚餐。"
+    },
+    {
+      "start": 47.84,
+      "end": 49.16,
+      "en": "It was very nice.",
+      "zh": "非常棒。"
+    },
+    {
+      "start": 49.16,
+      "end": 51.93,
+      "en": "Oh, that sounds wonderful.",
+      "zh": "哦，听起来太棒了。"
+    },
+    {
+      "start": 51.93,
+      "end": 57.97,
+      "en": "I stayed at home this weekend, I watched movies, and I tried to cook.",
+      "zh": "这个周末我待在家里，看了电影，还试着做做饭。"
+    },
+    {
+      "start": 57.97,
+      "end": 62.81,
+      "en": "tried to cook? That is interesting. What did you make?",
+      "zh": "试着做饭？真有趣。你做了什么？"
+    },
+    {
+      "start": 62.81,
+      "end": 70.07,
+      "en": "I wanted to make an omelette. It was okay, not too bad.",
+      "zh": "我想做个煎蛋卷。还行，不算太差。"
+    },
+    {
+      "start": 70.07,
+      "end": 75.11,
+      "en": "Omelettes are a good start. I am excited to talk about cooking with you.",
+      "zh": "煎蛋卷是个不错的开始。我很期待和你聊聊烹饪。"
+    },
+    {
+      "start": 75.11,
+      "end": 78.15,
+      "en": "Me too. I need the practice.",
+      "zh": "我也是。我需要多练习。"
+    },
+    {
+      "start": 78.15,
+      "end": 82.72,
+      "en": "So Jack, do you like to cook?",
+      "zh": "那么杰克，你喜欢做饭吗？"
+    },
+    {
+      "start": 82.72,
+      "end": 91.56,
+      "en": "Hmm. That is a good question. I like to eat, so I need to cook sometimes. But I am not",
+      "zh": "嗯。这是个不错的问题。我喜欢吃，所以我有时需要做饭。但我并不"
+    },
+    {
+      "start": 91.56,
+      "end": 93.68,
+      "en": "a very good cook.",
+      "zh": "很会做饭。"
+    },
+    {
+      "start": 93.68,
+      "end": 99.84,
+      "en": "That's okay. Everyone starts somewhere. What is your favorite thing to cook?",
+      "zh": "没关系。每个人都是从零开始的。你最喜欢做什么菜？"
+    },
+    {
+      "start": 99.84,
+      "end": 110.25,
+      "en": "My favorite thing? I think pasta. Pasta is easy. You just put it in hot water, then you",
+      "zh": "我最喜欢什么？我觉得是意大利面。做意大利面很简单。你只需要把它放进热水里，然后"
+    },
+    {
+      "start": 110.25,
+      "end": 113.73,
+      "en": "add a sauce from a jar. It is simple.",
+      "zh": "加点罐子里的酱。很简单。"
+    },
+    {
+      "start": 113.73,
+      "end": 115.65,
+      "en": "Pasta is a good, easy meal.",
+      "zh": "意大利面是一道好做的简单饭菜。"
+    },
+    {
+      "start": 115.65,
+      "end": 120.37,
+      "en": "I like pasta too, but I like to make my own sauce.",
+      "zh": "我也喜欢意大利面，但我喜欢自己做酱。"
+    },
+    {
+      "start": 120.37,
+      "end": 122.41,
+      "en": "You make your own sauce?",
+      "zh": "你自己做酱？"
+    },
+    {
+      "start": 122.41,
+      "end": 125.41,
+      "en": "Wow, that is amazing.",
+      "zh": "哇，那太厉害了。"
+    },
+    {
+      "start": 125.41,
+      "end": 126.41,
+      "en": "Is it difficult?",
+      "zh": "很难吗？"
+    },
+    {
+      "start": 126.41,
+      "end": 128.97,
+      "en": "No, it is not difficult.",
+      "zh": "不，不难。"
+    },
+    {
+      "start": 128.97,
+      "end": 132.65,
+      "en": "You need some tomatoes, onions, and herbs.",
+      "zh": "你需要一些西红柿、洋葱和香草。"
+    },
+    {
+      "start": 132.65,
+      "end": 134.81,
+      "en": "You cook it for about 30 minutes.",
+      "zh": "煮大约30分钟。"
+    },
+    {
+      "start": 134.81,
+      "end": 137.76,
+      "en": "It tastes very fresh.",
+      "zh": "味道很新鲜。"
+    },
+    {
+      "start": 137.76,
+      "end": 140.0,
+      "en": "Fresh?",
+      "zh": "新鲜？"
+    },
+    {
+      "start": 140.0,
+      "end": 142.16,
+      "en": "What does fresh mean?",
+      "zh": "新鲜是什么意思？"
+    },
+    {
+      "start": 142.16,
+      "end": 149.8,
+      "en": "Fresh means new, not from a can or a jar, like a fresh apple from a tree.",
+      "zh": "新鲜的意思是新的，不是罐头或罐子里的，就像树上刚摘的新鲜苹果。"
+    },
+    {
+      "start": 149.8,
+      "end": 153.0,
+      "en": "Fresh food often tastes better.",
+      "zh": "新鲜的食物通常更好吃。"
+    },
+    {
+      "start": 153.0,
+      "end": 154.8,
+      "en": "I understand.",
+      "zh": "我明白了。"
+    },
+    {
+      "start": 154.8,
+      "end": 156.56,
+      "en": "Fresh food.",
+      "zh": "新鲜的食物。"
+    },
+    {
+      "start": 156.56,
+      "end": 161.2,
+      "en": "I should try to make fresh sauce, but I am a little lazy.",
+      "zh": "我应该试试做新鲜的酱，但我有点懒。"
+    },
+    {
+      "start": 161.2,
+      "end": 164.08,
+      "en": "It is not lazy, it is busy.",
+      "zh": "这不叫懒，这叫忙。"
+    },
+    {
+      "start": 164.08,
+      "end": 165.92,
+      "en": "But cooking can be fun.",
+      "zh": "但做饭可以很有趣。"
+    },
+    {
+      "start": 165.92,
+      "end": 168.44,
+      "en": "What other food do you make?",
+      "zh": "你还做其他什么食物？"
+    },
+    {
+      "start": 168.44,
+      "end": 172.04,
+      "en": "I make sandwiches, I make toast.",
+      "zh": "我做三明治，我做吐司。"
+    },
+    {
+      "start": 172.04,
+      "end": 176.7,
+      "en": "I make cereal with milk.",
+      "zh": "我还做牛奶麦片。"
+    },
+    {
+      "start": 176.7,
+      "end": 179.99,
+      "en": "Those are all good breakfast foods.",
+      "zh": "那些都是很好的早餐食物。"
+    },
+    {
+      "start": 179.99,
+      "end": 183.11,
+      "en": "Yes, I am the king of breakfast.",
+      "zh": "是的，我是早餐之王。"
+    },
+    {
+      "start": 183.11,
+      "end": 186.46,
+      "en": "But for dinner, it is more difficult.",
+      "zh": "但做晚餐就难多了。"
+    },
+    {
+      "start": 186.46,
+      "end": 190.74,
+      "en": "Last week, I tried to make soup.",
+      "zh": "上周，我试着做汤。"
+    },
+    {
+      "start": 190.74,
+      "end": 191.58,
+      "en": "Really?",
+      "zh": "真的吗？"
+    },
+    {
+      "start": 191.58,
+      "end": 193.02,
+      "en": "What kind of soup?",
+      "zh": "什么汤？"
+    },
+    {
+      "start": 193.02,
+      "end": 194.86,
+      "en": "It was vegetable soup.",
+      "zh": "是蔬菜汤。"
+    },
+    {
+      "start": 194.86,
+      "end": 198.34,
+      "en": "I had carrots, potatoes, and some beans.",
+      "zh": "我放了胡萝卜、土豆和一些豆子。"
+    },
+    {
+      "start": 198.34,
+      "end": 201.5,
+      "en": "I put everything in a big pot with water.",
+      "zh": "我把所有东西都放进一个大锅里，加了水。"
+    },
+    {
+      "start": 201.5,
+      "end": 202.98,
+      "en": "That sounds perfect.",
+      "zh": "听起来很完美。"
+    },
+    {
+      "start": 202.98,
+      "end": 206.02,
+      "en": "Well, I forgot to add salt.",
+      "zh": "嗯，我忘了加盐。"
+    },
+    {
+      "start": 206.02,
+      "end": 208.6,
+      "en": "And I cooked it for a very long time.",
+      "zh": "而且我煮了很长时间。"
+    },
+    {
+      "start": 208.6,
+      "end": 211.66,
+      "en": "The vegetables were very, very soft.",
+      "zh": "蔬菜变得非常非常软。"
+    },
+    {
+      "start": 211.66,
+      "end": 214.5,
+      "en": "Oh, so how was the taste?",
+      "zh": "哦，那味道怎么样？"
+    },
+    {
+      "start": 214.5,
+      "end": 219.5,
+      "en": "It tasted like hot water with soft vegetables.",
+      "zh": "尝起来就像加了软蔬菜的热水。"
+    },
+    {
+      "start": 220.06,
+      "end": 222.1,
+      "en": "It was not very good.",
+      "zh": "不太好喝。"
+    },
+    {
+      "start": 222.1,
+      "end": 226.2,
+      "en": "My friend said it was interesting.",
+      "zh": "我的朋友说很有趣。"
+    },
+    {
+      "start": 226.2,
+      "end": 230.34,
+      "en": "Interesting is a polite word for not very good.",
+      "zh": "‘有趣’是不太好喝的一种委婉说法。"
+    },
+    {
+      "start": 230.34,
+      "end": 233.94,
+      "en": "Yes, I think so too.",
+      "zh": "是的，我也这么觉得。"
+    },
+    {
+      "start": 233.94,
+      "end": 236.94,
+      "en": "So Emma, you are a good cook.",
+      "zh": "所以艾玛，你厨艺很好。"
+    },
+    {
+      "start": 236.94,
+      "end": 238.7,
+      "en": "What is your favorite thing to make?",
+      "zh": "你最喜欢做什么？"
+    },
+    {
+      "start": 238.7,
+      "end": 241.3,
+      "en": "I love to bake.",
+      "zh": "我喜欢烘焙。"
+    },
+    {
+      "start": 241.3,
+      "end": 243.98,
+      "en": "I like to make cakes and cookies.",
+      "zh": "我喜欢做蛋糕和饼干。"
+    },
+    {
+      "start": 243.98,
+      "end": 246.18,
+      "en": "I love cookies.",
+      "zh": "我喜欢饼干。"
+    },
+    {
+      "start": 246.18,
+      "end": 248.02,
+      "en": "Chocolate chip cookies are the best.",
+      "zh": "巧克力曲奇是最好的。"
+    },
+    {
+      "start": 248.02,
+      "end": 249.34,
+      "en": "Yes, they are.",
+      "zh": "是的，它们是。"
+    },
+    {
+      "start": 249.34,
+      "end": 250.74,
+      "en": "I make them often.",
+      "zh": "我经常做。"
+    },
+    {
+      "start": 250.74,
+      "end": 253.02,
+      "en": "I can give you my recipe.",
+      "zh": "我可以给你我的食谱。"
+    },
+    {
+      "start": 253.02,
+      "end": 254.02,
+      "en": "Recipe?",
+      "zh": "食谱？"
+    },
+    {
+      "start": 254.02,
+      "end": 255.02,
+      "en": "What is a recipe?",
+      "zh": "食谱是什么？"
+    },
+    {
+      "start": 255.02,
+      "end": 260.14,
+      "en": "A recipe is a list of instructions for cooking.",
+      "zh": "食谱是一份烹饪说明清单。"
+    },
+    {
+      "start": 260.14,
+      "end": 264.26,
+      "en": "It tells you what ingredients you need and what to do.",
+      "zh": "它会告诉你需要什么食材以及该怎么做。"
+    },
+    {
+      "start": 264.26,
+      "end": 267.64,
+      "en": "Oh, a list of instructions.",
+      "zh": "哦，一份说明清单。"
+    },
+    {
+      "start": 267.64,
+      "end": 271.5,
+      "en": "So a recipe is like a map for food.",
+      "zh": "所以食谱就像食物的地图。"
+    },
+    {
+      "start": 271.5,
+      "end": 275.94,
+      "en": "That is a great way to say it, a map for food and like that.",
+      "zh": "这个说法很棒，就像食物的地图，就像这样。"
+    },
+    {
+      "start": 275.94,
+      "end": 285.64,
+      "en": "So for cookies, the recipe needs flour, sugar, eggs, butter, and chocolate chips.",
+      "zh": "所以做饼干的话，食谱需要面粉、糖、鸡蛋、黄油和巧克力豆。"
+    },
+    {
+      "start": 285.64,
+      "end": 287.26,
+      "en": "Those are the ingredients.",
+      "zh": "这些就是食材。"
+    },
+    {
+      "start": 287.26,
+      "end": 289.02,
+      "en": "I know all those words.",
+      "zh": "这些词我都知道。"
+    },
+    {
+      "start": 289.02,
+      "end": 290.02,
+      "en": "That sounds easy.",
+      "zh": "听起来很简单。"
+    },
+    {
+      "start": 290.02,
+      "end": 294.7,
+      "en": "It is easy, but you need to follow the recipe.",
+      "zh": "确实简单，但你需要按照食谱来做。"
+    },
+    {
+      "start": 294.7,
+      "end": 297.06,
+      "en": "You need to measure everything.",
+      "zh": "你需要量好所有东西。"
+    },
+    {
+      "start": 297.06,
+      "end": 298.06,
+      "en": "Measure?",
+      "zh": "量？"
+    },
+    {
+      "start": 298.06,
+      "end": 300.9,
+      "en": "You mean use a cup or a spoon?",
+      "zh": "你是说用杯子或勺子？"
+    },
+    {
+      "start": 300.9,
+      "end": 302.7,
+      "en": "Yes, exactly.",
+      "zh": "对，没错。"
+    },
+    {
+      "start": 302.7,
+      "end": 306.22,
+      "en": "You use a measuring cup for flour and sugar.",
+      "zh": "量面粉和糖要用量杯。"
+    },
+    {
+      "start": 306.22,
+      "end": 309.86,
+      "en": "You use a measuring spoon for salt or baking soda.",
+      "zh": "量盐或小苏打要用量勺。"
+    },
+    {
+      "start": 309.86,
+      "end": 310.86,
+      "en": "I see.",
+      "zh": "我明白了。"
+    },
+    {
+      "start": 310.86,
+      "end": 312.18,
+      "en": "I don't always measure.",
+      "zh": "我不总是量。"
+    },
+    {
+      "start": 312.18,
+      "end": 315.74,
+      "en": "I just add things.",
+      "zh": "我就是随便加点东西。"
+    },
+    {
+      "start": 315.74,
+      "end": 319.66,
+      "en": "That is probably why my food is sometimes… interesting.",
+      "zh": "那大概为什么我的食物有时候……很特别。"
+    },
+    {
+      "start": 319.66,
+      "end": 321.22,
+      "en": "Maybe.",
+      "zh": "也许吧。"
+    },
+    {
+      "start": 321.22,
+      "end": 324.62,
+      "en": "For baking, measuring is very important.",
+      "zh": "做烘焙时，量取材料非常重要。"
+    },
+    {
+      "start": 324.62,
+      "end": 328.46,
+      "en": "Cooking is more flexible, but baking is like science.",
+      "zh": "做饭比较灵活，但烘焙就像做科学实验。"
+    },
+    {
+      "start": 328.46,
+      "end": 329.46,
+      "en": "Science?",
+      "zh": "科学？"
+    },
+    {
+      "start": 329.46,
+      "end": 333.46,
+      "en": "Oh no, I was not good at science in school.",
+      "zh": "哦不，我上学时科学就不好。"
+    },
+    {
+      "start": 333.46,
+      "end": 335.86,
+      "en": "Don't worry, it is fun science.",
+      "zh": "别担心，这是有趣的科学。"
+    },
+    {
+      "start": 335.86,
+      "end": 338.58,
+      "en": "You mix things and make something delicious.",
+      "zh": "你把各种材料混合在一起，做出美味的食物。"
+    },
+    {
+      "start": 338.58,
+      "end": 340.9,
+      "en": "Okay, I will try.",
+      "zh": "好吧，我试试。"
+    },
+    {
+      "start": 340.9,
+      "end": 342.18,
+      "en": "Do you cook every day?",
+      "zh": "你每天都做饭吗？"
+    },
+    {
+      "start": 342.18,
+      "end": 345.02,
+      "en": "Yes, I cook dinner almost every day.",
+      "zh": "是的，我几乎每天都做晚饭。"
+    },
+    {
+      "start": 345.02,
+      "end": 346.46,
+      "en": "It is relaxing for me.",
+      "zh": "这对我来说很放松。"
+    },
+    {
+      "start": 346.46,
+      "end": 349.06,
+      "en": "I listen to music and cook.",
+      "zh": "我一边听音乐一边做饭。"
+    },
+    {
+      "start": 349.06,
+      "end": 351.58,
+      "en": "For me, it is not relaxing.",
+      "zh": "对我来说，这并不放松。"
+    },
+    {
+      "start": 351.58,
+      "end": 353.34,
+      "en": "It is stressful.",
+      "zh": "这让人有压力。"
+    },
+    {
+      "start": 353.34,
+      "end": 355.02,
+      "en": "I am always worried.",
+      "zh": "我总是很担心。"
+    },
+    {
+      "start": 355.02,
+      "end": 356.66,
+      "en": "Is the food burning?",
+      "zh": "食物是不是烧焦了？"
+    },
+    {
+      "start": 356.66,
+      "end": 358.86,
+      "en": "Did I add salt or sugar?",
+      "zh": "我加的是盐还是糖？"
+    },
+    {
+      "start": 358.86,
+      "end": 360.5,
+      "en": "They are both white.",
+      "zh": "它们看起来都是白色的。"
+    },
+    {
+      "start": 360.5,
+      "end": 362.98,
+      "en": "That is a common problem.",
+      "zh": "这是个常见问题。"
+    },
+    {
+      "start": 362.98,
+      "end": 366.82,
+      "en": "A good idea is to taste your food while you cook.",
+      "zh": "一个好办法是做饭时尝尝味道。"
+    },
+    {
+      "start": 366.82,
+      "end": 367.94,
+      "en": "Taste?",
+      "zh": "尝尝？"
+    },
+    {
+      "start": 367.94,
+      "end": 369.62,
+      "en": "But the food is hot.",
+      "zh": "但食物很烫啊。"
+    },
+    {
+      "start": 369.62,
+      "end": 372.7,
+      "en": "Just a little taste with a small spoon.",
+      "zh": "用勺子稍微尝一点点就行。"
+    },
+    {
+      "start": 372.7,
+      "end": 375.9,
+      "en": "This way you know if it needs more salt or pepper.",
+      "zh": "这样你就知道是否需要再加盐或胡椒了。"
+    },
+    {
+      "start": 375.9,
+      "end": 379.1,
+      "en": "Okay, taste with a small spoon.",
+      "zh": "好吧，用勺子尝一点。"
+    },
+    {
+      "start": 379.1,
+      "end": 381.08,
+      "en": "I will remember that.",
+      "zh": "我会记住的。"
+    },
+    {
+      "start": 381.08,
+      "end": 383.16,
+      "en": "Do you often cook with other people?",
+      "zh": "你经常和别人一起做饭吗？"
+    },
+    {
+      "start": 383.16,
+      "end": 385.72,
+      "en": "Sometimes I cook with my sister.",
+      "zh": "有时候我会和我姐姐一起做饭。"
+    },
+    {
+      "start": 385.72,
+      "end": 388.48,
+      "en": "It is fun, we talk and cook together.",
+      "zh": "很有趣，我们一边聊天一边做饭。"
+    },
+    {
+      "start": 388.48,
+      "end": 390.12,
+      "en": "It is faster too.",
+      "zh": "这样也更快。"
+    },
+    {
+      "start": 390.12,
+      "end": 392.18,
+      "en": "One person can cut the vegetables",
+      "zh": "一个人可以切菜"
+    },
+    {
+      "start": 392.18,
+      "end": 394.68,
+      "en": "and the other person can cook the meat.",
+      "zh": "另一个人可以煮肉。"
+    },
+    {
+      "start": 394.68,
+      "end": 397.32,
+      "en": "That is a good idea, teamwork.",
+      "zh": "这是个好主意，团队合作。"
+    },
+    {
+      "start": 397.32,
+      "end": 400.52,
+      "en": "Maybe my problem is that I cook alone.",
+      "zh": "也许我的问题是我总是独自做饭。"
+    },
+    {
+      "start": 400.52,
+      "end": 404.0,
+      "en": "Maybe, do you want to cook together sometime?",
+      "zh": "也许吧，你想不想找个时间一起做饭？"
+    },
+    {
+      "start": 404.0,
+      "end": 405.52,
+      "en": "We can make something simple.",
+      "zh": "我们可以做点简单的。"
+    },
+    {
+      "start": 405.52,
+      "end": 406.36,
+      "en": "Really?",
+      "zh": "真的吗？"
+    },
+    {
+      "start": 406.36,
+      "end": 407.44,
+      "en": "That would be great.",
+      "zh": "那太好了。"
+    },
+    {
+      "start": 407.44,
+      "end": 410.08,
+      "en": "But no soup, please.",
+      "zh": "不过别做汤，拜托。"
+    },
+    {
+      "start": 410.08,
+      "end": 411.08,
+      "en": "No soup.",
+      "zh": "不做汤。"
+    },
+    {
+      "start": 411.08,
+      "end": 414.28,
+      "en": "We can make spaghetti with fresh sauce.",
+      "zh": "我们可以做配新鲜酱汁的意大利面。"
+    },
+    {
+      "start": 414.28,
+      "end": 416.48,
+      "en": "Spaghetti, I love spaghetti.",
+      "zh": "意大利面，我爱吃意大利面。"
+    },
+    {
+      "start": 416.48,
+      "end": 417.88,
+      "en": "Yes, let's do that.",
+      "zh": "好，就这么办。"
+    },
+    {
+      "start": 417.88,
+      "end": 419.36,
+      "en": "But you are the boss.",
+      "zh": "不过你是老板。"
+    },
+    {
+      "start": 419.36,
+      "end": 420.6,
+      "en": "You tell me what to do.",
+      "zh": "你告诉我该做什么。"
+    },
+    {
+      "start": 420.6,
+      "end": 421.8,
+      "en": "Okay, deal.",
+      "zh": "好，成交。"
+    },
+    {
+      "start": 421.8,
+      "end": 423.44,
+      "en": "I will be the boss.",
+      "zh": "我来当老板。"
+    },
+    {
+      "start": 423.44,
+      "end": 425.36,
+      "en": "You will be my assistant.",
+      "zh": "你来当我的助手。"
+    },
+    {
+      "start": 425.36,
+      "end": 427.44,
+      "en": "Assistant chef Jack.",
+      "zh": "助理厨师杰克。"
+    },
+    {
+      "start": 427.44,
+      "end": 428.96,
+      "en": "I like the sound of that.",
+      "zh": "我喜欢这个称呼。"
+    },
+    {
+      "start": 428.96,
+      "end": 430.8,
+      "en": "What tools do we need for cooking?",
+      "zh": "做饭我们需要哪些工具？"
+    },
+    {
+      "start": 430.8,
+      "end": 433.56,
+      "en": "I only have one pot and one pan.",
+      "zh": "我只有一个锅和一个平底锅。"
+    },
+    {
+      "start": 433.56,
+      "end": 436.92,
+      "en": "Oh, well, you need a few basic tools.",
+      "zh": "哦，好吧，你需要一些基本工具。"
+    },
+    {
+      "start": 436.92,
+      "end": 439.32,
+      "en": "A good knife for cutting.",
+      "zh": "一把好用的切菜刀。"
+    },
+    {
+      "start": 439.32,
+      "end": 442.16,
+      "en": "I have a knife, but it is not very sharp.",
+      "zh": "我有刀，但不是很锋利。"
+    },
+    {
+      "start": 442.16,
+      "end": 444.76,
+      "en": "A sharp knife is actually safer.",
+      "zh": "锋利的刀其实更安全。"
+    },
+    {
+      "start": 444.76,
+      "end": 447.16,
+      "en": "You also need a few pots and pans,",
+      "zh": "你还需要几个锅和平底锅，"
+    },
+    {
+      "start": 447.16,
+      "end": 449.88,
+      "en": "a cutting board and a big bowl for mixing.",
+      "zh": "一块砧板和一个大碗用来搅拌。"
+    },
+    {
+      "start": 449.88,
+      "end": 450.96,
+      "en": "A cutting board?",
+      "zh": "砧板？"
+    },
+    {
+      "start": 450.96,
+      "end": 452.28,
+      "en": "Yes, I have one.",
+      "zh": "是的，我有一个。"
+    },
+    {
+      "start": 452.28,
+      "end": 453.56,
+      "en": "I use it for everything.",
+      "zh": "我什么都用它。"
+    },
+    {
+      "start": 453.56,
+      "end": 456.64,
+      "en": "What is your favorite kitchen tool?",
+      "zh": "你最喜欢的厨房工具是什么？"
+    },
+    {
+      "start": 456.64,
+      "end": 461.12,
+      "en": "My favorite tool, hmm, I really like my toaster.",
+      "zh": "我最喜欢的工具，嗯，我很喜欢我的烤面包机。"
+    },
+    {
+      "start": 461.12,
+      "end": 463.36,
+      "en": "You put bread in and it pops up.",
+      "zh": "你把面包放进去，它就弹出来了。"
+    },
+    {
+      "start": 463.36,
+      "end": 466.16,
+      "en": "It is warm and crispy, perfect.",
+      "zh": "又热又脆，完美。"
+    },
+    {
+      "start": 466.16,
+      "end": 468.28,
+      "en": "The toaster is a good tool.",
+      "zh": "烤面包机是个好工具。"
+    },
+    {
+      "start": 468.28,
+      "end": 471.08,
+      "en": "My favorite tool is my oven.",
+      "zh": "我最喜欢的工具是我的烤箱。"
+    },
+    {
+      "start": 471.08,
+      "end": 473.68,
+      "en": "I can bake cakes and cookies.",
+      "zh": "我可以烤蛋糕和饼干。"
+    },
+    {
+      "start": 473.68,
+      "end": 476.58,
+      "en": "I can roast chicken and vegetables.",
+      "zh": "我可以烤鸡肉和蔬菜。"
+    },
+    {
+      "start": 476.58,
+      "end": 478.08,
+      "en": "Oh, roast vegetables.",
+      "zh": "哦，烤蔬菜。"
+    },
+    {
+      "start": 478.08,
+      "end": 480.28,
+      "en": "I love roast potatoes.",
+      "zh": "我爱烤土豆。"
+    },
+    {
+      "start": 480.28,
+      "end": 483.68,
+      "en": "They are crispy on the outside and soft on the inside.",
+      "zh": "它们外皮酥脆，里面软糯。"
+    },
+    {
+      "start": 483.68,
+      "end": 486.44,
+      "en": "Yes, they are easy to make.",
+      "zh": "是的，它们很容易做。"
+    },
+    {
+      "start": 486.44,
+      "end": 489.82,
+      "en": "You just cut the potatoes, add a little oil and salt,",
+      "zh": "你只需要把土豆切好，加点油和盐，"
+    },
+    {
+      "start": 489.82,
+      "end": 491.3,
+      "en": "and put them in the oven.",
+      "zh": "然后放进烤箱里。"
+    },
+    {
+      "start": 491.3,
+      "end": 493.34,
+      "en": "You make it sound so easy.",
+      "zh": "你说得好像很简单。"
+    },
+    {
+      "start": 493.34,
+      "end": 494.38,
+      "en": "Maybe I can try that.",
+      "zh": "也许我可以试试。"
+    },
+    {
+      "start": 494.38,
+      "end": 497.82,
+      "en": "Just potatoes, oil, and salt in the oven.",
+      "zh": "只要土豆、油和盐，放进烤箱就行。"
+    },
+    {
+      "start": 497.82,
+      "end": 500.18,
+      "en": "Yes, you can do it.",
+      "zh": "是的，你可以做到。"
+    },
+    {
+      "start": 500.18,
+      "end": 503.3,
+      "en": "What food do you want to learn to cook?",
+      "zh": "你想学做什么菜？"
+    },
+    {
+      "start": 503.3,
+      "end": 507.22,
+      "en": "I want to learn to make a really good burger,",
+      "zh": "我想学做非常棒的汉堡，"
+    },
+    {
+      "start": 507.22,
+      "end": 511.34,
+      "en": "a juicy burger with cheese and vegetables.",
+      "zh": "多汁的汉堡，配上奶酪和蔬菜。"
+    },
+    {
+      "start": 511.34,
+      "end": 513.06,
+      "en": "That is a great goal.",
+      "zh": "这是个很棒的目标。"
+    },
+    {
+      "start": 513.06,
+      "end": 515.38,
+      "en": "Burgers are not too difficult.",
+      "zh": "做汉堡并不难。"
+    },
+    {
+      "start": 515.38,
+      "end": 519.1,
+      "en": "You need good meat and you need to make a nice patty.",
+      "zh": "你需要好肉，还要做出漂亮的肉饼。"
+    },
+    {
+      "start": 519.1,
+      "end": 520.22,
+      "en": "Patty?",
+      "zh": "肉饼？"
+    },
+    {
+      "start": 520.22,
+      "end": 522.34,
+      "en": "What is a patty?",
+      "zh": "肉饼是什么？"
+    },
+    {
+      "start": 522.34,
+      "end": 526.22,
+      "en": "A patty is the flat round piece of meat for a burger.",
+      "zh": "肉饼就是汉堡里那种扁平圆形的肉片。"
+    },
+    {
+      "start": 526.22,
+      "end": 529.22,
+      "en": "Ah, the meat circle.",
+      "zh": "啊，肉圆子。"
+    },
+    {
+      "start": 529.22,
+      "end": 531.34,
+      "en": "Okay, I can make a circle.",
+      "zh": "好的，我会做圆形。"
+    },
+    {
+      "start": 531.34,
+      "end": 534.86,
+      "en": "See, you are learning new words already.",
+      "zh": "看，你已经在学新单词了。"
+    },
+    {
+      "start": 534.86,
+      "end": 538.46,
+      "en": "Patty, recipe, fresh.",
+      "zh": "肉饼、食谱、新鲜。"
+    },
+    {
+      "start": 538.46,
+      "end": 539.58,
+      "en": "This is useful.",
+      "zh": "这很有用。"
+    },
+    {
+      "start": 539.58,
+      "end": 541.64,
+      "en": "I feel smarter already.",
+      "zh": "我觉得自己已经变聪明了。"
+    },
+    {
+      "start": 541.64,
+      "end": 544.1,
+      "en": "Do you ever make food from other countries?",
+      "zh": "你会做其他国家的食物吗？"
+    },
+    {
+      "start": 544.1,
+      "end": 547.82,
+      "en": "Yes, I do, I love trying new food.",
+      "zh": "会的，我喜欢尝试新食物。"
+    },
+    {
+      "start": 547.82,
+      "end": 551.54,
+      "en": "I like to make Italian pasta, Mexican tacos,",
+      "zh": "我喜欢做意大利面、墨西哥卷饼，"
+    },
+    {
+      "start": 551.54,
+      "end": 553.34,
+      "en": "and Indian curry.",
+      "zh": "还有印度咖喱。"
+    },
+    {
+      "start": 553.34,
+      "end": 554.58,
+      "en": "Curry?",
+      "zh": "咖喱？"
+    },
+    {
+      "start": 554.58,
+      "end": 556.26,
+      "en": "I love curry.",
+      "zh": "我爱吃咖喱。"
+    },
+    {
+      "start": 556.26,
+      "end": 561.38,
+      "en": "But it looks very complicated, so many spices.",
+      "zh": "但它看起来非常复杂，有好多香料。"
+    },
+    {
+      "start": 561.38,
+      "end": 563.18,
+      "en": "It can be simple.",
+      "zh": "其实可以很简单。"
+    },
+    {
+      "start": 563.18,
+      "end": 565.46,
+      "en": "You can buy curry powder.",
+      "zh": "你可以买咖喱粉。"
+    },
+    {
+      "start": 565.46,
+      "end": 567.76,
+      "en": "It is a mix of many spices.",
+      "zh": "它是多种香料的混合物。"
+    },
+    {
+      "start": 567.76,
+      "end": 569.68,
+      "en": "Then you just add it to your pot",
+      "zh": "然后你只需把它加进锅里"
+    },
+    {
+      "start": 569.68,
+      "end": 571.94,
+      "en": "with chicken and vegetables.",
+      "zh": "和鸡肉、蔬菜一起煮。"
+    },
+    {
+      "start": 571.94,
+      "end": 573.42,
+      "en": "Curry powder.",
+      "zh": "咖喱粉。"
+    },
+    {
+      "start": 573.42,
+      "end": 578.3,
+      "en": "Okay, maybe that can be my next project after roast potatoes.",
+      "zh": "好吧，也许这可以成为我烤土豆之后的下一个项目。"
+    },
+    {
+      "start": 578.3,
+      "end": 580.22,
+      "en": "One step at a time.",
+      "zh": "一步一步来。"
+    },
+    {
+      "start": 580.22,
+      "end": 583.42,
+      "en": "First, roast potatoes, then curry.",
+      "zh": "先烤土豆，再做咖喱。"
+    },
+    {
+      "start": 583.42,
+      "end": 586.5,
+      "en": "Then, maybe in 10 years,",
+      "zh": "然后，也许十年后，"
+    },
+    {
+      "start": 586.5,
+      "end": 590.82,
+      "en": "I can make a big, beautiful cake like you.",
+      "zh": "我就能像你一样做出漂亮的大蛋糕了。"
+    },
+    {
+      "start": 590.82,
+      "end": 592.46,
+      "en": "I am sure you can.",
+      "zh": "我相信你可以的。"
+    },
+    {
+      "start": 592.46,
+      "end": 594.18,
+      "en": "Everyone can learn to cook.",
+      "zh": "每个人都能学会做饭。"
+    },
+    {
+      "start": 594.18,
+      "end": 595.54,
+      "en": "It just takes practice.",
+      "zh": "只需要多加练习。"
+    },
+    {
+      "start": 595.54,
+      "end": 597.62,
+      "en": "Practice, yes.",
+      "zh": "练习，没错。"
+    },
+    {
+      "start": 597.62,
+      "end": 600.22,
+      "en": "I need a lot of practice.",
+      "zh": "我需要大量的练习。"
+    },
+    {
+      "start": 600.22,
+      "end": 602.8,
+      "en": "But it is more fun to talk about it with you.",
+      "zh": "但和你一起讨论这件事更有趣。"
+    },
+    {
+      "start": 602.8,
+      "end": 607.6,
+      "en": "I'm glad cooking and talking with friends is one of life's great pleasures.",
+      "zh": "我很高兴烹饪和与朋友聊天是人生的一大乐趣。"
+    },
+    {
+      "start": 607.6,
+      "end": 609.4,
+      "en": "Pleasures?",
+      "zh": "乐趣？"
+    },
+    {
+      "start": 609.4,
+      "end": 611.0,
+      "en": "What does pleasure mean?",
+      "zh": "乐趣是什么意思？"
+    },
+    {
+      "start": 611.0,
+      "end": 614.2,
+      "en": "A pleasure is something that makes you happy.",
+      "zh": "乐趣就是让你感到快乐的事情。"
+    },
+    {
+      "start": 614.2,
+      "end": 615.6,
+      "en": "A good feeling.",
+      "zh": "一种美好的感觉。"
+    },
+    {
+      "start": 615.6,
+      "end": 619.3,
+      "en": "Oh, like eating a chocolate cookie.",
+      "zh": "哦，就像吃巧克力曲奇饼干。"
+    },
+    {
+      "start": 619.3,
+      "end": 621.24,
+      "en": "That is a great pleasure.",
+      "zh": "那真是极大的乐趣。"
+    },
+    {
+      "start": 621.24,
+      "end": 622.24,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 622.24,
+      "end": 624.56,
+      "en": "Tell me about your kitchen.",
+      "zh": "跟我讲讲你的厨房吧。"
+    },
+    {
+      "start": 624.56,
+      "end": 625.72,
+      "en": "Is it big?",
+      "zh": "它大吗？"
+    },
+    {
+      "start": 625.72,
+      "end": 627.92,
+      "en": "My kitchen is very small.",
+      "zh": "我的厨房非常小。"
+    },
+    {
+      "start": 627.92,
+      "end": 633.8,
+      "en": "I have a small refrigerator, a small stove, and a small table.",
+      "zh": "我有一台小冰箱、一个小炉灶和一张小桌子。"
+    },
+    {
+      "start": 633.8,
+      "end": 635.52,
+      "en": "It is enough for one person.",
+      "zh": "对一个人来说足够了。"
+    },
+    {
+      "start": 635.52,
+      "end": 637.03,
+      "en": "A cozy kitchen.",
+      "zh": "一个温馨的厨房。"
+    },
+    {
+      "start": 637.03,
+      "end": 638.11,
+      "en": "That is nice.",
+      "zh": "那挺好的。"
+    },
+    {
+      "start": 638.11,
+      "end": 640.43,
+      "en": "My first kitchen was very small too.",
+      "zh": "我的第一个厨房也非常小。"
+    },
+    {
+      "start": 640.43,
+      "end": 641.87,
+      "en": "I learned to cook there.",
+      "zh": "我在那里学会了做饭。"
+    },
+    {
+      "start": 641.87,
+      "end": 642.87,
+      "en": "Really?",
+      "zh": "真的吗？"
+    },
+    {
+      "start": 642.87,
+      "end": 644.79,
+      "en": "What was the first thing you learned to cook?",
+      "zh": "你学会做的第一道菜是什么？"
+    },
+    {
+      "start": 644.79,
+      "end": 647.95,
+      "en": "The first thing I learned to cook was scrambled eggs.",
+      "zh": "我学会做的第一道菜是炒鸡蛋。"
+    },
+    {
+      "start": 647.95,
+      "end": 649.65,
+      "en": "My mom taught me.",
+      "zh": "是我妈妈教我的。"
+    },
+    {
+      "start": 649.65,
+      "end": 650.65,
+      "en": "Scrambled eggs?",
+      "zh": "炒鸡蛋？"
+    },
+    {
+      "start": 650.65,
+      "end": 652.55,
+      "en": "I can make those.",
+      "zh": "我会做。"
+    },
+    {
+      "start": 652.55,
+      "end": 653.55,
+      "en": "Sometimes.",
+      "zh": "有时候会。"
+    },
+    {
+      "start": 653.55,
+      "end": 654.55,
+      "en": "Sometimes?",
+      "zh": "有时候？"
+    },
+    {
+      "start": 654.55,
+      "end": 666.83,
+      "en": "Well, sometimes they are good, sometimes they are too dry, sometimes they are a little wet.",
+      "zh": "嗯，有时候做得好，有时候太干，有时候又有点湿。"
+    },
+    {
+      "start": 666.83,
+      "end": 672.31,
+      "en": "The secret is low heat and to stop cooking just before they look done.",
+      "zh": "秘诀是用小火，并且在鸡蛋看起来刚熟时就停止烹饪。"
+    },
+    {
+      "start": 672.31,
+      "end": 673.31,
+      "en": "Low heat?",
+      "zh": "小火？"
+    },
+    {
+      "start": 673.31,
+      "end": 675.15,
+      "en": "I always use very high heat.",
+      "zh": "我总是用很大的火。"
+    },
+    {
+      "start": 675.15,
+      "end": 676.91,
+      "en": "I want my food fast.",
+      "zh": "我想快点吃到饭。"
+    },
+    {
+      "start": 676.91,
+      "end": 679.99,
+      "en": "Ah, that is the problem.",
+      "zh": "啊，问题就在这里。"
+    },
+    {
+      "start": 679.99,
+      "end": 682.37,
+      "en": "Cooking with high heat is difficult.",
+      "zh": "用大火做饭很难。"
+    },
+    {
+      "start": 682.37,
+      "end": 685.67,
+      "en": "For many foods, low heat is better.",
+      "zh": "对于很多食物来说，低温烹饪更好。"
+    },
+    {
+      "start": 685.67,
+      "end": 686.87,
+      "en": "Low heat.",
+      "zh": "低温烹饪。"
+    },
+    {
+      "start": 686.87,
+      "end": 689.07,
+      "en": "Okay, another new rule.",
+      "zh": "好的，又一条新规则。"
+    },
+    {
+      "start": 689.07,
+      "end": 691.43,
+      "en": "My head is full of new rules.",
+      "zh": "我的脑子里装满了新规则。"
+    },
+    {
+      "start": 691.43,
+      "end": 693.03,
+      "en": "They are not rules.",
+      "zh": "那不是规则。"
+    },
+    {
+      "start": 693.03,
+      "end": 696.35,
+      "en": "They're tips to help you.",
+      "zh": "那是帮你的小贴士。"
+    },
+    {
+      "start": 696.35,
+      "end": 697.35,
+      "en": "Tips are good.",
+      "zh": "小贴士很好。"
+    },
+    {
+      "start": 697.35,
+      "end": 699.07,
+      "en": "I need tips.",
+      "zh": "我需要小贴士。"
+    },
+    {
+      "start": 699.07,
+      "end": 701.15,
+      "en": "Do you watch cooking shows on TV?",
+      "zh": "你看电视里的烹饪节目吗？"
+    },
+    {
+      "start": 701.15,
+      "end": 702.15,
+      "en": "Yes, I do.",
+      "zh": "看，我看。"
+    },
+    {
+      "start": 702.15,
+      "end": 703.59,
+      "en": "I love them.",
+      "zh": "我很喜欢它们。"
+    },
+    {
+      "start": 703.59,
+      "end": 705.07,
+      "en": "They give me new ideas.",
+      "zh": "它们给了我很多新点子。"
+    },
+    {
+      "start": 705.07,
+      "end": 706.55,
+      "en": "I watch them too.",
+      "zh": "我也看。"
+    },
+    {
+      "start": 706.55,
+      "end": 709.03,
+      "en": "The chefs make it look so easy.",
+      "zh": "厨师们让这一切看起来很容易。"
+    },
+    {
+      "start": 709.03,
+      "end": 712.47,
+      "en": "They chop vegetables very fast, whoosh, whoosh, whoosh.",
+      "zh": "他们切菜非常快，嗖嗖嗖。"
+    },
+    {
+      "start": 712.47,
+      "end": 715.03,
+      "en": "They have a lot of practice.",
+      "zh": "他们有很多练习。"
+    },
+    {
+      "start": 715.03,
+      "end": 717.19,
+      "en": "You don't need to chop fast.",
+      "zh": "你不需要切得很快。"
+    },
+    {
+      "start": 717.19,
+      "end": 720.31,
+      "en": "Chopping slowly and safely is more important.",
+      "zh": "切得慢且安全更重要。"
+    },
+    {
+      "start": 720.31,
+      "end": 721.41,
+      "en": "That is good to hear.",
+      "zh": "这话听着真让人安心。"
+    },
+    {
+      "start": 721.41,
+      "end": 724.11,
+      "en": "I chop very, very slowly.",
+      "zh": "我切得非常、非常慢。"
+    },
+    {
+      "start": 724.11,
+      "end": 726.47,
+      "en": "I am the safest chef in the world.",
+      "zh": "我是世界上最安全的厨师。"
+    },
+    {
+      "start": 726.47,
+      "end": 730.07,
+      "en": "That is a good title, the safest chef.",
+      "zh": "这个头衔不错，最安全的厨师。"
+    },
+    {
+      "start": 730.07,
+      "end": 732.35,
+      "en": "What vegetables do you like?",
+      "zh": "你喜欢什么蔬菜？"
+    },
+    {
+      "start": 732.35,
+      "end": 736.67,
+      "en": "I like carrots, I like corn, I like peas,",
+      "zh": "我喜欢胡萝卜，喜欢玉米，喜欢豌豆，"
+    },
+    {
+      "start": 736.67,
+      "end": 738.47,
+      "en": "but I do not like broccoli.",
+      "zh": "但我不喜欢西兰花。"
+    },
+    {
+      "start": 738.47,
+      "end": 740.31,
+      "en": "It looks like a small tree.",
+      "zh": "看起来像一棵小树。"
+    },
+    {
+      "start": 740.31,
+      "end": 744.27,
+      "en": "It does look like a tree, but it is very healthy.",
+      "zh": "确实看起来像棵树，但它很健康。"
+    },
+    {
+      "start": 744.27,
+      "end": 747.63,
+      "en": "Maybe you can try it with cheese sauce.",
+      "zh": "也许你可以试试配芝士酱。"
+    },
+    {
+      "start": 747.63,
+      "end": 749.19,
+      "en": "Cheese sauce?",
+      "zh": "芝士酱？"
+    },
+    {
+      "start": 749.19,
+      "end": 751.94,
+      "en": "Hmm, cheese makes everything better.",
+      "zh": "嗯，芝士让一切变得更美味。"
+    },
+    {
+      "start": 751.94,
+      "end": 755.78,
+      "en": "Okay, maybe I will try broccoli with cheese.",
+      "zh": "好吧，也许我会试试配芝士的西兰花。"
+    },
+    {
+      "start": 755.78,
+      "end": 758.18,
+      "en": "Great, do you eat rice?",
+      "zh": "太好了，你吃米饭吗？"
+    },
+    {
+      "start": 758.18,
+      "end": 761.18,
+      "en": "Oh yes, I eat rice often.",
+      "zh": "哦，是的，我经常吃米饭。"
+    },
+    {
+      "start": 761.18,
+      "end": 762.58,
+      "en": "I have a rice cooker.",
+      "zh": "我有一个电饭煲。"
+    },
+    {
+      "start": 762.58,
+      "end": 765.14,
+      "en": "It is my second favorite tool.",
+      "zh": "它是我最喜欢的第二件工具。"
+    },
+    {
+      "start": 765.14,
+      "end": 767.22,
+      "en": "A rice cooker is wonderful.",
+      "zh": "电饭煲太棒了。"
+    },
+    {
+      "start": 767.22,
+      "end": 770.06,
+      "en": "perfect rice every time.",
+      "zh": "每次都能煮出完美的米饭。"
+    },
+    {
+      "start": 770.06,
+      "end": 775.14,
+      "en": "Yes, you put rice and water in the cooker and press a button.",
+      "zh": "是的，你把米和水放进电饭煲，然后按一个按钮。"
+    },
+    {
+      "start": 775.14,
+      "end": 778.02,
+      "en": "Then you wait, it is easy.",
+      "zh": "然后等着就行，很简单。"
+    },
+    {
+      "start": 778.02,
+      "end": 779.98,
+      "en": "What do you eat with your rice?",
+      "zh": "你吃米饭时搭配什么？"
+    },
+    {
+      "start": 779.98,
+      "end": 782.26,
+      "en": "Sometimes I eat it with eggs,",
+      "zh": "有时候我配鸡蛋吃，"
+    },
+    {
+      "start": 782.26,
+      "end": 783.94,
+      "en": "sometimes with chicken,",
+      "zh": "有时候配鸡肉，"
+    },
+    {
+      "start": 783.94,
+      "end": 786.42,
+      "en": "sometimes with just soy sauce.",
+      "zh": "有时候只配酱油。"
+    },
+    {
+      "start": 786.42,
+      "end": 789.82,
+      "en": "Soy sauce is delicious with rice.",
+      "zh": "酱油配米饭很美味。"
+    },
+    {
+      "start": 789.82,
+      "end": 792.02,
+      "en": "Do you ever make fried rice?",
+      "zh": "你做过炒饭吗？"
+    },
+    {
+      "start": 792.02,
+      "end": 793.86,
+      "en": "Fried rice.",
+      "zh": "炒饭。"
+    },
+    {
+      "start": 793.86,
+      "end": 797.12,
+      "en": "I tried one time, it was not good.",
+      "zh": "我试过一次，味道不好。"
+    },
+    {
+      "start": 797.12,
+      "end": 800.32,
+      "en": "The rice was soft, not fried.",
+      "zh": "米饭是软的，不是炒的。"
+    },
+    {
+      "start": 800.32,
+      "end": 802.28,
+      "en": "And I put too much soy sauce.",
+      "zh": "而且我放了太多酱油。"
+    },
+    {
+      "start": 802.28,
+      "end": 805.04,
+      "en": "It was very, very dark.",
+      "zh": "颜色非常非常深。"
+    },
+    {
+      "start": 805.04,
+      "end": 810.04,
+      "en": "For fried rice, you need cold rice, not hot rice.",
+      "zh": "做炒饭，你需要冷米饭，而不是热米饭。"
+    },
+    {
+      "start": 811.16,
+      "end": 812.8,
+      "en": "That is the secret.",
+      "zh": "这就是秘诀。"
+    },
+    {
+      "start": 812.8,
+      "end": 814.52,
+      "en": "Cold rice?",
+      "zh": "冷米饭？"
+    },
+    {
+      "start": 814.52,
+      "end": 815.76,
+      "en": "Why?",
+      "zh": "为什么？"
+    },
+    {
+      "start": 815.76,
+      "end": 818.24,
+      "en": "Hot rice has more water.",
+      "zh": "热米饭水分更多。"
+    },
+    {
+      "start": 818.24,
+      "end": 822.32,
+      "en": "It becomes soft and sticky in the pan.",
+      "zh": "在锅里会变得又软又粘。"
+    },
+    {
+      "start": 822.32,
+      "end": 827.0,
+      "en": "Cold rice is drier, so it becomes crispy when you fry it.",
+      "zh": "冷米饭更干，所以炒的时候会更脆。"
+    },
+    {
+      "start": 827.0,
+      "end": 832.68,
+      "en": "Cold rice. I did not know that. I used hot rice. No wonder it was a disaster.",
+      "zh": "冷米饭。我不知道这个。我一直用热米饭。难怪搞砸了。"
+    },
+    {
+      "start": 833.24,
+      "end": 837.16,
+      "en": "It was not a disaster. It was a learning experience.",
+      "zh": "这不算搞砸。这是一次学习经历。"
+    },
+    {
+      "start": 837.72,
+      "end": 842.28,
+      "en": "You were very kind, Emma. You always see the positive side.",
+      "zh": "你真好，艾玛。你总是看到积极的一面。"
+    },
+    {
+      "start": 843.0,
+      "end": 848.52,
+      "en": "Cooking is about trying. It is okay to make mistakes.",
+      "zh": "烹饪就是不断尝试。犯错没关系。"
+    },
+    {
+      "start": 848.52,
+      "end": 853.08,
+      "en": "I make many mistakes. Last month, I tried to make pancakes.",
+      "zh": "我犯了很多错误。上个月，我试着做薄煎饼。"
+    },
+    {
+      "start": 853.08,
+      "end": 860.03,
+      "en": "how did that go the first pancake was black the second pancake was liquid",
+      "zh": "第一次煎饼糊了，第二次煎饼是液态的。"
+    },
+    {
+      "start": 860.03,
+      "end": 866.99,
+      "en": "inside the third pancake was okay I ate the third one the first pancake is",
+      "zh": "第三次煎饼还行，我吃了第三个。第一个煎饼总是给锅的。"
+    },
+    {
+      "start": 866.99,
+      "end": 873.83,
+      "en": "always for the pan that is normal really so I am normal yes completely normal",
+      "zh": "这是正常的。真的吗？所以我很正常。是的，完全正常。"
+    },
+    {
+      "start": 873.83,
+      "end": 878.35,
+      "en": "the pan needs to get hot and the first one helps with that this conversation",
+      "zh": "锅需要预热，第一个煎饼有助于这个过程。这段对话让我对自己的烹饪感觉好多了。"
+    },
+    {
+      "start": 878.35,
+      "end": 882.91,
+      "en": "makes me feel much better about my cooking I'm happy to hear that do you",
+      "zh": "很高兴听到你这么说。你吃饭时喜欢喝点什么吗？"
+    },
+    {
+      "start": 882.91,
+      "end": 884.75,
+      "en": "like to drink anything when you eat?",
+      "zh": "我通常喝水。"
+    },
+    {
+      "start": 884.75,
+      "end": 887.87,
+      "en": "I usually drink water.",
+      "zh": "有时候我喝果汁。"
+    },
+    {
+      "start": 887.87,
+      "end": 889.83,
+      "en": "Sometimes I drink juice.",
+      "zh": "早上我喝咖啡。"
+    },
+    {
+      "start": 889.83,
+      "end": 891.99,
+      "en": "In the morning, I drink coffee.",
+      "zh": "我需要咖啡。"
+    },
+    {
+      "start": 891.99,
+      "end": 893.59,
+      "en": "I need coffee.",
+      "zh": "我也喜欢咖啡。"
+    },
+    {
+      "start": 893.59,
+      "end": 894.91,
+      "en": "I love coffee, too.",
+      "zh": "我在家煮咖啡。"
+    },
+    {
+      "start": 894.91,
+      "end": 896.79,
+      "en": "I make coffee at home.",
+      "zh": "用咖啡机吗？"
+    },
+    {
+      "start": 896.79,
+      "end": 897.79,
+      "en": "With a coffee machine?",
+      "zh": "用咖啡机？"
+    },
+    {
+      "start": 897.79,
+      "end": 898.79,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 898.79,
+      "end": 899.79,
+      "en": "A simple coffee machine.",
+      "zh": "一台简单的咖啡机。"
+    },
+    {
+      "start": 899.79,
+      "end": 902.71,
+      "en": "I like the smell of coffee in the morning.",
+      "zh": "我喜欢早上咖啡的香味。"
+    },
+    {
+      "start": 902.71,
+      "end": 903.71,
+      "en": "Me, too.",
+      "zh": "我也是。"
+    },
+    {
+      "start": 903.71,
+      "end": 906.78,
+      "en": "It is a wonderful smell.",
+      "zh": "那是一种美妙的香味。"
+    },
+    {
+      "start": 906.78,
+      "end": 910.22,
+      "en": "Better than the smell of my burned pancakes.",
+      "zh": "比我烤焦的煎饼的香味好多了。"
+    },
+    {
+      "start": 910.22,
+      "end": 913.12,
+      "en": "I think we should finish our cooking lesson for today.",
+      "zh": "我想我们今天的烹饪课就到这里吧。"
+    },
+    {
+      "start": 913.12,
+      "end": 915.0,
+      "en": "We talked about many things.",
+      "zh": "我们谈了很多事情。"
+    },
+    {
+      "start": 915.0,
+      "end": 926.64,
+      "en": "We talked about pasta, soup, cookies, recipes, patties, tools, rice, pancakes, coffee.",
+      "zh": "我们谈了意面、汤、饼干、食谱、肉饼、厨具、米饭、煎饼、咖啡。"
+    },
+    {
+      "start": 926.64,
+      "end": 929.72,
+      "en": "See, you know a lot about cooking now.",
+      "zh": "看，你现在对烹饪已经很了解了。"
+    },
+    {
+      "start": 929.72,
+      "end": 933.32,
+      "en": "I know the words, but I need to practice the cooking.",
+      "zh": "我知道这些单词，但我需要练习实际操作。"
+    },
+    {
+      "start": 933.32,
+      "end": 934.72,
+      "en": "And you will.",
+      "zh": "你会练到的。"
+    },
+    {
+      "start": 934.72,
+      "end": 936.12,
+      "en": "Start with the roast potatoes.",
+      "zh": "先从烤土豆开始吧。"
+    },
+    {
+      "start": 936.12,
+      "end": 937.12,
+      "en": "You can do it.",
+      "zh": "你能做到的。"
+    },
+    {
+      "start": 937.12,
+      "end": 938.96,
+      "en": "I will try.",
+      "zh": "我会试试的。"
+    },
+    {
+      "start": 938.96,
+      "end": 941.26,
+      "en": "Thank you for the lesson, Chef Emma.",
+      "zh": "谢谢你，艾玛主厨。"
+    },
+    {
+      "start": 941.26,
+      "end": 943.26,
+      "en": "You are very welcome.",
+      "zh": "不客气。"
+    },
+    {
+      "start": 943.26,
+      "end": 946.14,
+      "en": "Assistant Chef Jack.",
+      "zh": "助理厨师杰克。"
+    },
+    {
+      "start": 946.14,
+      "end": 950.5,
+      "en": "You know, Jack, we used a lot of useful cooking words today.",
+      "zh": "你知道吗，杰克，今天我们用了很多实用的烹饪词汇。"
+    },
+    {
+      "start": 950.5,
+      "end": 952.9,
+      "en": "Maybe we should practice them a little more.",
+      "zh": "也许我们应该再多练习一下。"
+    },
+    {
+      "start": 952.9,
+      "end": 954.34,
+      "en": "That is a great idea.",
+      "zh": "这是个好主意。"
+    },
+    {
+      "start": 954.34,
+      "end": 956.46,
+      "en": "My brain is full of new information.",
+      "zh": "我的大脑装满了新信息。"
+    },
+    {
+      "start": 956.46,
+      "end": 958.5,
+      "en": "A little review is good for me.",
+      "zh": "稍微复习一下对我有好处。"
+    },
+    {
+      "start": 958.5,
+      "end": 959.5,
+      "en": "Perfect.",
+      "zh": "完美。"
+    },
+    {
+      "start": 959.5,
+      "end": 960.82,
+      "en": "Let's start with the first word.",
+      "zh": "我们从第一个词开始吧。"
+    },
+    {
+      "start": 960.82,
+      "end": 963.7,
+      "en": "We talked about a recipe.",
+      "zh": "我们聊到了一个食谱。"
+    },
+    {
+      "start": 963.7,
+      "end": 965.18,
+      "en": "Recipe, okay.",
+      "zh": "食谱，好的。"
+    },
+    {
+      "start": 965.18,
+      "end": 967.98,
+      "en": "A recipe is like a set of instructions for food.",
+      "zh": "食谱就像是一套制作食物的说明。"
+    },
+    {
+      "start": 967.98,
+      "end": 969.58,
+      "en": "It tells you what to do.",
+      "zh": "它告诉你该怎么做。"
+    },
+    {
+      "start": 969.58,
+      "end": 970.58,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 970.58,
+      "end": 973.04,
+      "en": "Can you use it in a sentence?",
+      "zh": "你能用它造个句吗？"
+    },
+    {
+      "start": 973.04,
+      "end": 974.04,
+      "en": "Let me try.",
+      "zh": "让我试试。"
+    },
+    {
+      "start": 974.04,
+      "end": 978.1,
+      "en": "I want to make cookies, so I need a good recipe.",
+      "zh": "我想做饼干，所以我需要一个好食谱。"
+    },
+    {
+      "start": 978.1,
+      "end": 979.82,
+      "en": "Excellent!",
+      "zh": "太棒了！"
+    },
+    {
+      "start": 979.82,
+      "end": 982.3,
+      "en": "And where can you find a recipe?",
+      "zh": "那你可以在哪里找到食谱呢？"
+    },
+    {
+      "start": 982.3,
+      "end": 987.34,
+      "en": "You can find a recipe in a cookbook or on the internet or from a friend, like you.",
+      "zh": "你可以在食谱书里、网上或者像您这样的朋友那里找到。"
+    },
+    {
+      "start": 987.34,
+      "end": 988.54,
+      "en": "Exactly!",
+      "zh": "完全正确！"
+    },
+    {
+      "start": 988.54,
+      "end": 991.42,
+      "en": "So a recipe has two main parts.",
+      "zh": "所以食谱主要有两个部分。"
+    },
+    {
+      "start": 991.42,
+      "end": 993.9,
+      "en": "The first part is the ingredients.",
+      "zh": "第一部分是食材。"
+    },
+    {
+      "start": 993.9,
+      "end": 994.9,
+      "en": "Ingredients.",
+      "zh": "食材。"
+    },
+    {
+      "start": 994.9,
+      "end": 997.18,
+      "en": "I remember this.",
+      "zh": "我记得这个。"
+    },
+    {
+      "start": 997.18,
+      "end": 1002.22,
+      "en": "Ingredients are all the things you need to make the food, like, for a cake, the ingredients",
+      "zh": "食材就是制作食物所需的所有东西，比如做蛋糕，"
+    },
+    {
+      "start": 1002.22,
+      "end": 1005.34,
+      "en": "are flour, eggs, sugar, and butter.",
+      "zh": "食材包括面粉、鸡蛋、糖和黄油。"
+    },
+    {
+      "start": 1005.34,
+      "end": 1006.34,
+      "en": "Perfect!",
+      "zh": "完美！"
+    },
+    {
+      "start": 1006.34,
+      "end": 1011.46,
+      "en": "So if a recipe says you need one onion, the onion is an…",
+      "zh": "所以如果食谱说你需要一个洋葱，那洋葱就是……"
+    },
+    {
+      "start": 1011.46,
+      "end": 1012.46,
+      "en": "Ingredient.",
+      "zh": "食材。"
+    },
+    {
+      "start": 1012.46,
+      "end": 1014.02,
+      "en": "It is one of the ingredients.",
+      "zh": "它是食材之一。"
+    },
+    {
+      "start": 1014.02,
+      "end": 1016.1,
+      "en": "You are a very good student.",
+      "zh": "你真是个很好的学生。"
+    },
+    {
+      "start": 1016.1,
+      "end": 1021.38,
+      "en": "Now one of the ingredients for my sauce was fresh tomatoes.",
+      "zh": "现在我做的酱汁的食材里有新鲜番茄。"
+    },
+    {
+      "start": 1021.38,
+      "end": 1022.54,
+      "en": "Fresh.",
+      "zh": "新鲜。"
+    },
+    {
+      "start": 1022.54,
+      "end": 1024.14,
+      "en": "This means not old, right?",
+      "zh": "这意味着不陈旧，对吧？"
+    },
+    {
+      "start": 1024.14,
+      "end": 1027.34,
+      "en": "like new from the market, not from a can.",
+      "zh": "像刚从市场买来的那样新鲜，而不是罐头里的。"
+    },
+    {
+      "start": 1027.34,
+      "end": 1028.3,
+      "en": "That's right.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1028.3,
+      "end": 1030.18,
+      "en": "It can be for many things.",
+      "zh": "它可以用于很多东西。"
+    },
+    {
+      "start": 1030.18,
+      "end": 1034.86,
+      "en": "We say fresh bread, fresh fruit, fresh fish.",
+      "zh": "我们说新鲜面包、新鲜水果、新鲜鱼。"
+    },
+    {
+      "start": 1034.86,
+      "end": 1038.66,
+      "en": "So the opposite of fresh is old?",
+      "zh": "所以新鲜的反义词是陈旧？"
+    },
+    {
+      "start": 1038.66,
+      "end": 1043.66,
+      "en": "Well, for food, we often say canned or packaged,",
+      "zh": "嗯，对于食物，我们经常说罐装的或包装的，"
+    },
+    {
+      "start": 1044.54,
+      "end": 1046.78,
+      "en": "or sometimes not fresh.",
+      "zh": "或者有时说不新鲜。"
+    },
+    {
+      "start": 1046.78,
+      "end": 1051.42,
+      "en": "For example, this milk is not fresh means it is old.",
+      "zh": "例如，这牛奶不新鲜意味着它陈旧了。"
+    },
+    {
+      "start": 1051.42,
+      "end": 1052.54,
+      "en": "I understand.",
+      "zh": "我明白了。"
+    },
+    {
+      "start": 1052.54,
+      "end": 1055.02,
+      "en": "I will always try to buy fresh vegetables.",
+      "zh": "我会尽量买新鲜的蔬菜。"
+    },
+    {
+      "start": 1055.02,
+      "end": 1056.34,
+      "en": "They taste better.",
+      "zh": "它们味道更好。"
+    },
+    {
+      "start": 1056.34,
+      "end": 1057.34,
+      "en": "They do.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 1057.34,
+      "end": 1061.1,
+      "en": "Now, let's talk about a word you asked about.",
+      "zh": "现在，我们来谈谈你问过的一个词。"
+    },
+    {
+      "start": 1061.1,
+      "end": 1062.1,
+      "en": "Patty.",
+      "zh": "肉饼。"
+    },
+    {
+      "start": 1062.1,
+      "end": 1063.1,
+      "en": "Patty.",
+      "zh": "肉饼。"
+    },
+    {
+      "start": 1063.1,
+      "end": 1064.1,
+      "en": "This is a funny word.",
+      "zh": "这是个有趣的词。"
+    },
+    {
+      "start": 1064.1,
+      "end": 1068.46,
+      "en": "A patty is the flat, round piece of meat in a burger.",
+      "zh": "肉饼是汉堡里那块扁平圆形的肉。"
+    },
+    {
+      "start": 1068.46,
+      "end": 1071.66,
+      "en": "Yes, but it can be other things too.",
+      "zh": "是的，但它也可以指其他东西。"
+    },
+    {
+      "start": 1071.66,
+      "end": 1076.14,
+      "en": "You can have a fish patty or a vegetable patty.",
+      "zh": "你可以有鱼肉饼或蔬菜饼。"
+    },
+    {
+      "start": 1076.14,
+      "end": 1079.86,
+      "en": "So any flat, round piece of food for cooking can be a patty?",
+      "zh": "所以任何扁平圆形的烹饪食材都可以叫肉饼？"
+    },
+    {
+      "start": 1079.86,
+      "end": 1081.34,
+      "en": "Often, yes.",
+      "zh": "通常是的。"
+    },
+    {
+      "start": 1081.34,
+      "end": 1089.66,
+      "en": "a very specific shape. Okay, so I made a chicken patty for my sandwich.",
+      "zh": "一种非常特定的形状。好的，所以我做了鸡肉饼做三明治。"
+    },
+    {
+      "start": 1089.66,
+      "end": 1095.3,
+      "en": "Perfect sentence. This is fun. What is the next word?",
+      "zh": "完美的句子。这很有趣。下一个词是什么？"
+    },
+    {
+      "start": 1095.3,
+      "end": 1103.1,
+      "en": "The next word is a very important action, to taste. To taste. This means to eat a little",
+      "zh": "下一个词是一个非常重要的动作，品尝。品尝。这意味着吃一点点"
+    },
+    {
+      "start": 1103.1,
+      "end": 1110.06,
+      "en": "bit of the food to see if it is good. Yes, chefs do this all the time. Why do they",
+      "zh": "尝一点食物，看看味道好不好。是的，厨师们经常这样做。他们为什么"
+    },
+    {
+      "start": 1110.06,
+      "end": 1117.58,
+      "en": "taste the food. They taste the food to see if it needs more salt or more pepper or more something.",
+      "zh": "要尝食物呢？他们尝食物是为了看看是否需要加更多的盐、胡椒或其他调料。"
+    },
+    {
+      "start": 1118.14,
+      "end": 1121.74,
+      "en": "Exactly. So, when you are cooking soup, you should...",
+      "zh": "没错。所以，当你煮汤的时候，你应该……"
+    },
+    {
+      "start": 1122.38,
+      "end": 1128.62,
+      "en": "I should taste the soup. Then I will know if it is good or if it tastes like hot water.",
+      "zh": "我应该尝尝汤。这样我就知道它味道好不好，还是说喝起来像热水。"
+    },
+    {
+      "start": 1128.62,
+      "end": 1135.82,
+      "en": "Yes. Now, let's try two new words. We talked about cooking methods. One word is to boil.",
+      "zh": "对。现在，我们来学两个新词。我们刚才谈到了烹饪方法。其中一个词是煮（boil）。"
+    },
+    {
+      "start": 1135.82,
+      "end": 1142.5,
+      "en": "To boil. This is for pasta, right? When water is very, very hot and has many bubbles.",
+      "zh": "煮（boil）。这是用来煮意大利面的，对吧？当水非常非常热，有很多气泡的时候。"
+    },
+    {
+      "start": 1142.5,
+      "end": 1149.94,
+      "en": "That's exactly right. When water is at 100 degrees Celsius, it boils. We boil water for pasta,",
+      "zh": "完全正确。当水温达到100摄氏度时，水就会沸腾。我们用沸水煮意大利面，"
+    },
+    {
+      "start": 1149.94,
+      "end": 1155.7,
+      "en": "and we boil eggs. So I boil water in a pot to make tea.",
+      "zh": "也煮鸡蛋。所以我在锅里烧水来泡茶。"
+    },
+    {
+      "start": 1155.7,
+      "end": 1162.42,
+      "en": "Wonderful. The opposite of boil is a little difficult, but a common word is to fry.",
+      "zh": "太棒了。煮（boil）的反义词有点难，但一个常见的词是煎（fry）。"
+    },
+    {
+      "start": 1162.42,
+      "end": 1171.66,
+      "en": "to fry this is when you cook food and oil in a pan right like eggs yes you fry eggs you",
+      "zh": "煎（fry）就是在平底锅里用油烹饪食物，对吧？比如鸡蛋，是的，你煎鸡蛋，"
+    },
+    {
+      "start": 1171.66,
+      "end": 1180.1,
+      "en": "fry potatoes you fry chicken the oil is very hot so I want to fry an egg for my",
+      "zh": "煎土豆，煎鸡肉。油非常热，所以我想给我"
+    },
+    {
+      "start": 1180.1,
+      "end": 1186.06,
+      "en": "breakfast perfect so let's review all the words together what is the word for a",
+      "zh": "的早餐煎个鸡蛋。完美。那么让我们一起复习一下所有的单词。表示"
+    },
+    {
+      "start": 1186.06,
+      "end": 1191.86,
+      "en": "food instruction list that's a recipe and the things you need for the recipe are",
+      "zh": "食物制作步骤清单的词是什么？那是食谱（recipe），而食谱中需要的东西"
+    },
+    {
+      "start": 1191.86,
+      "end": 1198.1,
+      "en": "called the ingredients and if your vegetables are new from the farm they are they are fresh",
+      "zh": "叫做配料（ingredients）。如果你的蔬菜刚从农场采摘，它们是新鲜的。"
+    },
+    {
+      "start": 1198.9,
+      "end": 1205.83,
+      "en": "what is the flat round piece of meat in a burger called a petty what should you do",
+      "zh": "汉堡包里那种扁平圆形的肉片叫什么？肉饼（patty）。烹饪时你应该做什么"
+    },
+    {
+      "start": 1205.83,
+      "end": 1213.11,
+      "en": "while cooking to check the flavor you should taste it how do you cook pasta you boil it in water",
+      "zh": "来检查味道？你应该尝一尝。你怎么煮意大利面？你把它在水里煮（boil）。"
+    },
+    {
+      "start": 1213.67,
+      "end": 1220.92,
+      "en": "and how do you cook an egg in a pan with oil you fry it jack you remembered all of them",
+      "zh": "那你怎么在平底锅里用油煮鸡蛋？你煎（fry）它。杰克，你都记住了。"
+    },
+    {
+      "start": 1220.92,
+      "end": 1223.24,
+      "en": "I am very impressed.",
+      "zh": "我非常佩服。"
+    },
+    {
+      "start": 1223.24,
+      "end": 1227.48,
+      "en": "Thank you! When you explain it slowly, it is easy to understand.",
+      "zh": "谢谢！当你慢慢解释时，很容易理解。"
+    },
+    {
+      "start": 1227.48,
+      "end": 1230.6,
+      "en": "Now I know seven new cooking words.",
+      "zh": "现在我知道了七个新的烹饪词汇。"
+    },
+    {
+      "start": 1230.6,
+      "end": 1233.72,
+      "en": "This is very good for your next cooking adventure.",
+      "zh": "这对你的下一次烹饪冒险非常有帮助。"
+    },
+    {
+      "start": 1233.72,
+      "end": 1238.36,
+      "en": "Yes. Now I can read a simple recipe, buy fresh ingredients,",
+      "zh": "是的。现在我可以阅读简单的食谱，购买新鲜的配料，"
+    },
+    {
+      "start": 1238.36,
+      "end": 1241.4,
+      "en": "and I know I need to taste the food.",
+      "zh": "而且我知道我需要尝一下食物。"
+    },
+    {
+      "start": 1241.4,
+      "end": 1245.24,
+      "en": "Maybe my next meal will not be interesting.",
+      "zh": "也许我下一顿饭不会那么乏味了。"
+    },
+    {
+      "start": 1245.24,
+      "end": 1248.36,
+      "en": "I am sure it will be delicious.",
+      "zh": "我确信它会很美味。"
+    },
+    {
+      "start": 1248.36,
+      "end": 1253.56,
+      "en": "Well Jack, we talked for a long time about cooking. I had a lot of fun.",
+      "zh": "好吧，杰克，我们聊了很长时间关于烹饪的事。我玩得很开心。"
+    },
+    {
+      "start": 1253.56,
+      "end": 1260.04,
+      "en": "Me too. I learned so much. My brain is full of new ideas and new words.",
+      "zh": "我也是。我学到了很多。我的脑子里装满了新想法和新单词。"
+    },
+    {
+      "start": 1260.04,
+      "end": 1266.92,
+      "en": "I'm so glad. Let's think about what we practiced today. We talked about the food we like to cook.",
+      "zh": "我很高兴。让我们想想今天练习了什么。我们聊了喜欢做的食物。"
+    },
+    {
+      "start": 1266.92,
+      "end": 1274.44,
+      "en": "Yes. Like my famous pasta with jar sauce and your amazing homemade sauce.",
+      "zh": "对。比如我著名的罐装酱意面，还有你惊人的自制酱料。"
+    },
+    {
+      "start": 1274.44,
+      "end": 1278.28,
+      "en": "And we talked about your adventure with vegetable soup.",
+      "zh": "我们还聊了你做蔬菜汤的冒险经历。"
+    },
+    {
+      "start": 1278.28,
+      "end": 1283.0,
+      "en": "Please let's not talk about the soup again. I want to forget that soup.",
+      "zh": "拜托，别再提那汤了。我想忘掉那碗汤。"
+    },
+    {
+      "start": 1283.0,
+      "end": 1288.92,
+      "en": "Okay, okay. We also talked about baking cookies and the importance of a recipe.",
+      "zh": "好吧好吧。我们还聊了烤饼干和食谱的重要性。"
+    },
+    {
+      "start": 1288.92,
+      "end": 1294.84,
+      "en": "A recipe. My map for food. I will never forget that word.",
+      "zh": "食谱。我的食物地图。我永远不会忘记这个词。"
+    },
+    {
+      "start": 1294.84,
+      "end": 1298.76,
+      "en": "We learned about ingredients like flour and eggs for cookies.",
+      "zh": "我们学习了做饼干需要的食材，比如面粉和鸡蛋。"
+    },
+    {
+      "start": 1298.76,
+      "end": 1303.72,
+      "en": "And we learned that I need to measure my ingredients. Not just guess.",
+      "zh": "我们还学到了我需要量取食材。不能只是猜。"
+    },
+    {
+      "start": 1303.72,
+      "end": 1310.68,
+      "en": "that's a very important point. We also discussed kitchen tools like a good knife and a cutting board.",
+      "zh": "这是一个非常重要的点。我们还讨论了厨房工具，比如好刀和砧板。"
+    },
+    {
+      "start": 1311.32,
+      "end": 1315.16,
+      "en": "And my favorite, the toaster. Don't forget the toaster.",
+      "zh": "还有我最喜欢的，烤面包机。别忘了烤面包机。"
+    },
+    {
+      "start": 1315.16,
+      "end": 1318.76,
+      "en": "How could I forget? And we talked about different ways to cook,",
+      "zh": "我怎么会忘记呢？我们还聊了不同的烹饪方法，"
+    },
+    {
+      "start": 1318.76,
+      "end": 1323.16,
+      "en": "like boiling water for pasta and frying an egg in a pan.",
+      "zh": "比如煮水做意面和在平底锅里煎蛋。"
+    },
+    {
+      "start": 1323.16,
+      "end": 1331.24,
+      "en": "So many new things! I feel like a real chef now. Well, almost. A beginner chef.",
+      "zh": "这么多新东西！我现在感觉自己像个真正的厨师了。好吧，差不多。一个新手厨师。"
+    },
+    {
+      "start": 1331.24,
+      "end": 1335.16,
+      "en": "You are a beginner chef who is learning, and that is wonderful.",
+      "zh": "你是一个正在学习的新手厨师，这太棒了。"
+    },
+    {
+      "start": 1335.16,
+      "end": 1339.96,
+      "en": "Thank you, Emma. And thank you to everyone watching for listening to us practice.",
+      "zh": "谢谢你，艾玛。也感谢所有观看并听我们练习的观众。"
+    },
+    {
+      "start": 1339.96,
+      "end": 1344.6,
+      "en": "Yes, thank you all for practicing your English with us. You are doing a great job.",
+      "zh": "是的，感谢大家和我们一起练习英语。你们做得很棒。"
+    },
+    {
+      "start": 1344.6,
+      "end": 1351.48,
+      "en": "And now it is my favorite part of the show. It is time for the question of the day.",
+      "zh": "现在是我节目中最喜欢的部分。是时候提出今日问题了。"
+    },
+    {
+      "start": 1352.04,
+      "end": 1353.16,
+      "en": "Are you excited?",
+      "zh": "你兴奋吗？"
+    },
+    {
+      "start": 1353.16,
+      "end": 1361.0,
+      "en": "I am very excited. Today's question is all about our topic. So viewers, our question of the day is",
+      "zh": "我非常兴奋。今天的问题都与我们的主题有关。所以观众朋友们，我们的今日问题是"
+    },
+    {
+      "start": 1361.24,
+      "end": 1365.24,
+      "en": "What is your favorite simple meal to cook?",
+      "zh": "你最喜欢做的简单饭菜是什么？"
+    },
+    {
+      "start": 1365.24,
+      "end": 1369.24,
+      "en": "That is a perfect question. Please tell us in the comments below.",
+      "zh": "这是个完美的问题。请在下面的评论区告诉我们。"
+    },
+    {
+      "start": 1369.24,
+      "end": 1374.24,
+      "en": "Yes, do you make pasta like me or do you make something else?",
+      "zh": "对，你是像我一样做意面，还是做别的东西？"
+    },
+    {
+      "start": 1374.24,
+      "end": 1378.24,
+      "en": "Maybe you make rice with eggs or a delicious sandwich.",
+      "zh": "也许你会做蛋炒饭或者美味的三明治。"
+    },
+    {
+      "start": 1378.24,
+      "end": 1383.24,
+      "en": "Maybe you are a very good cook and you have a simple recipe to share with Jack.",
+      "zh": "也许你是个很棒的厨师，有个简单的食谱想分享给杰克。"
+    },
+    {
+      "start": 1383.24,
+      "end": 1384.24,
+      "en": "He needs your help.",
+      "zh": "他需要你的帮助。"
+    },
+    {
+      "start": 1384.24,
+      "end": 1388.24,
+      "en": "Yes, I need your help. Please give me some easy ideas.",
+      "zh": "是的，我需要你的帮助。请给我一些简单的点子。"
+    },
+    {
+      "start": 1388.24,
+      "end": 1392.08,
+      "en": "What is a simple delicious meal I can try to make?",
+      "zh": "有什么简单又美味的饭菜，我可以试着做做看？"
+    },
+    {
+      "start": 1392.08,
+      "end": 1394.48,
+      "en": "We love to read your comments.",
+      "zh": "我们很喜欢阅读你们的评论。"
+    },
+    {
+      "start": 1394.48,
+      "end": 1396.16,
+      "en": "We read them all.",
+      "zh": "我们全都看。"
+    },
+    {
+      "start": 1396.16,
+      "end": 1398.6,
+      "en": "It helps us make better videos for you.",
+      "zh": "这能帮助我们为大家制作更好的视频。"
+    },
+    {
+      "start": 1398.6,
+      "end": 1400.72,
+      "en": "And it helps me learn to cook.",
+      "zh": "这也帮助我学习烹饪。"
+    },
+    {
+      "start": 1400.72,
+      "end": 1403.16,
+      "en": "So please write your answer.",
+      "zh": "所以请写下你的答案。"
+    },
+    {
+      "start": 1403.16,
+      "end": 1405.84,
+      "en": "Tell us your favorite simple meal.",
+      "zh": "告诉我们你最喜欢的简单饭菜。"
+    },
+    {
+      "start": 1405.84,
+      "end": 1412.4,
+      "en": "Also, if you are from another country, please tell us a simple meal from your country.",
+      "zh": "另外，如果你来自其他国家，请告诉我们你们国家的一道简单饭菜。"
+    },
+    {
+      "start": 1412.4,
+      "end": 1416.28,
+      "en": "We would love to learn about food from around the world.",
+      "zh": "我们很想了解世界各地的食物。"
+    },
+    {
+      "start": 1416.28,
+      "end": 1422.96,
+      "en": "from around the world. Yes. That sounds delicious. I am hungry now.",
+      "zh": "来自世界各地的食物。是的，听起来很美味。我现在饿了。"
+    },
+    {
+      "start": 1422.96,
+      "end": 1424.92,
+      "en": "Always hungry, Jack.",
+      "zh": "总是饿，杰克。"
+    },
+    {
+      "start": 1424.92,
+      "end": 1431.04,
+      "en": "It's true. So, everyone, please write your answer. We are waiting to read it.",
+      "zh": "确实如此。所以，大家请写下你的答案。我们等着阅读呢。"
+    },
+    {
+      "start": 1431.04,
+      "end": 1437.64,
+      "en": "Before we go, let us remember the most important thing about learning English and learning",
+      "zh": "在结束之前，让我们记住学习英语和"
+    },
+    {
+      "start": 1437.64,
+      "end": 1438.64,
+      "en": "cooking.",
+      "zh": "烹饪最重要的事情。"
+    },
+    {
+      "start": 1438.64,
+      "end": 1439.88,
+      "en": "What is that?",
+      "zh": "那是什么？"
+    },
+    {
+      "start": 1439.88,
+      "end": 1444.68,
+      "en": "It is to have fun and to not be afraid to make mistakes.",
+      "zh": "那就是要玩得开心，不要害怕犯错。"
+    },
+    {
+      "start": 1444.68,
+      "end": 1447.68,
+      "en": "For Jack Soup, it was okay to make a mistake.",
+      "zh": "对于杰克汤来说，犯错是可以的。"
+    },
+    {
+      "start": 1447.68,
+      "end": 1449.76,
+      "en": "Yes, it was okay.",
+      "zh": "是的，犯错是可以的。"
+    },
+    {
+      "start": 1449.76,
+      "end": 1451.32,
+      "en": "I will try again.",
+      "zh": "我会再试一次。"
+    },
+    {
+      "start": 1451.32,
+      "end": 1454.96,
+      "en": "And for English, please don't be afraid to speak.",
+      "zh": "对于英语，请不要害怕开口说。"
+    },
+    {
+      "start": 1454.96,
+      "end": 1457.48,
+      "en": "Just try, like I try to cook.",
+      "zh": "就像我尝试做饭一样，只管去试。"
+    },
+    {
+      "start": 1457.48,
+      "end": 1458.56,
+      "en": "Perfect advice.",
+      "zh": "完美的建议。"
+    },
+    {
+      "start": 1458.56,
+      "end": 1462.2,
+      "en": "So keep practicing, keep learning,",
+      "zh": "所以继续练习，不断学习，"
+    },
+    {
+      "start": 1462.2,
+      "end": 1466.24,
+      "en": "and we will see you next time for another English Talk.",
+      "zh": "下次我们再见，带来另一期英语对话。"
+    },
+    {
+      "start": 1466.24,
+      "end": 1469.12,
+      "en": "Thank you for watching Daily English Talk.",
+      "zh": "感谢观看每日英语对话。"
+    },
+    {
+      "start": 1469.12,
+      "end": 1471.44,
+      "en": "You are the best students.",
+      "zh": "你们是最棒的学生。"
+    },
+    {
+      "start": 1471.44,
+      "end": 1472.76,
+      "en": "Goodbye, everyone.",
+      "zh": "再见，大家。"
+    },
+    {
+      "start": 1472.76,
+      "end": 1473.6,
+      "en": "Bye.",
+      "zh": "拜拜。"
+    },
+    {
+      "start": 1473.6,
+      "end": 1474.64,
+      "en": "Happy cooking.",
+      "zh": "做饭愉快。"
+    },
+    {
+      "start": 1474.64,
+      "end": 1475.84,
+      "en": "and happy speaking.",
+      "zh": "开口说英语也愉快。"
+    }
+  ],
+  "expressions": [
+    {
+      "sentence": 13,
+      "en": "What did you do this weekend?",
+      "zh": "你这周末做了什么？",
+      "usage": "询问对方过去的周末活动",
+      "id": 1
+    },
+    {
+      "sentence": 17,
+      "en": "Oh, that sounds wonderful.",
+      "zh": "听起来太棒了。",
+      "usage": "对别人的计划或经历表示赞赏和兴趣",
+      "id": 2
+    },
+    {
+      "sentence": 44,
+      "en": "I should try to make fresh sauce, but I am a little lazy.",
+      "zh": "我想试试做新鲜的酱汁，但我有点懒。",
+      "usage": "表达想做某事但受限于个人习惯或性格",
+      "id": 3
+    },
+    {
+      "sentence": 67,
+      "en": "Interesting is a polite word for not very good.",
+      "zh": "\"有趣\"是\"不太好\"的委婉说法。",
+      "usage": "解释英语中委婉语的真实含义",
+      "id": 4
+    },
+    {
+      "sentence": 102,
+      "en": "Cooking is more flexible, but baking is like science.",
+      "zh": "做饭更灵活，但烘焙就像科学。",
+      "usage": "对比两种活动的特点",
+      "id": 5
+    },
+    {
+      "sentence": 119,
+      "en": "A good idea is to taste your food while you cook.",
+      "zh": "一个好建议是做饭时尝尝味道。",
+      "usage": "给出实用的烹饪建议",
+      "id": 6
+    },
+    {
+      "sentence": 132,
+      "en": "That is a good idea, teamwork.",
+      "zh": "这是个好主意，团队合作。",
+      "usage": "肯定对方的提议并点出核心优势",
+      "id": 7
+    },
+    {
+      "sentence": 171,
+      "en": "They are crispy on the outside and soft on the inside.",
+      "zh": "它们外面酥脆，里面软糯。",
+      "usage": "描述食物口感的经典句型",
+      "id": 8
+    },
+    {
+      "sentence": 175,
+      "en": "You make it sound so easy.",
+      "zh": "你说得好像很容易一样。",
+      "usage": "略带惊讶或自嘲地回应别人的轻松描述",
+      "id": 9
+    },
+    {
+      "sentence": 208,
+      "en": "One step at a time.",
+      "zh": "一步一个脚印。",
+      "usage": "鼓励循序渐进，不要急于求成",
+      "id": 10
+    },
+    {
+      "sentence": 214,
+      "en": "It just takes practice.",
+      "zh": "这只需要练习。",
+      "usage": "强调技能掌握的关键在于反复练习",
+      "id": 11
+    },
+    {
+      "sentence": 244,
+      "en": "The secret is low heat and to stop cooking just before they look done.",
+      "zh": "秘诀是低温，并且在食物看起来刚熟时就停止烹饪。",
+      "usage": "分享烹饪技巧或解决问题的关键",
+      "id": 12
+    },
+    {
+      "sentence": 253,
+      "en": "My head is full of new rules.",
+      "zh": "我的脑袋里装满了新规则。",
+      "usage": "幽默地表达信息量太大或记不住",
+      "id": 13
+    },
+    {
+      "sentence": 263,
+      "en": "The chefs make it look so easy.",
+      "zh": "厨师们让这一切看起来如此简单。",
+      "usage": "感叹专业人士技艺高超，举重若轻",
+      "id": 14
+    },
+    {
+      "sentence": 267,
+      "en": "Chopping slowly and safely is more important.",
+      "zh": "慢慢切且安全比切得快更重要。",
+      "usage": "强调安全或质量优于速度",
+      "id": 15
+    },
+    {
+      "sentence": 279,
+      "en": "Hmm, cheese makes everything better.",
+      "zh": "嗯，奶酪能让一切变得更美味。",
+      "usage": "幽默地表达对某种食材的喜爱",
+      "id": 16
+    },
+    {
+      "sentence": 307,
+      "en": "Cold rice. I did not know that. I used hot rice. No wonder it was a disaster.",
+      "zh": "冷米饭。我以前不知道，我用的是热米饭。难怪那是一场灾难。",
+      "usage": "恍然大悟，解释之前失败的原因",
+      "id": 17
+    },
+    {
+      "sentence": 308,
+      "en": "It was not a disaster. It was a learning experience.",
+      "zh": "那不算灾难，那是一次学习经历。",
+      "usage": "安慰他人，将失败转化为正面经验",
+      "id": 18
+    },
+    {
+      "sentence": 310,
+      "en": "Cooking is about trying. It is okay to make mistakes.",
+      "zh": "烹饪就是不断尝试。犯错没关系。",
+      "usage": "鼓励尝试，减轻对犯错的恐惧",
+      "id": 19
+    },
+    {
+      "sentence": 335,
+      "en": "I know the words, but I need to practice the cooking.",
+      "zh": "我知道这些单词，但我需要练习烹饪。",
+      "usage": "区分理论知识与实际操作的需求",
+      "id": 20
+    }
+  ]
+}

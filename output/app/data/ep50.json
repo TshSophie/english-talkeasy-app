@@ -1,0 +1,5554 @@
+{
+  "episode": 50,
+  "title": "How To Use Have In English",
+  "audio": "audio/ep50.m4a",
+  "sentences": [
+    {
+      "start": 0.56,
+      "end": 3.76,
+      "en": "Hello, and welcome back to Daily English Talk.",
+      "zh": "大家好，欢迎回到《每日英语对话》。"
+    },
+    {
+      "start": 3.76,
+      "end": 8.6,
+      "en": "Hi, everyone. We are so happy you are here with us today.",
+      "zh": "大家好，很高兴今天你们能和我们在一起。"
+    },
+    {
+      "start": 8.6,
+      "end": 13.86,
+      "en": "I'm Emma, and this is Jack.",
+      "zh": "我是艾玛，这是杰克。"
+    },
+    {
+      "start": 13.86,
+      "end": 18.16,
+      "en": "We make videos to help you speak English every day.",
+      "zh": "我们制作视频，帮助大家每天练习英语口语。"
+    },
+    {
+      "start": 18.16,
+      "end": 21.66,
+      "en": "Yes, please like this video and subscribe to our channel.",
+      "zh": "是的，请给这个视频点赞并订阅我们的频道。"
+    },
+    {
+      "start": 21.66,
+      "end": 23.36,
+      "en": "It helps us so much.",
+      "zh": "这对我们帮助很大。"
+    },
+    {
+      "start": 23.36,
+      "end": 27.66,
+      "en": "Today, we are talking about how to use the verb have.",
+      "zh": "今天，我们要讲的是如何使用动词 have。"
+    },
+    {
+      "start": 27.66,
+      "end": 32.66,
+      "en": "We will practice listening, learn useful phrases, and have a fun conversation.",
+      "zh": "我们将练习听力，学习实用短语，并进行一段有趣的对话。"
+    },
+    {
+      "start": 32.66,
+      "end": 33.66,
+      "en": "Are you ready?",
+      "zh": "准备好了吗？"
+    },
+    {
+      "start": 33.66,
+      "end": 35.66,
+      "en": "Let's begin.",
+      "zh": "我们开始吧。"
+    },
+    {
+      "start": 35.66,
+      "end": 39.66,
+      "en": "So, Jack, what do you have in your bag today?",
+      "zh": "那么，杰克，你今天包里带了什么？"
+    },
+    {
+      "start": 39.66,
+      "end": 46.66,
+      "en": "Let me see. I have my phone, my keys, and a notebook.",
+      "zh": "让我看看。我带了手机、钥匙和一个笔记本。"
+    },
+    {
+      "start": 46.66,
+      "end": 49.66,
+      "en": "Nice. I have my water bottle and my glasses.",
+      "zh": "不错。我带了水瓶和眼镜。"
+    },
+    {
+      "start": 49.66,
+      "end": 51.66,
+      "en": "Do you have any plans for lunch?",
+      "zh": "你午饭有什么计划吗？"
+    },
+    {
+      "start": 51.66,
+      "end": 56.66,
+      "en": "Yes, I do. I am having lunch with my sister later.",
+      "zh": "有的。我待会儿要和姐姐一起吃午饭。"
+    },
+    {
+      "start": 56.66,
+      "end": 58.66,
+      "en": "Oh, that sounds nice.",
+      "zh": "哦，听起来不错。"
+    },
+    {
+      "start": 58.66,
+      "end": 63.66,
+      "en": "So, we both have things, and you are having plans.",
+      "zh": "所以，我们都有东西，而你还有计划。"
+    },
+    {
+      "start": 63.66,
+      "end": 64.66,
+      "en": "Hmm.",
+      "zh": "嗯。"
+    },
+    {
+      "start": 64.66,
+      "end": 65.66,
+      "en": "Yes.",
+      "zh": "对。"
+    },
+    {
+      "start": 65.66,
+      "end": 70.46,
+      "en": "You see, we are already using have in different ways.",
+      "zh": "你看，我们已经在使用 have 的不同方式了。"
+    },
+    {
+      "start": 70.46,
+      "end": 71.9,
+      "en": "That's what we will learn today.",
+      "zh": "这就是我们今天要学的内容。"
+    },
+    {
+      "start": 71.9,
+      "end": 72.9,
+      "en": "Okay.",
+      "zh": "好的。"
+    },
+    {
+      "start": 72.9,
+      "end": 73.9,
+      "en": "I'm excited.",
+      "zh": "我很期待。"
+    },
+    {
+      "start": 73.9,
+      "end": 78.98,
+      "en": "So, today we will learn about have in present, past, and future.",
+      "zh": "那么，今天我们将学习 have 在现在时、过去时和将来时的用法。"
+    },
+    {
+      "start": 78.98,
+      "end": 79.98,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 79.98,
+      "end": 84.7,
+      "en": "We'll look at simple sentences, continuous, and perfect forms.",
+      "zh": "我们将看简单句、进行时和完成时。"
+    },
+    {
+      "start": 84.7,
+      "end": 86.38,
+      "en": "It will be very practical.",
+      "zh": "这将非常实用。"
+    },
+    {
+      "start": 86.38,
+      "end": 87.38,
+      "en": "Good.",
+      "zh": "好。"
+    },
+    {
+      "start": 87.38,
+      "end": 93.38,
+      "en": "Because I want to have, no, to be having, hmm, I want to speak better.",
+      "zh": "因为我想有，不，是想正在有，嗯，我想说得更好。"
+    },
+    {
+      "start": 93.38,
+      "end": 94.38,
+      "en": "We'll get there.",
+      "zh": "我们会做到的。"
+    },
+    {
+      "start": 94.38,
+      "end": 95.38,
+      "en": "Don't worry.",
+      "zh": "别担心。"
+    },
+    {
+      "start": 95.38,
+      "end": 96.38,
+      "en": "Okay, Jack.",
+      "zh": "好的，杰克。"
+    },
+    {
+      "start": 96.38,
+      "end": 97.38,
+      "en": "Let's start our lesson.",
+      "zh": "让我们开始上课。"
+    },
+    {
+      "start": 97.38,
+      "end": 102.1,
+      "en": "Today's word is one of the most important in English, have.",
+      "zh": "今天的单词是英语中最重要的单词之一：have。"
+    },
+    {
+      "start": 102.1,
+      "end": 105.5,
+      "en": "We use it all the time for so many things.",
+      "zh": "我们随时随地用它来做很多事情。"
+    },
+    {
+      "start": 105.5,
+      "end": 110.66,
+      "en": "I know I have a phone, but sometimes I hear I'm having lunch.",
+      "zh": "我知道我有一部手机，但有时我听到我说正在吃午饭。"
+    },
+    {
+      "start": 110.66,
+      "end": 111.94,
+      "en": "It's confusing.",
+      "zh": "这让人困惑。"
+    },
+    {
+      "start": 111.94,
+      "end": 112.94,
+      "en": "It is.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 112.94,
+      "end": 114.44,
+      "en": "But we'll make it clear.",
+      "zh": "但我们会把它讲清楚。"
+    },
+    {
+      "start": 114.44,
+      "end": 120.64,
+      "en": "Think of have in three big families, present, past, and future.",
+      "zh": "把have想成三大类：现在时、过去时和将来时。"
+    },
+    {
+      "start": 120.64,
+      "end": 122.84,
+      "en": "Each family has different members.",
+      "zh": "每个大类都有不同的成员。"
+    },
+    {
+      "start": 122.84,
+      "end": 125.32,
+      "en": "Okay, present family first.",
+      "zh": "好的，先看现在时这一类。"
+    },
+    {
+      "start": 125.32,
+      "end": 130.96,
+      "en": "Yes, the simplest member is present simple, have, has.",
+      "zh": "是的，最简单的成员是现在一般时：have, has。"
+    },
+    {
+      "start": 130.96,
+      "end": 135.28,
+      "en": "We use it for things we own or things that are generally true.",
+      "zh": "我们用它来表示我们拥有的东西或通常真实的情况。"
+    },
+    {
+      "start": 135.28,
+      "end": 137.32,
+      "en": "I have brown hair.",
+      "zh": "我有棕色的头发。"
+    },
+    {
+      "start": 137.32,
+      "end": 139.04,
+      "en": "You have a nice smile.",
+      "zh": "你有一个迷人的微笑。"
+    },
+    {
+      "start": 139.04,
+      "end": 140.92,
+      "en": "He has a sister.",
+      "zh": "他有一个姐姐。"
+    },
+    {
+      "start": 140.92,
+      "end": 144.8,
+      "en": "So I have a job, she has a car.",
+      "zh": "所以我有一份工作，她有一辆车。"
+    },
+    {
+      "start": 144.8,
+      "end": 145.8,
+      "en": "Perfect!",
+      "zh": "完美！"
+    },
+    {
+      "start": 145.8,
+      "end": 149.08,
+      "en": "Now, the next member is present continuous.",
+      "zh": "现在，下一个成员是现在进行时。"
+    },
+    {
+      "start": 149.08,
+      "end": 153.04,
+      "en": "Am, is, are, having.",
+      "zh": "am, is, are, having。"
+    },
+    {
+      "start": 153.04,
+      "end": 158.4,
+      "en": "We use this for actions happening right now, or for plans in the near future.",
+      "zh": "我们用它来表示此刻正在发生的动作，或近期计划中的事情。"
+    },
+    {
+      "start": 158.4,
+      "end": 161.56,
+      "en": "Like now, we are having a lesson.",
+      "zh": "比如现在，我们正在上课。"
+    },
+    {
+      "start": 161.56,
+      "end": 162.88,
+      "en": "Exactly!",
+      "zh": "没错！"
+    },
+    {
+      "start": 162.88,
+      "end": 166.08,
+      "en": "Or I am having dinner with my family tonight.",
+      "zh": "或者我今晚正和家人一起吃晚饭。"
+    },
+    {
+      "start": 166.08,
+      "end": 167.24,
+      "en": "It's a plan.",
+      "zh": "这是一个计划。"
+    },
+    {
+      "start": 167.24,
+      "end": 171.96,
+      "en": "But a little warning, we don't usually use having for possessions.",
+      "zh": "不过要稍微提醒一下，我们通常不用 having 来表示拥有。"
+    },
+    {
+      "start": 171.96,
+      "end": 175.24,
+      "en": "We don't say, I am having a car.",
+      "zh": "我们不会说 I am having a car。"
+    },
+    {
+      "start": 175.24,
+      "end": 176.24,
+      "en": "Good to know.",
+      "zh": "知道了。"
+    },
+    {
+      "start": 176.24,
+      "end": 180.68,
+      "en": "So, have for things I own, having for actions I do.",
+      "zh": "所以，表示拥有的东西用 have，表示正在做的动作用 having。"
+    },
+    {
+      "start": 180.68,
+      "end": 181.68,
+      "en": "You got it.",
+      "zh": "你明白了。"
+    },
+    {
+      "start": 181.68,
+      "end": 185.72,
+      "en": "Now, the third present member is tricky but useful.",
+      "zh": "现在，第三个现在时成员有点棘手，但很实用。"
+    },
+    {
+      "start": 185.72,
+      "end": 189.56,
+      "en": "Present perfect, have, has, had.",
+      "zh": "现在完成时，have, has, had。"
+    },
+    {
+      "start": 189.56,
+      "end": 192.8,
+      "en": "We use this to connect the past to now.",
+      "zh": "我们用它来连接过去和现在。"
+    },
+    {
+      "start": 192.8,
+      "end": 196.36,
+      "en": "Maybe the action started in the past and is still true.",
+      "zh": "也许动作从过去开始，到现在仍然成立。"
+    },
+    {
+      "start": 196.36,
+      "end": 199.48,
+      "en": "I have had this watch since 2020.",
+      "zh": "我从 2020 年起就戴着这块表。"
+    },
+    {
+      "start": 199.48,
+      "end": 203.32,
+      "en": "It's true in the past, and I still have it now.",
+      "zh": "这在过去是事实，现在我也依然戴着它。"
+    },
+    {
+      "start": 203.32,
+      "end": 204.48,
+      "en": "Brilliant example.",
+      "zh": "很好的例子。"
+    },
+    {
+      "start": 204.48,
+      "end": 206.8,
+      "en": "Or for experiences in our life.",
+      "zh": "或者用于表达我们生活中的经历。"
+    },
+    {
+      "start": 206.8,
+      "end": 209.76,
+      "en": "She has had three cups of coffee today.",
+      "zh": "她今天已经喝了三杯咖啡。"
+    },
+    {
+      "start": 209.76,
+      "end": 213.16,
+      "en": "Today isn't finished, so we use present perfect.",
+      "zh": "今天还没结束，所以我们用现在完成时。"
+    },
+    {
+      "start": 213.16,
+      "end": 215.56,
+      "en": "And the last present member?",
+      "zh": "那最后一个现在时成员呢？"
+    },
+    {
+      "start": 215.56,
+      "end": 217.96,
+      "en": "Present perfect continuous.",
+      "zh": "现在完成进行时。"
+    },
+    {
+      "start": 217.96,
+      "end": 221.0,
+      "en": "Have has been having.",
+      "zh": "have has been having。"
+    },
+    {
+      "start": 221.0,
+      "end": 226.44,
+      "en": "We use this for actions that started in the past, continue now, and we want to start",
+      "zh": "我们用它来表示从过去开始、持续到现在，并且我们想强调的动作"
+    },
+    {
+      "start": 226.44,
+      "end": 228.98,
+      "en": "stress the duration.",
+      "zh": "强调持续时间。"
+    },
+    {
+      "start": 228.98,
+      "end": 230.82,
+      "en": "Can you give an example?",
+      "zh": "能举个例子吗？"
+    },
+    {
+      "start": 230.82,
+      "end": 232.02,
+      "en": "Of course.",
+      "zh": "当然可以。"
+    },
+    {
+      "start": 232.02,
+      "end": 235.18,
+      "en": "I have been having headaches all week.",
+      "zh": "我整个星期一直头痛。"
+    },
+    {
+      "start": 235.18,
+      "end": 241.78,
+      "en": "It's started in the past, continues now, and all week shows the duration.",
+      "zh": "它过去开始，现在还在持续，而“整个星期”表明了持续时间。"
+    },
+    {
+      "start": 241.78,
+      "end": 246.58,
+      "en": "Hmm, so it's like present perfect, but you feel the action is long?",
+      "zh": "嗯，所以它就像现在完成时，但你觉得动作持续了很久？"
+    },
+    {
+      "start": 246.58,
+      "end": 248.1,
+      "en": "Yes, often.",
+      "zh": "是的，经常是这样。"
+    },
+    {
+      "start": 248.1,
+      "end": 250.86,
+      "en": "Okay, ready for the past family?",
+      "zh": "好的，准备好进入过去时家族了吗？"
+    },
+    {
+      "start": 250.86,
+      "end": 252.5,
+      "en": "I think so.",
+      "zh": "我想我准备好了。"
+    },
+    {
+      "start": 252.5,
+      "end": 254.14,
+      "en": "My brain is having...",
+      "zh": "我的脑子正在……"
+    },
+    {
+      "start": 254.14,
+      "end": 257.14,
+      "en": "My brain is full, but I'm ready.",
+      "zh": "我的脑子快满了，但我准备好了。"
+    },
+    {
+      "start": 257.14,
+      "end": 258.82,
+      "en": "Good try.",
+      "zh": "不错的尝试。"
+    },
+    {
+      "start": 258.82,
+      "end": 259.82,
+      "en": "Past family.",
+      "zh": "过去时家族。"
+    },
+    {
+      "start": 259.82,
+      "end": 266.34,
+      "en": "The simple one, past simple, had, for actions finished in the past.",
+      "zh": "简单的那个，一般过去时，用had，表示过去已经完成的动作。"
+    },
+    {
+      "start": 266.34,
+      "end": 269.22,
+      "en": "Yesterday, I had a great idea.",
+      "zh": "昨天，我有个好主意。"
+    },
+    {
+      "start": 269.22,
+      "end": 271.42,
+      "en": "We had a test last Monday.",
+      "zh": "上周一我们进行了考试。"
+    },
+    {
+      "start": 271.42,
+      "end": 272.42,
+      "en": "Simple.",
+      "zh": "很简单。"
+    },
+    {
+      "start": 272.42,
+      "end": 273.74,
+      "en": "I like simple.",
+      "zh": "我喜欢简单。"
+    },
+    {
+      "start": 273.74,
+      "end": 274.74,
+      "en": "Me too.",
+      "zh": "我也是。"
+    },
+    {
+      "start": 274.74,
+      "end": 280.24,
+      "en": "Next, past continuous, was, were, having.",
+      "zh": "接下来，过去进行时，用was、were、having。"
+    },
+    {
+      "start": 280.24,
+      "end": 285.64,
+      "en": "This is for an action that was in progress at a specific time in the past.",
+      "zh": "这用于表示在过去某个特定时间正在进行的动作。"
+    },
+    {
+      "start": 285.64,
+      "end": 288.92,
+      "en": "At 8pm last night, I was having a bath.",
+      "zh": "昨晚八点，我正在洗澡。"
+    },
+    {
+      "start": 288.92,
+      "end": 295.24,
+      "en": "Yes, or to set a scene, it was raining and we were having a cozy time at home.",
+      "zh": "对，或者用来设定场景，比如当时正在下雨，我们在家享受温馨时光。"
+    },
+    {
+      "start": 295.24,
+      "end": 296.24,
+      "en": "I see.",
+      "zh": "我明白了。"
+    },
+    {
+      "start": 296.24,
+      "end": 300.6,
+      "en": "Now the funny one, past perfect, had had.",
+      "zh": "现在来一个有趣的，过去完成时，had had。"
+    },
+    {
+      "start": 300.6,
+      "end": 303.72,
+      "en": "It is funny to say, but it's very logical.",
+      "zh": "这么说有点好笑，但很有道理。"
+    },
+    {
+      "start": 303.72,
+      "end": 310.2,
+      "en": "We use it when we talk about two past actions, the one that happened first uses had had.",
+      "zh": "当我们谈论两个过去的动作时，先发生的那个用 had had。"
+    },
+    {
+      "start": 310.2,
+      "end": 312.2,
+      "en": "Can we make a story?",
+      "zh": "我们来编个故事吧？"
+    },
+    {
+      "start": 312.2,
+      "end": 314.2,
+      "en": "Let's try.",
+      "zh": "试试看。"
+    },
+    {
+      "start": 314.2,
+      "end": 316.2,
+      "en": "Last Sunday, I went to a café.",
+      "zh": "上周日，我去了一家咖啡馆。"
+    },
+    {
+      "start": 316.2,
+      "end": 320.2,
+      "en": "But I had had breakfast at home before that.",
+      "zh": "但在那之前，我在家已经吃过早餐了。"
+    },
+    {
+      "start": 320.2,
+      "end": 324.2,
+      "en": "So first, breakfast at home, had had.",
+      "zh": "所以，首先是家里的早餐，用 had had。"
+    },
+    {
+      "start": 324.2,
+      "end": 326.2,
+      "en": "Second, went to the café.",
+      "zh": "然后是去咖啡馆。"
+    },
+    {
+      "start": 326.2,
+      "end": 327.2,
+      "en": "Past simple.",
+      "zh": "一般过去时。"
+    },
+    {
+      "start": 327.2,
+      "end": 331.2,
+      "en": "Oh, so had had is the first past.",
+      "zh": "哦，所以 had had 是第一个过去时。"
+    },
+    {
+      "start": 331.2,
+      "end": 335.2,
+      "en": "I was not hungry at the café because I had had breakfast.",
+      "zh": "我在咖啡馆不饿，因为我吃过早餐了。"
+    },
+    {
+      "start": 335.2,
+      "end": 337.2,
+      "en": "Perfect! You understand.",
+      "zh": "太棒了！你懂了。"
+    },
+    {
+      "start": 337.2,
+      "end": 344.5,
+      "en": "And the last past member, past perfect continuous, had been having.",
+      "zh": "还有最后一个过去时态，过去完成进行时，had been having。"
+    },
+    {
+      "start": 344.5,
+      "end": 350.9,
+      "en": "Again, for the first of two past actions, and we want to stress it was long or continuous.",
+      "zh": "同样用于两个过去动作中先发生的那个，并且想强调它持续时间长或正在进行。"
+    },
+    {
+      "start": 350.9,
+      "end": 352.7,
+      "en": "Example, please.",
+      "zh": "请举个例子。"
+    },
+    {
+      "start": 352.7,
+      "end": 358.0,
+      "en": "The car broke down because it had been having problems for months.",
+      "zh": "车抛锚了，因为它几个月来一直有问题。"
+    },
+    {
+      "start": 358.0,
+      "end": 364.5,
+      "en": "The long problems, had been having, happened before it broke down, past simple.",
+      "zh": "持续的问题 had been having 发生在抛锚之前，即一般过去时。"
+    },
+    {
+      "start": 364.5,
+      "end": 366.7,
+      "en": "This is a lot, Emma.",
+      "zh": "内容真不少啊，艾玛。"
+    },
+    {
+      "start": 366.7,
+      "end": 372.2,
+      "en": "My mind had had... no. My mind has had a big workout.",
+      "zh": "我的脑子 had had……不对，我的脑子可真是大锻炼了一番。"
+    },
+    {
+      "start": 372.2,
+      "end": 375.7,
+      "en": "Let's take a breath. Want some water?",
+      "zh": "我们喘口气吧。想喝点水吗？"
+    },
+    {
+      "start": 375.7,
+      "end": 379.2,
+      "en": "Yes, please. I think I will have some water.",
+      "zh": "想，谢谢。我想我会喝点水。"
+    },
+    {
+      "start": 379.2,
+      "end": 383.23,
+      "en": "Feeling better? Ready for the future family?",
+      "zh": "感觉好点了吗？准备好进入将来时家族了吗？"
+    },
+    {
+      "start": 383.23,
+      "end": 386.73,
+      "en": "Yes. Future sounds more positive.",
+      "zh": "准备好了。将来时听起来更积极。"
+    },
+    {
+      "start": 386.73,
+      "end": 393.23,
+      "en": "Good. The most common future is future simple. We'll have.",
+      "zh": "好。最常用的将来时是一般将来时，我们会用'll have。"
+    },
+    {
+      "start": 393.23,
+      "end": 397.23,
+      "en": "We use it for predictions or future facts.",
+      "zh": "我们用它来预测或陈述将来事实。"
+    },
+    {
+      "start": 397.23,
+      "end": 401.23,
+      "en": "I think you will have no problem with this lesson.",
+      "zh": "我觉得你学这一课没问题。"
+    },
+    {
+      "start": 401.23,
+      "end": 404.23,
+      "en": "Tomorrow, I will have a meeting at 10.",
+      "zh": "明天十点我要开会。"
+    },
+    {
+      "start": 404.23,
+      "end": 412.23,
+      "en": "Exactly. Now, for plans and intentions, we often use future with going to.",
+      "zh": "没错。对于计划和打算，我们常用“be going to”来表示将来。"
+    },
+    {
+      "start": 412.23,
+      "end": 415.23,
+      "en": "Am is our going to have.",
+      "zh": "“Am is our going to have”是错误说法。"
+    },
+    {
+      "start": 415.23,
+      "end": 418.23,
+      "en": "We are going to have a holiday in July.",
+      "zh": "我们七月要去度假。"
+    },
+    {
+      "start": 418.23,
+      "end": 424.23,
+      "en": "So, will have and going to have are very similar for future?",
+      "zh": "所以，“will have”和“going to have”在表示将来时很相似吗？"
+    },
+    {
+      "start": 424.23,
+      "end": 429.23,
+      "en": "Often, yes, but going to shows more of a plan.",
+      "zh": "经常是这样，但“going to”更强调计划。"
+    },
+    {
+      "start": 429.23,
+      "end": 433.23,
+      "en": "Now, future continuous will be having.",
+      "zh": "现在看将来进行时：“will be having”。"
+    },
+    {
+      "start": 433.23,
+      "end": 439.23,
+      "en": "This describes an action that will be in progress at a specific future time.",
+      "zh": "这描述的是在将来某个特定时间正在进行的动作。"
+    },
+    {
+      "start": 439.23,
+      "end": 443.23,
+      "en": "This time tomorrow, I will be having a driving lesson.",
+      "zh": "明天这个时候，我正在上驾驶课。"
+    },
+    {
+      "start": 443.23,
+      "end": 444.23,
+      "en": "Listen.",
+      "zh": "听。"
+    },
+    {
+      "start": 444.23,
+      "end": 445.23,
+      "en": "Perfect.",
+      "zh": "完美。"
+    },
+    {
+      "start": 445.23,
+      "end": 449.27,
+      "en": "It makes a picture in our mind of you in the car learning.",
+      "zh": "这让我们脑海中浮现出你在车里学习的画面。"
+    },
+    {
+      "start": 449.27,
+      "end": 453.75,
+      "en": "Now, future perfect will have had.",
+      "zh": "现在看将来完成时：“will have had”。"
+    },
+    {
+      "start": 453.75,
+      "end": 458.59,
+      "en": "This is for an action that will be finished before another future time.",
+      "zh": "这用于表示在将来另一个时间点之前已经完成的动作。"
+    },
+    {
+      "start": 458.59,
+      "end": 460.71,
+      "en": "This sounds difficult.",
+      "zh": "这听起来很难。"
+    },
+    {
+      "start": 460.71,
+      "end": 462.35,
+      "en": "Let's use an example.",
+      "zh": "我们举个例子吧。"
+    },
+    {
+      "start": 462.35,
+      "end": 467.19,
+      "en": "By the time you arrive at 8 p.m., I will have had dinner.",
+      "zh": "到你晚上八点到达时，我已经吃过晚饭了。"
+    },
+    {
+      "start": 467.19,
+      "end": 471.43,
+      "en": "So dinner will be finished before 8 p.m.",
+      "zh": "所以晚饭在晚上八点前就吃完了。"
+    },
+    {
+      "start": 471.43,
+      "end": 475.83,
+      "en": "Oh, so it's like past perfect, but for the future?",
+      "zh": "哦，所以它就像过去完成时，但是用于将来？"
+    },
+    {
+      "start": 475.83,
+      "end": 478.63,
+      "en": "Yes! You are so smart!",
+      "zh": "对！你真聪明！"
+    },
+    {
+      "start": 478.63,
+      "end": 484.83,
+      "en": "Finally, future perfect continuous will have been having.",
+      "zh": "最后看将来完成进行时：“will have been having”。"
+    },
+    {
+      "start": 484.83,
+      "end": 489.73,
+      "en": "This stresses the duration of an action that will be finished before a future point.",
+      "zh": "这强调一个动作在将来某个时间点之前持续的时长。"
+    },
+    {
+      "start": 489.73,
+      "end": 492.03,
+      "en": "Can we use our cafe story?",
+      "zh": "我们可以用咖啡馆的故事来举例吗？"
+    },
+    {
+      "start": 492.03,
+      "end": 493.33,
+      "en": "Let's try.",
+      "zh": "我们试试看。"
+    },
+    {
+      "start": 493.33,
+      "end": 500.03,
+      "en": "Next month, I will have been having coffee at that same cafe for five years.",
+      "zh": "到下个月，我在那家咖啡馆喝咖啡就满五年了。"
+    },
+    {
+      "start": 500.03,
+      "end": 506.53,
+      "en": "The action, having coffee there, starts in the past, continues now, and will continue",
+      "zh": "这个动作——在那里喝咖啡——从过去开始，持续到现在，并且将继续"
+    },
+    {
+      "start": 506.53,
+      "end": 510.87,
+      "en": "until next month, then it will be five years total.",
+      "zh": "到下个月，总共就是五年了。"
+    },
+    {
+      "start": 510.87,
+      "end": 514.41,
+      "en": "Wow, that sentence tells a whole story.",
+      "zh": "哇，这句话讲了一个完整的故事。"
+    },
+    {
+      "start": 514.41,
+      "end": 516.81,
+      "en": "It does, and we use it.",
+      "zh": "确实如此，而且我们确实用它。"
+    },
+    {
+      "start": 516.81,
+      "end": 519.25,
+      "en": "Not every day, but we use it.",
+      "zh": "不是每天都用，但我们确实用它。"
+    },
+    {
+      "start": 519.25,
+      "end": 522.73,
+      "en": "So that's the whole family of have.",
+      "zh": "所以，这就是 have 的整个家族。"
+    },
+    {
+      "start": 522.73,
+      "end": 524.85,
+      "en": "Let me try to say them all.",
+      "zh": "让我试着把它们都说出来。"
+    },
+    {
+      "start": 524.85,
+      "end": 531.85,
+      "en": "Present, have, having, have had, have been having.",
+      "zh": "现在时：have, having, have had, have been having。"
+    },
+    {
+      "start": 531.85,
+      "end": 532.85,
+      "en": "Good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 532.85,
+      "end": 539.45,
+      "en": "Past, had, was having, had had, had been having.",
+      "zh": "过去时：had, was having, had had, had been having。"
+    },
+    {
+      "start": 539.45,
+      "end": 540.45,
+      "en": "Excellent.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 540.45,
+      "end": 549.65,
+      "en": "Future, will have, going to have, will be having, will have had, will have been having.",
+      "zh": "将来时：will have, going to have, will be having, will have had, will have been having。"
+    },
+    {
+      "start": 549.65,
+      "end": 552.13,
+      "en": "Jack, that was perfect.",
+      "zh": "杰克，你做得完美极了。"
+    },
+    {
+      "start": 552.13,
+      "end": 555.41,
+      "en": "You have had a very successful lesson.",
+      "zh": "你这堂课非常成功。"
+    },
+    {
+      "start": 555.41,
+      "end": 556.41,
+      "en": "Thank you.",
+      "zh": "谢谢。"
+    },
+    {
+      "start": 556.41,
+      "end": 558.97,
+      "en": "I think I will be having more confidence now.",
+      "zh": "我想我现在会更有信心了。"
+    },
+    {
+      "start": 558.97,
+      "end": 563.61,
+      "en": "I know you will, and I am having a great time teaching you.",
+      "zh": "我知道你会的，而且我教你教得很开心。"
+    },
+    {
+      "start": 563.61,
+      "end": 566.05,
+      "en": "And I have had a great time learning.",
+      "zh": "我学习得也很开心。"
+    },
+    {
+      "start": 566.05,
+      "end": 569.21,
+      "en": "You know, Emma, I think I have a problem.",
+      "zh": "你知道吗，艾玛，我想我有个问题。"
+    },
+    {
+      "start": 569.21,
+      "end": 571.93,
+      "en": "Oh, what kind of problem do you have?",
+      "zh": "哦，你是什么样的问题？"
+    },
+    {
+      "start": 571.93,
+      "end": 577.85,
+      "en": "Well, I have this English notebook, but I have had it for six months, and it's almost",
+      "zh": "嗯，我有一本英语笔记本，但我已经用它六个月了，它几乎还是"
+    },
+    {
+      "start": 577.85,
+      "end": 579.97,
+      "en": "empty.",
+      "zh": "空的。"
+    },
+    {
+      "start": 579.97,
+      "end": 581.53,
+      "en": "That is a problem.",
+      "zh": "这确实是个问题。"
+    },
+    {
+      "start": 581.53,
+      "end": 584.42,
+      "en": "Why have you had it for so long with nothing in it?",
+      "zh": "你为什么拿着它这么久，里面却什么也没写？"
+    },
+    {
+      "start": 584.42,
+      "end": 587.46,
+      "en": "I have been having trouble knowing what to write.",
+      "zh": "我一直不知道该怎么写。"
+    },
+    {
+      "start": 587.46,
+      "end": 592.22,
+      "en": "Every day I think, today I will have time to study, but then I don't.",
+      "zh": "我每天都想，今天我有时间学习，但最后却没有。"
+    },
+    {
+      "start": 592.22,
+      "end": 593.22,
+      "en": "I see.",
+      "zh": "我明白了。"
+    },
+    {
+      "start": 593.22,
+      "end": 597.02,
+      "en": "So you have good intentions, but you haven't had the right plan.",
+      "zh": "所以你有好的意愿，但没有合适的计划。"
+    },
+    {
+      "start": 597.02,
+      "end": 598.02,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 598.02,
+      "end": 600.82,
+      "en": "Yesterday, for example, I had a plan.",
+      "zh": "比如昨天，我本来有计划。"
+    },
+    {
+      "start": 600.82,
+      "end": 606.6,
+      "en": "I was having my coffee at 8 a.m. and I thought, now I will have my lesson.",
+      "zh": "我早上八点喝咖啡的时候想，现在我要上课了。"
+    },
+    {
+      "start": 606.6,
+      "end": 608.02,
+      "en": "And what happened?",
+      "zh": "结果呢？"
+    },
+    {
+      "start": 608.02,
+      "end": 609.14,
+      "en": "My phone rang.",
+      "zh": "我的电话响了。"
+    },
+    {
+      "start": 609.14,
+      "end": 613.26,
+      "en": "My sister was having a problem with her car, so I had to go help her.",
+      "zh": "我姐姐的车出了点问题，所以我得去帮她。"
+    },
+    {
+      "start": 613.26,
+      "end": 616.1,
+      "en": "Ah, so you had to change your plans.",
+      "zh": "啊，所以你的计划不得不改变。"
+    },
+    {
+      "start": 616.1,
+      "end": 617.1,
+      "en": "That happens.",
+      "zh": "这种事经常发生。"
+    },
+    {
+      "start": 617.1,
+      "end": 620.62,
+      "en": "But by the time you helped her, you had had a busy morning.",
+      "zh": "但等你帮完她，你已经忙了一上午。"
+    },
+    {
+      "start": 620.62,
+      "end": 621.62,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 621.62,
+      "end": 627.9,
+      "en": "By 11 a.m., I had had three phone calls and I had been having such a stressful morning.",
+      "zh": "到上午十一点，我接了三个电话，整个上午都压力很大。"
+    },
+    {
+      "start": 627.9,
+      "end": 629.74,
+      "en": "My English lesson gone.",
+      "zh": "我的英语课就这样泡汤了。"
+    },
+    {
+      "start": 629.74,
+      "end": 632.78,
+      "en": "Okay, but let's talk about today.",
+      "zh": "好吧，那我们说说今天。"
+    },
+    {
+      "start": 632.78,
+      "end": 636.1,
+      "en": "Right now, we are having this conversation.",
+      "zh": "现在，我们正在做这个对话练习。"
+    },
+    {
+      "start": 636.1,
+      "end": 638.06,
+      "en": "This is practice.",
+      "zh": "这就是练习。"
+    },
+    {
+      "start": 638.06,
+      "end": 639.06,
+      "en": "That's true.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 639.06,
+      "end": 641.26,
+      "en": "I am having a lesson right now.",
+      "zh": "我现在正在上课。"
+    },
+    {
+      "start": 641.26,
+      "end": 643.1,
+      "en": "And before we started recording,",
+      "zh": "在我们开始录音之前，"
+    },
+    {
+      "start": 643.1,
+      "end": 645.62,
+      "en": "what had you had for breakfast?",
+      "zh": "你早餐吃了什么？"
+    },
+    {
+      "start": 645.62,
+      "end": 650.14,
+      "en": "Before this, I had had toast and an egg, simple.",
+      "zh": "在这之前，我吃了吐司和一个鸡蛋，很简单。"
+    },
+    {
+      "start": 650.14,
+      "end": 653.42,
+      "en": "Good, so today you have had a good breakfast",
+      "zh": "很好，所以今天你早餐吃得不错。"
+    },
+    {
+      "start": 653.42,
+      "end": 657.06,
+      "en": "and now you are having a lesson, that's progress.",
+      "zh": "现在你正在上课，这就是进步。"
+    },
+    {
+      "start": 657.06,
+      "end": 659.82,
+      "en": "I suppose so, but what about the future?",
+      "zh": "我想是吧，但未来呢？"
+    },
+    {
+      "start": 659.82,
+      "end": 662.42,
+      "en": "Next week I will have a lot of work.",
+      "zh": "下周我会很忙。"
+    },
+    {
+      "start": 662.42,
+      "end": 665.3,
+      "en": "I am going to have two big meetings.",
+      "zh": "我要开两个大会议。"
+    },
+    {
+      "start": 665.3,
+      "end": 667.14,
+      "en": "Okay, so let's make a plan.",
+      "zh": "好的，那我们来做个计划。"
+    },
+    {
+      "start": 667.14,
+      "end": 669.9,
+      "en": "This weekend, you will have time, right?",
+      "zh": "这个周末，你有时间，对吧？"
+    },
+    {
+      "start": 669.9,
+      "end": 672.86,
+      "en": "On Saturday, I will be having lunch with my parents,",
+      "zh": "周六我要和父母吃午饭，"
+    },
+    {
+      "start": 672.86,
+      "end": 674.46,
+      "en": "but Sunday is free.",
+      "zh": "但周日有空。"
+    },
+    {
+      "start": 674.46,
+      "end": 675.3,
+      "en": "Perfect.",
+      "zh": "太好了。"
+    },
+    {
+      "start": 675.3,
+      "end": 677.18,
+      "en": "So on Sunday morning, you can say,",
+      "zh": "所以周日早上，你可以说，"
+    },
+    {
+      "start": 677.18,
+      "end": 681.14,
+      "en": "I am going to have a 30-minute English practice.",
+      "zh": "我要进行30分钟英语练习。"
+    },
+    {
+      "start": 681.14,
+      "end": 686.14,
+      "en": "Okay, so by 10 a.m. on Sunday, I will have had my coffee.",
+      "zh": "好的，那么周日早上10点前，我已经喝完咖啡了。"
+    },
+    {
+      "start": 686.84,
+      "end": 688.94,
+      "en": "Then I will have my practice.",
+      "zh": "然后我再进行练习。"
+    },
+    {
+      "start": 688.94,
+      "end": 692.42,
+      "en": "Yes, and if you do that, by the end of Sunday,",
+      "zh": "对，如果你这么做，到周日结束时，"
+    },
+    {
+      "start": 692.42,
+      "end": 694.94,
+      "en": "you will have had a productive day.",
+      "zh": "你就已经度过了充实的一天。"
+    },
+    {
+      "start": 694.94,
+      "end": 700.94,
+      "en": "You will have been having a relaxing weekend and you will have had your study time.",
+      "zh": "你已经度过了一个放松的周末，也完成了学习时间。"
+    },
+    {
+      "start": 700.94,
+      "end": 704.86,
+      "en": "That sounds like a lot of haves in one sentence, Emma.",
+      "zh": "这句话里用了太多“have”啊，Emma。"
+    },
+    {
+      "start": 704.86,
+      "end": 709.82,
+      "en": "Haha, it is, but it's correct. Think about your long-term goal.",
+      "zh": "哈哈，确实如此，但语法是正确的。想想你的长期目标。"
+    },
+    {
+      "start": 709.82,
+      "end": 715.42,
+      "en": "By December, you will have been having lessons with me for one year.",
+      "zh": "到十二月，你就已经跟我学了一年的课了。"
+    },
+    {
+      "start": 715.42,
+      "end": 721.1,
+      "en": "Really? Time flies. And by then, I will have had hundreds of conversations.",
+      "zh": "真的吗？时间过得真快。到那时，我已经进行过数百次对话了。"
+    },
+    {
+      "start": 721.1,
+      "end": 725.5,
+      "en": "you will have, and you will have much more confidence.",
+      "zh": "你会做到的，而且你会更加自信。"
+    },
+    {
+      "start": 725.5,
+      "end": 729.98,
+      "en": "I hope so. Sometimes I feel like I have no talent for languages.",
+      "zh": "希望如此。有时候我觉得自己毫无语言天赋。"
+    },
+    {
+      "start": 729.98,
+      "end": 737.02,
+      "en": "Don't say that. You have a great talent. You have had amazing progress. Remember last month,",
+      "zh": "别这么说。你很有天赋。你进步惊人。还记得上个月，"
+    },
+    {
+      "start": 737.02,
+      "end": 740.94,
+      "en": "you had that conversation with the taxi driver and you had no problem.",
+      "zh": "你和出租车司机聊天，一点问题都没有。"
+    },
+    {
+      "start": 740.94,
+      "end": 747.98,
+      "en": "Oh yes, I had to ask him, do you have change? And he said, I have enough, don't worry. It was easy.",
+      "zh": "哦对，我得问他：你有零钱吗？他说：够了，别担心。很简单。"
+    },
+    {
+      "start": 747.98,
+      "end": 754.54,
+      "en": "See? Real life use. Now, let's imagine a different situation. What if you are having",
+      "zh": "看？现实生活中的用法。现在，我们来想象一个不同的情况。如果你今晚"
+    },
+    {
+      "start": 754.54,
+      "end": 761.18,
+      "en": "dinner at a restaurant tonight? What do you say? I have the menu. I say, I will have the fish, please.",
+      "zh": "在餐厅吃晚餐，你会怎么说？我拿着菜单。我说，请给我来份鱼。"
+    },
+    {
+      "start": 761.18,
+      "end": 769.1,
+      "en": "Good. And the waiter might say, I'm sorry, we have had a busy night. We have no fish left.",
+      "zh": "很好。服务员可能会说，抱歉，我们今晚很忙。鱼已经卖完了。"
+    },
+    {
+      "start": 769.1,
+      "end": 777.34,
+      "en": "Oh, no. Then I say, okay, what do you have? Perfect. He says, we have chicken or pasta.",
+      "zh": "哦，不。然后我说，好的，你们有什么？完美。他说，我们有鸡肉或意面。"
+    },
+    {
+      "start": 777.34,
+      "end": 778.38,
+      "en": "You choose.",
+      "zh": "你选。"
+    },
+    {
+      "start": 778.38,
+      "end": 782.38,
+      "en": "I will have the chicken then, and I ask, does it have vegetables?",
+      "zh": "那我就来鸡肉吧，然后我问，里面有蔬菜吗？"
+    },
+    {
+      "start": 782.38,
+      "end": 787.5,
+      "en": "Excellent. Now, a more difficult one. Your friend calls you.",
+      "zh": "太棒了。现在，再来一个难一点的。你的朋友打电话给你。"
+    },
+    {
+      "start": 787.5,
+      "end": 793.1,
+      "en": "He says, can I borrow your car? I have had an accident with mine.",
+      "zh": "他说，我能借你的车吗？我的车出事故了。"
+    },
+    {
+      "start": 793.1,
+      "end": 800.7,
+      "en": "Oh dear, I say, of course you can have my car, but I have to warn you, it has been having some engine noises.",
+      "zh": "哎呀，我说，当然可以借你，但我得提醒你，它最近发动机有点异响。"
+    },
+    {
+      "start": 800.7,
+      "end": 805.9,
+      "en": "Very responsible. So you have a kind heart, but you also have honesty.",
+      "zh": "非常负责任。所以你心地善良，而且也很诚实。"
+    },
+    {
+      "start": 805.9,
+      "end": 809.26,
+      "en": "Thank you. I have to be careful. That's my only car.",
+      "zh": "谢谢。我得小心点。那是我的唯一一辆车。"
+    },
+    {
+      "start": 809.26,
+      "end": 812.62,
+      "en": "Of course. Let's go back to your notebook problem.",
+      "zh": "当然。让我们回到你记笔记的问题上。"
+    },
+    {
+      "start": 812.62,
+      "end": 818.7,
+      "en": "What if we have a new rule? Every day, you have to write just one sentence with have.",
+      "zh": "如果我们定个新规则呢？每天，你只用 have 写一个句子。"
+    },
+    {
+      "start": 819.42,
+      "end": 822.86,
+      "en": "Just one? I have no excuse for that. That's easy.",
+      "zh": "就一个？我没有任何借口了。这很简单。"
+    },
+    {
+      "start": 822.86,
+      "end": 826.06,
+      "en": "Exactly. For example, today you write,",
+      "zh": "没错。比如，今天你写，"
+    },
+    {
+      "start": 826.06,
+      "end": 829.82,
+      "en": "Today I have had a good conversation with Emma.",
+      "zh": "今天我和艾玛进行了一次很好的对话。"
+    },
+    {
+      "start": 829.82,
+      "end": 834.14,
+      "en": "Okay. Tomorrow I write, I am having a busy day at work.",
+      "zh": "好的。明天我写，我今天工作很忙。"
+    },
+    {
+      "start": 834.14,
+      "end": 840.06,
+      "en": "And the next day, by Friday, I will have had a full week of practice.",
+      "zh": "到了第三天，也就是周五，我已经练习了一整周。"
+    },
+    {
+      "start": 840.06,
+      "end": 844.46,
+      "en": "I like that. It's a small thing. I have a better feeling about this.",
+      "zh": "我喜欢这个主意。这只是小事，但我对此感觉更好了。"
+    },
+    {
+      "start": 844.46,
+      "end": 848.06,
+      "en": "Good. You know, we have a similar thing in this channel.",
+      "zh": "很好。你知道，我们这个频道也有类似的情况。"
+    },
+    {
+      "start": 848.06,
+      "end": 851.02,
+      "en": "Our viewers have a chance to practice every day.",
+      "zh": "我们的观众每天都有机会练习。"
+    },
+    {
+      "start": 851.9,
+      "end": 856.54,
+      "en": "Yes, they have our videos, and they have been having great results, I think.",
+      "zh": "是的，他们看我们的视频，而且我觉得他们的效果很好。"
+    },
+    {
+      "start": 856.54,
+      "end": 859.74,
+      "en": "We hope so. We have had so many nice comments.",
+      "zh": "我们希望如此。我们收到了很多好评。"
+    },
+    {
+      "start": 859.74,
+      "end": 863.74,
+      "en": "That's true. I have read them too. It has a good community.",
+      "zh": "确实。我也读过那些评论。社区氛围很好。"
+    },
+    {
+      "start": 863.74,
+      "end": 869.58,
+      "en": "It does. Now, I have a question for you about the past. Before you met me, what kind of",
+      "zh": "确实。现在，我有个关于过去的问题问你。在我遇见你之前，你"
+    },
+    {
+      "start": 869.58,
+      "end": 871.26,
+      "en": "English lessons had you had?",
+      "zh": "你上过多少节英语课？"
+    },
+    {
+      "start": 871.26,
+      "end": 877.5,
+      "en": "Oh, that's a story. I had had two different teachers. The first one had a very old textbook.",
+      "zh": "哦，那说来话长。我换过两个不同的老师。第一个老师用的教材非常旧。"
+    },
+    {
+      "start": 877.5,
+      "end": 878.54,
+      "en": "And the second?",
+      "zh": "那第二个呢？"
+    },
+    {
+      "start": 878.54,
+      "end": 881.66,
+      "en": "The second teacher had been having lessons with me online,",
+      "zh": "第二个老师一直和我在线上课，"
+    },
+    {
+      "start": 881.66,
+      "end": 885.42,
+      "en": "but the connection was always bad. We had many problems.",
+      "zh": "但网络连接总是很差。我们遇到了很多问题。"
+    },
+    {
+      "start": 885.42,
+      "end": 887.5,
+      "en": "So you had had some bad experiences?",
+      "zh": "所以你之前有过一些糟糕的经历？"
+    },
+    {
+      "start": 888.06,
+      "end": 891.5,
+      "en": "Yes. But then I had luck. I found you.",
+      "zh": "是的。但后来我运气不错，找到了你。"
+    },
+    {
+      "start": 891.5,
+      "end": 896.78,
+      "en": "Aw, thank you. I've had wonderful students, but you have a special place.",
+      "zh": "哎呀，谢谢。我教过很多很棒的学生，但你对我们来说很特别。"
+    },
+    {
+      "start": 897.98,
+      "end": 901.74,
+      "en": "Ha, stop! You're making me blush. Let's change the subject.",
+      "zh": "哈哈，别说了！你让我都脸红了。咱们换个话题吧。"
+    },
+    {
+      "start": 901.74,
+      "end": 905.26,
+      "en": "What are we having for dinner tonight? I have a big hunger now.",
+      "zh": "今晚晚饭吃什么？我现在饿得厉害。"
+    },
+    {
+      "start": 905.26,
+      "end": 909.34,
+      "en": "I think we have some chicken in the fridge. We are having that with rice.",
+      "zh": "我想冰箱里还有些鸡肉。我们打算配米饭吃。"
+    },
+    {
+      "start": 909.34,
+      "end": 911.42,
+      "en": "Great. Do we have any soy sauce?",
+      "zh": "太好了。我们有酱油吗？"
+    },
+    {
+      "start": 911.42,
+      "end": 914.22,
+      "en": "I think we've had it since last month. Check the cupboard.",
+      "zh": "我想从上个月起就没买过了。去橱柜里找找看。"
+    },
+    {
+      "start": 914.22,
+      "end": 916.94,
+      "en": "Shhh. Yes, we have it. Perfect.",
+      "zh": "嘘。有的，我们还有。完美。"
+    },
+    {
+      "start": 916.94,
+      "end": 922.06,
+      "en": "So by 7 p.m. we will be having dinner, and by 8 we will have had a nice meal.",
+      "zh": "所以到晚上7点，我们就会在吃晚饭了，到8点我们就已经吃过一顿美餐了。"
+    },
+    {
+      "start": 922.06,
+      "end": 925.5,
+      "en": "And by 9 I will have been having a very English day.",
+      "zh": "到9点，我就已经度过非常充实的一天了。"
+    },
+    {
+      "start": 925.5,
+      "end": 928.62,
+      "en": "Lessons, practice, and now dinner conversation.",
+      "zh": "上课、练习，现在是晚餐聊天。"
+    },
+    {
+      "start": 928.62,
+      "end": 933.02,
+      "en": "Exactly. You see how we use have all the time? It's everywhere.",
+      "zh": "没错。你看，我们一直在用 have 这个词？它无处不在。"
+    },
+    {
+      "start": 933.02,
+      "end": 936.54,
+      "en": "It really is. I have a new appreciation for this little word.",
+      "zh": "确实如此。我对这个小词有了全新的认识。"
+    },
+    {
+      "start": 936.54,
+      "end": 938.62,
+      "en": "I have an idea. Let's play a game.",
+      "zh": "我有个主意。我们来玩个游戏吧。"
+    },
+    {
+      "start": 938.62,
+      "end": 942.06,
+      "en": "We take turns making sentences with different forms of have.",
+      "zh": "我们轮流用 have 的不同形式造句。"
+    },
+    {
+      "start": 942.06,
+      "end": 946.62,
+      "en": "I'll start. Present perfect. I have had this phone for two years.",
+      "zh": "我先来。现在完成时：我这部手机已经用了两年了。"
+    },
+    {
+      "start": 946.62,
+      "end": 951.02,
+      "en": "past continuous. Last night, I was having a strange dream.",
+      "zh": "过去进行时：昨晚，我做了个奇怪的梦。"
+    },
+    {
+      "start": 951.02,
+      "end": 956.54,
+      "en": "Future perfect. By 2030, we will have had this channel for 10 years.",
+      "zh": "将来完成时：到2030年，这个频道就开播10年了。"
+    },
+    {
+      "start": 956.54,
+      "end": 963.34,
+      "en": "Wow, 10 years. Present perfect continuous. We have been having this conversation for 20 minutes.",
+      "zh": "哇，10年了。现在完成进行时：我们聊这个话题已经聊了20分钟了。"
+    },
+    {
+      "start": 963.34,
+      "end": 968.46,
+      "en": "Past perfect. Before I moved here, I had had a different job.",
+      "zh": "过去完成时。搬来这里之前，我做过一份不同的工作。"
+    },
+    {
+      "start": 968.46,
+      "end": 974.3,
+      "en": "Future continuous. This time next week, I will be having a vacation on the beach.",
+      "zh": "将来进行时。下周这个时候，我将在海滩上度假。"
+    },
+    {
+      "start": 974.3,
+      "end": 977.1,
+      "en": "Oh, nice! Do you have a vacation planned?",
+      "zh": "哦，太好了！你计划好假期了吗？"
+    },
+    {
+      "start": 977.1,
+      "end": 981.34,
+      "en": "Not yet, but I have a dream. I have had this dream for a long time.",
+      "zh": "还没，但我有个梦想。这个梦想我怀了很久了。"
+    },
+    {
+      "start": 981.34,
+      "end": 984.22,
+      "en": "You should make it real. You have the ability to plan it.",
+      "zh": "你应该让它成真。你有能力去计划它。"
+    },
+    {
+      "start": 984.22,
+      "end": 987.18,
+      "en": "You're right. First, I have to save some money.",
+      "zh": "你说得对。首先，我得存点钱。"
+    },
+    {
+      "start": 987.18,
+      "end": 990.38,
+      "en": "That's a good start. You have had a good job for a while now.",
+      "zh": "这是个好开始。你这份工作已经干了一段时间了。"
+    },
+    {
+      "start": 990.38,
+      "end": 995.66,
+      "en": "True. Okay, I have a new goal. Next year, I am going to have a trip to Canada.",
+      "zh": "确实。好吧，我有了一个新目标。明年，我要去加拿大旅行。"
+    },
+    {
+      "start": 995.66,
+      "end": 1000.46,
+      "en": "Amazing! You will have a great time. You will have had so much practice by then,",
+      "zh": "太棒了！你会玩得很开心的。到那时，你已经积累了大量的练习，"
+    },
+    {
+      "start": 1000.46,
+      "end": 1003.02,
+      "en": "your English will be having no problem.",
+      "zh": "你的英语将毫无问题。"
+    },
+    {
+      "start": 1003.02,
+      "end": 1006.82,
+      "en": "Haha, I hope so. I have a little fear about speaking there.",
+      "zh": "哈哈，希望如此。我有点害怕在那里说话。"
+    },
+    {
+      "start": 1006.82,
+      "end": 1011.82,
+      "en": "Everyone has that fear, but once you're having conversations with people, it will have disappeared.",
+      "zh": "每个人都有这种恐惧，但一旦你开始与人交谈，它就会消失。"
+    },
+    {
+      "start": 1011.82,
+      "end": 1014.02,
+      "en": "You always have the right thing to say.",
+      "zh": "你总是有恰当的话要说。"
+    },
+    {
+      "start": 1014.02,
+      "end": 1017.22,
+      "en": "Thank you. You're welcome. That's what I have a partner for.",
+      "zh": "谢谢。不客气。这正是我需要搭档的原因。"
+    },
+    {
+      "start": 1017.22,
+      "end": 1019.22,
+      "en": "And I have the best partner.",
+      "zh": "而我拥有最好的搭档。"
+    },
+    {
+      "start": 1019.22,
+      "end": 1023.42,
+      "en": "No, I have to check the time. We have been having this conversation for a long time.",
+      "zh": "不，我得看看时间。我们聊了很长时间了。"
+    },
+    {
+      "start": 1023.42,
+      "end": 1025.32,
+      "en": "We have to move to the next section soon.",
+      "zh": "我们得很快进入下一部分了。"
+    },
+    {
+      "start": 1025.32,
+      "end": 1027.82,
+      "en": "Already? I was having so much fun.",
+      "zh": "这么快？我正玩得开心呢。"
+    },
+    {
+      "start": 1027.82,
+      "end": 1032.32,
+      "en": "Me too, but we have more to do, and our viewers have more to learn.",
+      "zh": "我也是，但我们还有更多要做，观众也有更多要学。"
+    },
+    {
+      "start": 1032.32,
+      "end": 1037.36,
+      "en": "Okay, one last sentence. I have had a wonderful time in this main conversation.",
+      "zh": "好吧，最后一句话。在这段主要对话中，我度过了一段美好的时光。"
+    },
+    {
+      "start": 1037.36,
+      "end": 1041.52,
+      "en": "And I have had a wonderful time with you. Let's take a short break and then continue",
+      "zh": "我也和你度过了一段美好的时光。让我们稍作休息，然后继续"
+    },
+    {
+      "start": 1041.52,
+      "end": 1044.72,
+      "en": "with practical examples. I will have a glass of water.",
+      "zh": "进行实用例句讲解。我要一杯水。"
+    },
+    {
+      "start": 1044.72,
+      "end": 1050.72,
+      "en": "Good idea. I will have one too. Okay, let's look at some very useful sentences you can use in real",
+      "zh": "好主意。我也要一杯。好的，让我们看一些你在现实生活中可以使用的非常实用的句子。"
+    },
+    {
+      "start": 1050.72,
+      "end": 1057.2,
+      "en": "life. We'll go through different situations. Yes, practical examples. Let's start with the most",
+      "zh": "我们将涵盖不同的情境。是的，实用例句。让我们从最基本的开始。"
+    },
+    {
+      "start": 1057.2,
+      "end": 1064.96,
+      "en": "basic one. Asking about possessions. Exactly. You can ask me, Emma, do you have a charger?",
+      "zh": "询问物品归属。没错。你可以问我，艾玛，你有充电器吗？"
+    },
+    {
+      "start": 1064.96,
+      "end": 1071.6,
+      "en": "Do you have a charger, Emma? Yes, I have one right here. Or, no, sorry, I don't have one.",
+      "zh": "你有充电器吗，艾玛？是的，我这儿有一个。或者，不，抱歉，我没有。"
+    },
+    {
+      "start": 1071.6,
+      "end": 1078.16,
+      "en": "See, do you have is very useful. Another one. Does this cafe have free Wi-Fi?",
+      "zh": "看，\"你有吗\"这个问题非常有用。再来一个。这家咖啡馆有免费Wi-Fi吗？"
+    },
+    {
+      "start": 1078.16,
+      "end": 1084.32,
+      "en": "Yes, it does. It has the password on the wall. Or at a store. Excuse me, do you have this shirt",
+      "zh": "有的。密码在墙上。或者在商店里。打扰一下，你们有这件衬衫吗？"
+    },
+    {
+      "start": 1084.32,
+      "end": 1091.76,
+      "en": "in a large size? Let me check. Yes, we have it in blue. Talking about meals and plans. Present.",
+      "zh": "有大号的吗？让我查一下。有的，我们有蓝色的。谈谈用餐和计划。现在时。"
+    },
+    {
+      "start": 1092.4,
+      "end": 1098.48,
+      "en": "Now, let's talk about food and plans. A very common question. What are you having for lunch?",
+      "zh": "现在，我们来谈谈食物和计划。一个非常常见的问题。你午餐吃什么？"
+    },
+    {
+      "start": 1098.48,
+      "end": 1103.92,
+      "en": "I'm having a sandwich and salad. It's my plan for soon. And if you're at the table ordering,",
+      "zh": "我吃三明治和沙拉。这是我近期的计划。如果你正在餐桌前点餐，"
+    },
+    {
+      "start": 1104.56,
+      "end": 1109.52,
+      "en": "I'll have the soup, please. Good choice. And to drink. I'll have a water.",
+      "zh": "我要一份汤，谢谢。好选择。喝点什么？我要一杯水。"
+    },
+    {
+      "start": 1109.52,
+      "end": 1113.68,
+      "en": "For future plans with friends, are you having a party on Friday?",
+      "zh": "和朋友们的未来计划，你周五要办派对吗？"
+    },
+    {
+      "start": 1113.68,
+      "end": 1119.84,
+      "en": "Yes, we're having a small birthday party. Can you come? Talking about symptoms and feeling.",
+      "zh": "是的，我们要办一个小型生日派对。你能来吗？谈谈症状和感受。"
+    },
+    {
+      "start": 1119.84,
+      "end": 1124.56,
+      "en": "Good. To a doctor. Doctor, I have had a fever since yesterday.",
+      "zh": "很好。去看医生。医生，我从昨天开始就发烧了。"
+    },
+    {
+      "start": 1124.56,
+      "end": 1128.64,
+      "en": "And the doctor might say, have you been having any other symptoms?",
+      "zh": "医生可能会问，你还有其他症状吗？"
+    },
+    {
+      "start": 1128.64,
+      "end": 1134.32,
+      "en": "Discussing experiences. Present perfect. For life experiences, we use present perfect,",
+      "zh": "讨论经历。现在完成时。对于人生经历，我们使用现在完成时，"
+    },
+    {
+      "start": 1134.32,
+      "end": 1138.24,
+      "en": "a classic question. Have you ever had Italian food?",
+      "zh": "一个经典问题。你吃过意大利菜吗？"
+    },
+    {
+      "start": 1138.24,
+      "end": 1142.16,
+      "en": "Yes, I have had pizza many times. It's my favorite.",
+      "zh": "吃过，我吃过很多次披萨。这是我最喜欢的。"
+    },
+    {
+      "start": 1142.16,
+      "end": 1144.48,
+      "en": "Have you had a chance to see the new movie?",
+      "zh": "你有机会看那部新电影吗？"
+    },
+    {
+      "start": 1144.48,
+      "end": 1147.92,
+      "en": "No, I haven't had time yet, but I have heard it's good.",
+      "zh": "还没有时间，但我听说它很好。"
+    },
+    {
+      "start": 1147.92,
+      "end": 1151.0,
+      "en": "At work, have you had the meeting with the boss?",
+      "zh": "在工作中，你和老板开会了吗？"
+    },
+    {
+      "start": 1151.0,
+      "end": 1152.64,
+      "en": "Yes, we've already had it.",
+      "zh": "开了，我们已经开过了。"
+    },
+    {
+      "start": 1152.64,
+      "end": 1155.6,
+      "en": "We have had a very productive talk.",
+      "zh": "我们进行了一次非常富有成效的谈话。"
+    },
+    {
+      "start": 1155.6,
+      "end": 1159.48,
+      "en": "Recalling past events, past simple.",
+      "zh": "回忆过去的事件。一般过去时。"
+    },
+    {
+      "start": 1159.48,
+      "end": 1161.08,
+      "en": "How was your weekend?",
+      "zh": "你周末过得怎么样？"
+    },
+    {
+      "start": 1161.08,
+      "end": 1163.36,
+      "en": "What did you have for dinner yesterday?",
+      "zh": "你昨天晚餐吃了什么？"
+    },
+    {
+      "start": 1163.36,
+      "end": 1164.4,
+      "en": "It was good.",
+      "zh": "很好。"
+    },
+    {
+      "start": 1164.4,
+      "end": 1166.8,
+      "en": "On Saturday, I had dinner at my parents' house.",
+      "zh": "周六，我在父母家吃的晚餐。"
+    },
+    {
+      "start": 1166.8,
+      "end": 1168.32,
+      "en": "We had roast chicken.",
+      "zh": "我们吃了烤鸡。"
+    },
+    {
+      "start": 1168.32,
+      "end": 1169.24,
+      "en": "Nice.",
+      "zh": "不错。"
+    },
+    {
+      "start": 1169.24,
+      "end": 1170.68,
+      "en": "Did you have a good time?",
+      "zh": "你玩得开心吗？"
+    },
+    {
+      "start": 1170.68,
+      "end": 1172.28,
+      "en": "Yes, I had a great time.",
+      "zh": "是的，我玩得很开心。"
+    },
+    {
+      "start": 1172.28,
+      "end": 1173.4,
+      "en": "Another story.",
+      "zh": "另一个故事。"
+    },
+    {
+      "start": 1173.4,
+      "end": 1175.6,
+      "en": "I had a strange dream last night.",
+      "zh": "我昨晚做了个奇怪的梦。"
+    },
+    {
+      "start": 1175.6,
+      "end": 1176.44,
+      "en": "Really?",
+      "zh": "真的吗？"
+    },
+    {
+      "start": 1176.44,
+      "end": 1178.4,
+      "en": "What did you have in the dream?",
+      "zh": "梦里梦到了什么？"
+    },
+    {
+      "start": 1178.4,
+      "end": 1181.24,
+      "en": "Making future plans and offers.",
+      "zh": "制定未来的计划和提供优惠。"
+    },
+    {
+      "start": 1181.24,
+      "end": 1184.44,
+      "en": "Future time, making an offer.",
+      "zh": "未来时间，提供优惠。"
+    },
+    {
+      "start": 1184.44,
+      "end": 1186.32,
+      "en": "Will you have some more cake?",
+      "zh": "你要再来点蛋糕吗？"
+    },
+    {
+      "start": 1186.32,
+      "end": 1188.92,
+      "en": "Yes, I'll have a small piece, thank you.",
+      "zh": "好的，我要一小块，谢谢。"
+    },
+    {
+      "start": 1188.92,
+      "end": 1191.0,
+      "en": "Talking about future meals,",
+      "zh": "谈论未来的餐食，"
+    },
+    {
+      "start": 1191.0,
+      "end": 1193.72,
+      "en": "what are we going to have for dinner tomorrow?",
+      "zh": "我们明天晚餐吃什么？"
+    },
+    {
+      "start": 1193.72,
+      "end": 1195.96,
+      "en": "I think we're going to have pasta.",
+      "zh": "我想我们会吃意大利面。"
+    },
+    {
+      "start": 1195.96,
+      "end": 1197.76,
+      "en": "We have all the ingredients.",
+      "zh": "我们所有的食材都齐了。"
+    },
+    {
+      "start": 1197.76,
+      "end": 1199.24,
+      "en": "Making a prediction.",
+      "zh": "做出预测。"
+    },
+    {
+      "start": 1199.24,
+      "end": 1201.52,
+      "en": "You will have a great time on your trip.",
+      "zh": "你这次旅行会玩得很开心。"
+    },
+    {
+      "start": 1201.52,
+      "end": 1205.4,
+      "en": "Thanks! I think I will have many new experiences.",
+      "zh": "谢谢！我想我会经历很多新事物。"
+    },
+    {
+      "start": 1205.4,
+      "end": 1207.8,
+      "en": "Obligations with have to.",
+      "zh": "用 have to 表示义务。"
+    },
+    {
+      "start": 1207.8,
+      "end": 1210.6,
+      "en": "Now a very important use.",
+      "zh": "现在讲一个非常重要的用法。"
+    },
+    {
+      "start": 1210.6,
+      "end": 1214.24,
+      "en": "Have to for things that are necessary.",
+      "zh": "用 have to 表示必要的事情。"
+    },
+    {
+      "start": 1214.24,
+      "end": 1216.12,
+      "en": "I have to go to the bank today.",
+      "zh": "我今天得去趟银行。"
+    },
+    {
+      "start": 1216.12,
+      "end": 1218.12,
+      "en": "What time do you have to be there?",
+      "zh": "你几点必须到那儿？"
+    },
+    {
+      "start": 1218.12,
+      "end": 1220.68,
+      "en": "I have to be there before 3 p.m.",
+      "zh": "我必须在下午三点前到那儿。"
+    },
+    {
+      "start": 1220.68,
+      "end": 1222.44,
+      "en": "Past obligation.",
+      "zh": "过去的义务。"
+    },
+    {
+      "start": 1222.44,
+      "end": 1225.92,
+      "en": "Yesterday I had to finish a big report.",
+      "zh": "昨天我得完成一份大报告。"
+    },
+    {
+      "start": 1225.92,
+      "end": 1227.68,
+      "en": "Future obligation.",
+      "zh": "未来的义务。"
+    },
+    {
+      "start": 1227.68,
+      "end": 1230.44,
+      "en": "Next week, I will have to travel for work.",
+      "zh": "下周，我将不得不因工作出差。"
+    },
+    {
+      "start": 1230.44,
+      "end": 1232.8,
+      "en": "Social plans and gatherings.",
+      "zh": "社交计划和聚会。"
+    },
+    {
+      "start": 1232.8,
+      "end": 1236.48,
+      "en": "Let's do social situations, inviting someone.",
+      "zh": "我们说说社交场合，邀请别人。"
+    },
+    {
+      "start": 1236.48,
+      "end": 1238.32,
+      "en": "We're having some friends over on Saturday.",
+      "zh": "周六我们打算请些朋友来家里。"
+    },
+    {
+      "start": 1238.32,
+      "end": 1239.6,
+      "en": "Would you like to come?",
+      "zh": "你想来吗？"
+    },
+    {
+      "start": 1239.6,
+      "end": 1240.52,
+      "en": "I'd love to.",
+      "zh": "我很乐意去。"
+    },
+    {
+      "start": 1240.52,
+      "end": 1242.4,
+      "en": "What time are you having them over?",
+      "zh": "你打算几点请他们来？"
+    },
+    {
+      "start": 1242.4,
+      "end": 1244.36,
+      "en": "We're having people come around seven.",
+      "zh": "我们打算七点左右让人过来。"
+    },
+    {
+      "start": 1244.36,
+      "end": 1245.72,
+      "en": "During the party.",
+      "zh": "聚会期间。"
+    },
+    {
+      "start": 1245.72,
+      "end": 1247.12,
+      "en": "Are you having fun?",
+      "zh": "你玩得开心吗？"
+    },
+    {
+      "start": 1247.12,
+      "end": 1249.28,
+      "en": "Yes, I'm having a wonderful time.",
+      "zh": "是的，我玩得很开心。"
+    },
+    {
+      "start": 1249.28,
+      "end": 1252.84,
+      "en": "The next day, we had such a good time last night.",
+      "zh": "第二天，我们说昨晚玩得真开心。"
+    },
+    {
+      "start": 1252.84,
+      "end": 1254.48,
+      "en": "Thank you for having us.",
+      "zh": "谢谢你们邀请我们。"
+    },
+    {
+      "start": 1254.48,
+      "end": 1256.84,
+      "en": "Problems and situations.",
+      "zh": "问题和情况。"
+    },
+    {
+      "start": 1256.84,
+      "end": 1258.8,
+      "en": "When there's a problem.",
+      "zh": "当出现问题时。"
+    },
+    {
+      "start": 1258.8,
+      "end": 1260.92,
+      "en": "Jack, I have a situation.",
+      "zh": "杰克，我有个情况。"
+    },
+    {
+      "start": 1260.92,
+      "end": 1262.84,
+      "en": "I have had a flat tire.",
+      "zh": "我的车胎爆了。"
+    },
+    {
+      "start": 1262.84,
+      "end": 1265.16,
+      "en": "Oh no, have you called for help?",
+      "zh": "哦不，你叫人来帮忙了吗？"
+    },
+    {
+      "start": 1265.16,
+      "end": 1267.76,
+      "en": "Yes, but they have had many calls today.",
+      "zh": "叫了，但他们今天接了很多电话。"
+    },
+    {
+      "start": 1267.76,
+      "end": 1269.24,
+      "en": "There will be a wait.",
+      "zh": "得等一会儿。"
+    },
+    {
+      "start": 1269.24,
+      "end": 1270.2,
+      "en": "At work?",
+      "zh": "在工作场合？"
+    },
+    {
+      "start": 1270.2,
+      "end": 1272.4,
+      "en": "I'm having trouble with this computer.",
+      "zh": "这台电脑我有点麻烦。"
+    },
+    {
+      "start": 1272.4,
+      "end": 1274.52,
+      "en": "Have you had this trouble before?",
+      "zh": "你以前遇到过这种麻烦吗？"
+    },
+    {
+      "start": 1274.52,
+      "end": 1277.24,
+      "en": "Yes, it has been having problems for weeks.",
+      "zh": "是的，它已经出毛病好几周了。"
+    },
+    {
+      "start": 1277.24,
+      "end": 1281.2,
+      "en": "Long term situations, continuous, perfect.",
+      "zh": "长期情况，持续不断，完美。"
+    },
+    {
+      "start": 1281.2,
+      "end": 1284.68,
+      "en": "For longer periods, how long have you had your car?",
+      "zh": "对于更长的时间段，你开这辆车多久了？"
+    },
+    {
+      "start": 1284.68,
+      "end": 1286.36,
+      "en": "I've had it for five years.",
+      "zh": "我开它五年了。"
+    },
+    {
+      "start": 1286.36,
+      "end": 1288.36,
+      "en": "it's been very reliable.",
+      "zh": "它一直非常可靠。"
+    },
+    {
+      "start": 1288.36,
+      "end": 1290.68,
+      "en": "Have you been having any issues with it lately?",
+      "zh": "你最近有遇到什么问题吗？"
+    },
+    {
+      "start": 1290.68,
+      "end": 1294.32,
+      "en": "Actually, I have been having some trouble with the breaks.",
+      "zh": "其实，我的刹车有点问题。"
+    },
+    {
+      "start": 1294.32,
+      "end": 1296.0,
+      "en": "I have to get them checked.",
+      "zh": "我得去检查一下。"
+    },
+    {
+      "start": 1296.0,
+      "end": 1296.88,
+      "en": "By next year,",
+      "zh": "到明年，"
+    },
+    {
+      "start": 1296.88,
+      "end": 1299.92,
+      "en": "we will have been having this podcast for three years.",
+      "zh": "我们做这个播客就满三年了。"
+    },
+    {
+      "start": 1299.92,
+      "end": 1304.0,
+      "en": "And we will have had hundreds of conversations by then.",
+      "zh": "到那时，我们将已经进行过数百次对话了。"
+    },
+    {
+      "start": 1304.0,
+      "end": 1308.0,
+      "en": "So you see, have is in almost every conversation.",
+      "zh": "所以你看，'have' 几乎出现在每一段对话里。"
+    },
+    {
+      "start": 1308.0,
+      "end": 1310.48,
+      "en": "It really is, from I have a pen",
+      "zh": "确实如此，从'我有一支笔'"
+    },
+    {
+      "start": 1310.48,
+      "end": 1314.4,
+      "en": "to I will have been having a great year, it's everywhere.",
+      "zh": "到'我将度过美好的一年'，它无处不在。"
+    },
+    {
+      "start": 1314.4,
+      "end": 1319.92,
+      "en": "the best way is to listen for it in movies and try to use one of these sentences every day.",
+      "zh": "最好的方法是在看电影时留意它，并尝试每天使用其中一句。"
+    },
+    {
+      "start": 1319.92,
+      "end": 1325.76,
+      "en": "Start simple. I have a question. I'm having coffee. I had a good day.",
+      "zh": "从简单的开始。我有一个问题。我正在喝咖啡。我今天过得很愉快。"
+    },
+    {
+      "start": 1325.76,
+      "end": 1330.24,
+      "en": "Perfect. Small steps. You will have it mastered in no time.",
+      "zh": "完美。小步前进。你很快就会掌握它。"
+    },
+    {
+      "start": 1330.24,
+      "end": 1332.64,
+      "en": "I hope so. I have to practice.",
+      "zh": "我希望如此。我得练习。"
+    },
+    {
+      "start": 1332.64,
+      "end": 1336.8,
+      "en": "And you have us to help you. Let's move on to the essential phrases.",
+      "zh": "而且你有我们来帮你。我们继续看必备短语。"
+    },
+    {
+      "start": 1337.44,
+      "end": 1340.72,
+      "en": "Now, let's go through some of the most essential",
+      "zh": "现在，让我们回顾一些最基础的"
+    },
+    {
+      "start": 1340.72,
+      "end": 1343.88,
+      "en": "everyday phrases that you have.",
+      "zh": "你常用的日常短语。"
+    },
+    {
+      "start": 1343.88,
+      "end": 1345.68,
+      "en": "Jack, can you help me?",
+      "zh": "杰克，你能帮我吗？"
+    },
+    {
+      "start": 1345.68,
+      "end": 1346.88,
+      "en": "Sure, Emma.",
+      "zh": "当然，艾玛。"
+    },
+    {
+      "start": 1346.88,
+      "end": 1349.32,
+      "en": "These are the phrases we use all the time,",
+      "zh": "这些是我们一直使用的短语，"
+    },
+    {
+      "start": 1349.32,
+      "end": 1351.4,
+      "en": "like I have an idea.",
+      "zh": "比如我有一个主意。"
+    },
+    {
+      "start": 1351.4,
+      "end": 1353.08,
+      "en": "Ah, that's a great one.",
+      "zh": "啊，这个很好。"
+    },
+    {
+      "start": 1353.08,
+      "end": 1356.4,
+      "en": "We use that when a thought or plan comes to your mind.",
+      "zh": "当脑海中突然冒出想法或计划时，我们会这么说。"
+    },
+    {
+      "start": 1356.4,
+      "end": 1358.04,
+      "en": "Wait, I have an idea.",
+      "zh": "等等，我有个主意。"
+    },
+    {
+      "start": 1358.04,
+      "end": 1359.52,
+      "en": "Let's go to the park.",
+      "zh": "我们去公园吧。"
+    },
+    {
+      "start": 1359.52,
+      "end": 1362.84,
+      "en": "Yes, and the opposite, I have no idea.",
+      "zh": "对，而它的反义表达是‘我完全不知道’。"
+    },
+    {
+      "start": 1362.84,
+      "end": 1365.0,
+      "en": "That means you don't know something.",
+      "zh": "这表示你不知道某事。"
+    },
+    {
+      "start": 1365.0,
+      "end": 1366.4,
+      "en": "Where are my keys?",
+      "zh": "我的钥匙在哪？"
+    },
+    {
+      "start": 1366.4,
+      "end": 1369.25,
+      "en": "I have no idea, sorry.",
+      "zh": "我完全不知道，抱歉。"
+    },
+    {
+      "start": 1369.25,
+      "end": 1372.29,
+      "en": "Here's a very common one, I have to go.",
+      "zh": "这里有一个非常常用的表达：我得走了。"
+    },
+    {
+      "start": 1372.29,
+      "end": 1374.73,
+      "en": "It means it's necessary for me to leave.",
+      "zh": "这表示我有必要离开。"
+    },
+    {
+      "start": 1374.73,
+      "end": 1377.09,
+      "en": "Right, it's for obligation.",
+      "zh": "没错，这是表示义务。"
+    },
+    {
+      "start": 1377.09,
+      "end": 1380.01,
+      "en": "You can also say I have to work tomorrow",
+      "zh": "你也可以说‘我明天得工作’"
+    },
+    {
+      "start": 1380.01,
+      "end": 1384.29,
+      "en": "or do I have to, which is a question about necessity.",
+      "zh": "或者说‘我必须……吗？’，这是询问必要性的问句。"
+    },
+    {
+      "start": 1384.29,
+      "end": 1386.29,
+      "en": "I say that a lot on Monday mornings.",
+      "zh": "我周一早上经常这么说。"
+    },
+    {
+      "start": 1386.29,
+      "end": 1387.73,
+      "en": "Do I have to get up?",
+      "zh": "我必须得早起吗？"
+    },
+    {
+      "start": 1388.65,
+      "end": 1390.89,
+      "en": "Let's do some friendly phrases.",
+      "zh": "我们来学一些友好的客套话。"
+    },
+    {
+      "start": 1390.89,
+      "end": 1392.6,
+      "en": "Have a good day.",
+      "zh": "祝你今天愉快。"
+    },
+    {
+      "start": 1392.6,
+      "end": 1394.4,
+      "en": "We say that when someone is leaving",
+      "zh": "当某人离开时我们会这么说，"
+    },
+    {
+      "start": 1394.4,
+      "end": 1397.8,
+      "en": "and have fun when they're going to do something enjoyable.",
+      "zh": "而当某人要去享受某事时，我们会说‘玩得开心’。"
+    },
+    {
+      "start": 1397.8,
+      "end": 1398.88,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1398.88,
+      "end": 1402.12,
+      "en": "also have a safe trip for travel.",
+      "zh": "还有出行时可以说‘一路平安’。"
+    },
+    {
+      "start": 1402.12,
+      "end": 1405.22,
+      "en": "And before a meal, we often say have a nice meal",
+      "zh": "而在饭前，我们经常说‘用餐愉快’"
+    },
+    {
+      "start": 1405.22,
+      "end": 1406.88,
+      "en": "or enjoy your food.",
+      "zh": "或者‘好好享用美食’。"
+    },
+    {
+      "start": 1406.88,
+      "end": 1409.48,
+      "en": "Now some problems about needs.",
+      "zh": "现在来看一些关于需求的表达。"
+    },
+    {
+      "start": 1409.48,
+      "end": 1411.32,
+      "en": "I have a problem.",
+      "zh": "我有个问题。"
+    },
+    {
+      "start": 1411.32,
+      "end": 1413.02,
+      "en": "Or I have a question.",
+      "zh": "或者我有个问题。"
+    },
+    {
+      "start": 1413.02,
+      "end": 1415.24,
+      "en": "Very useful in class or a meeting.",
+      "zh": "在课堂上或会议上非常有用。"
+    },
+    {
+      "start": 1415.24,
+      "end": 1418.24,
+      "en": "Yes, and I have a headache.",
+      "zh": "是的，而且我头疼。"
+    },
+    {
+      "start": 1418.24,
+      "end": 1422.28,
+      "en": "For any small illness, have a cold, have a fever,",
+      "zh": "对于任何小毛病，比如感冒、发烧，"
+    },
+    {
+      "start": 1422.28,
+      "end": 1423.78,
+      "en": "have a cough.",
+      "zh": "咳嗽。"
+    },
+    {
+      "start": 1423.78,
+      "end": 1425.9,
+      "en": "If you need something, you can ask,",
+      "zh": "如果你需要什么东西，你可以问，"
+    },
+    {
+      "start": 1425.9,
+      "end": 1427.94,
+      "en": "can I have a glass of water, please?",
+      "zh": "请给我一杯水好吗？"
+    },
+    {
+      "start": 1427.94,
+      "end": 1431.56,
+      "en": "Perfect. Or in the shop. Can I have the bill, please?",
+      "zh": "完美。或者在商店里。请给我账单好吗？"
+    },
+    {
+      "start": 1432.26,
+      "end": 1438.42,
+      "en": "Let's talk about plans. We're having a party. Or we're having guests over tonight.",
+      "zh": "我们来谈谈计划。我们要举办派对。或者今晚我们要招待客人。"
+    },
+    {
+      "start": 1438.62,
+      "end": 1443.62,
+      "en": "Have over means to invite people to your home. And during the party, you ask,",
+      "zh": "Have over 意思是邀请人们到你家里。在派对期间，你问，"
+    },
+    {
+      "start": 1443.62,
+      "end": 1449.14,
+      "en": "Are you having a good time? And hopefully they say, yes, I'm having a great time.",
+      "zh": "你玩得开心吗？希望他们会说，是的，我玩得很开心。"
+    },
+    {
+      "start": 1449.54,
+      "end": 1456.06,
+      "en": "Now some phrases about experience. Have you ever had sushi? That means in your whole life.",
+      "zh": "现在是一些关于经验的短语。你吃过寿司吗？这意味着在你的一生中。"
+    },
+    {
+      "start": 1456.06,
+      "end": 1462.98,
+      "en": "Did you try it a common answer? Yes, I have or no, I haven't or I've never had it",
+      "zh": "你试过吗？常见的回答是：是的，我吃过，或者不，我没吃过，或者我从未吃过。"
+    },
+    {
+      "start": 1463.14,
+      "end": 1467.06,
+      "en": "Never means not one time in your life another one",
+      "zh": "Never 意味着你一生中一次都没有。另一个是"
+    },
+    {
+      "start": 1467.06,
+      "end": 1472.12,
+      "en": "I've had enough this can be for food or for a situation that you want to stop",
+      "zh": "我受够了。这可以用于食物或你想停止的情况。"
+    },
+    {
+      "start": 1472.46,
+      "end": 1477.54,
+      "en": "Like stop talking, please. I've had enough. Let's do some past phrases",
+      "zh": "比如请停止说话。我受够了。让我们做一些过去式的短语。"
+    },
+    {
+      "start": 1477.54,
+      "end": 1481.7,
+      "en": "I had a dream last night or I had a great time yesterday",
+      "zh": "我昨晚做了一个梦，或者我昨天玩得很开心。"
+    },
+    {
+      "start": 1481.7,
+      "end": 1484.7,
+      "en": "We use had for finished past events.",
+      "zh": "我们使用 had 来表示已完成的过去事件。"
+    },
+    {
+      "start": 1484.7,
+      "end": 1489.7,
+      "en": "And a very useful past phrase, I had to for past obligation.",
+      "zh": "还有一个非常实用的过去式短语，I had to 表示过去的义务。"
+    },
+    {
+      "start": 1489.7,
+      "end": 1492.7,
+      "en": "I had to call my mom yesterday.",
+      "zh": "我昨天不得不给我妈妈打电话。"
+    },
+    {
+      "start": 1492.7,
+      "end": 1496.7,
+      "en": "Right, not I musted, we say I had to.",
+      "zh": "对，不是 I musted，我们说 I had to。"
+    },
+    {
+      "start": 1496.7,
+      "end": 1498.7,
+      "en": "Future phrases are important too.",
+      "zh": "将来时的短语也很重要。"
+    },
+    {
+      "start": 1498.7,
+      "end": 1499.7,
+      "en": "I'll have a look.",
+      "zh": "我会看一下。"
+    },
+    {
+      "start": 1499.7,
+      "end": 1502.7,
+      "en": "That means I will check or examine something.",
+      "zh": "这意味着我会检查或查看某事。"
+    },
+    {
+      "start": 1502.7,
+      "end": 1504.7,
+      "en": "Like, I can't find my phone.",
+      "zh": "比如，我找不到我的手机了。"
+    },
+    {
+      "start": 1504.7,
+      "end": 1506.7,
+      "en": "I'll have a look under the sofa.",
+      "zh": "我去沙发底下看看。"
+    },
+    {
+      "start": 1506.7,
+      "end": 1513.64,
+      "en": "sofa. Also, I'm going to have a shower for immediate future plans. And an offer. Will",
+      "zh": "沙发。另外，我打算去洗个澡，用于接下来的计划。还有一个提议。你要喝点茶吗？好的，来一杯，谢谢。有些短语是固定搭配。"
+    },
+    {
+      "start": 1513.64,
+      "end": 1519.48,
+      "en": "you have some tea? Yes, I'll have a cup, thank you. Some phrases are fixed expressions.",
+      "zh": "请坐。这是说“坐下”的礼貌方式。猜猜看。意思是试着猜一下。"
+    },
+    {
+      "start": 1519.48,
+      "end": 1525.44,
+      "en": "Have a seat. It's a polite way to say sit down. Have a guess. It means try to guess.",
+      "zh": "我们休息一下吧。当你很累时这很重要。还有咱们聊聊天吧，也就是我们现在正在做的事。"
+    },
+    {
+      "start": 1525.44,
+      "end": 1530.88,
+      "en": "Let's have a break. Very important when you're tired. And let's have a chat, which is what",
+      "zh": "与“have got”连用时。在对话中，我们经常"
+    },
+    {
+      "start": 1530.88,
+      "end": 1535.52,
+      "en": "we're doing now. Freezes with have got. In conversation, we often",
+      "zh": "说“我有了”而不是“我有”。"
+    },
+    {
+      "start": 1535.52,
+      "end": 1538.74,
+      "en": "say I've got instead of I have.",
+      "zh": "所以“我有了份新工作”和“我有份新工作”意思一样。"
+    },
+    {
+      "start": 1538.74,
+      "end": 1543.38,
+      "en": "So I've got a new job means the same as I have a new job.",
+      "zh": "疑问句形式是，“你有笔吗？”"
+    },
+    {
+      "start": 1543.38,
+      "end": 1545.82,
+      "en": "The question form is, have you got a pen?",
+      "zh": "是的，我有。"
+    },
+    {
+      "start": 1545.82,
+      "end": 1547.7,
+      "en": "Yes, I've got one.",
+      "zh": "但在美式英语中，他们通常直接说，“你有笔吗？”"
+    },
+    {
+      "start": 1547.7,
+      "end": 1551.94,
+      "en": "But in American English, they often just say, do you have a pen?",
+      "zh": "一些关于关系或情感的短语，“我拥有你”。"
+    },
+    {
+      "start": 1551.94,
+      "end": 1557.34,
+      "en": "Some phrases about relationships or feelings, I have you.",
+      "zh": "这意味着你在我生活中，我很感激你。"
+    },
+    {
+      "start": 1557.34,
+      "end": 1560.62,
+      "en": "That means you are in my life and I appreciate you.",
+      "zh": "真贴心。"
+    },
+    {
+      "start": 1560.62,
+      "end": 1562.02,
+      "en": "That's sweet.",
+      "zh": "所以“我有种感觉”意思是我觉得或怀疑某事。"
+    },
+    {
+      "start": 1562.02,
+      "end": 1566.54,
+      "en": "So I have a feeling means I think or suspect something.",
+      "zh": "我预感要下雨。"
+    },
+    {
+      "start": 1566.54,
+      "end": 1568.74,
+      "en": "I have a feeling it will rain.",
+      "zh": "还有我挺你。"
+    },
+    {
+      "start": 1568.74,
+      "end": 1571.18,
+      "en": "And I have your back.",
+      "zh": "这是一种强烈表达“我支持你”或“我会帮你”的方式。"
+    },
+    {
+      "start": 1571.18,
+      "end": 1575.9,
+      "en": "It's a strong way to say I support you or I will help you.",
+      "zh": "商务或正式短语，“我十点有个会”。"
+    },
+    {
+      "start": 1575.9,
+      "end": 1579.68,
+      "en": "Business or formal phrases, I have a meeting at 10.",
+      "zh": "我们达成了协议。"
+    },
+    {
+      "start": 1579.68,
+      "end": 1581.42,
+      "en": "We have an agreement.",
+      "zh": "这意味着我们达成一致。"
+    },
+    {
+      "start": 1581.42,
+      "end": 1583.14,
+      "en": "That means we agree.",
+      "zh": "公司遇到了问题。"
+    },
+    {
+      "start": 1583.14,
+      "end": 1584.98,
+      "en": "The company has a problem.",
+      "zh": "他们必须找到解决方案。"
+    },
+    {
+      "start": 1584.98,
+      "end": 1587.74,
+      "en": "They have to find a solution.",
+      "zh": "日常聊天短语。"
+    },
+    {
+      "start": 1587.74,
+      "end": 1589.48,
+      "en": "Everyday chat phrases.",
+      "zh": "你早餐吃什么？"
+    },
+    {
+      "start": 1589.48,
+      "end": 1590.94,
+      "en": "What do you have for breakfast?",
+      "zh": "你早餐吃什么？"
+    },
+    {
+      "start": 1590.94,
+      "end": 1593.7,
+      "en": "I usually have coffee and toast.",
+      "zh": "我通常喝咖啡、吃吐司。"
+    },
+    {
+      "start": 1593.7,
+      "end": 1596.5,
+      "en": "At a restaurant, I'll have the fish.",
+      "zh": "在餐馆里，我会点鱼。"
+    },
+    {
+      "start": 1596.5,
+      "end": 1600.34,
+      "en": "And if it's gone, do you have any more bread?",
+      "zh": "如果鱼卖完了，你们还有面包吗？"
+    },
+    {
+      "start": 1600.34,
+      "end": 1601.7,
+      "en": "Phrases about time.",
+      "zh": "关于时间的短语。"
+    },
+    {
+      "start": 1601.7,
+      "end": 1604.98,
+      "en": "I have time, or I don't have time.",
+      "zh": "我有时间，或者我没时间。"
+    },
+    {
+      "start": 1604.98,
+      "end": 1606.5,
+      "en": "Do you have a minute?",
+      "zh": "你有空吗？"
+    },
+    {
+      "start": 1606.5,
+      "end": 1609.1,
+      "en": "Means can I talk to you for a short time?",
+      "zh": "意思是：我能和你简短聊几句吗？"
+    },
+    {
+      "start": 1609.1,
+      "end": 1611.06,
+      "en": "And I have a lot of work to do.",
+      "zh": "我有很多工作要做。"
+    },
+    {
+      "start": 1611.06,
+      "end": 1612.42,
+      "en": "We all say that.",
+      "zh": "我们大家都这么说。"
+    },
+    {
+      "start": 1612.42,
+      "end": 1613.98,
+      "en": "Some negative phrases.",
+      "zh": "一些否定短语。"
+    },
+    {
+      "start": 1613.98,
+      "end": 1615.86,
+      "en": "I don't have any money.",
+      "zh": "我身上没钱。"
+    },
+    {
+      "start": 1615.86,
+      "end": 1618.5,
+      "en": "I haven't had any sleep.",
+      "zh": "我还没睡过觉。"
+    },
+    {
+      "start": 1618.5,
+      "end": 1620.18,
+      "en": "That means you didn't sleep.",
+      "zh": "意思是你没睡觉。"
+    },
+    {
+      "start": 1620.18,
+      "end": 1624.06,
+      "en": "I haven't had a chance means I didn't have the opportunity.",
+      "zh": "“I haven't had a chance”意思是我没有机会。"
+    },
+    {
+      "start": 1624.06,
+      "end": 1625.82,
+      "en": "Positive phrases.",
+      "zh": "肯定短语。"
+    },
+    {
+      "start": 1625.82,
+      "end": 1627.42,
+      "en": "I have good news.",
+      "zh": "我有好消息。"
+    },
+    {
+      "start": 1627.42,
+      "end": 1629.46,
+      "en": "I have a surprise for you.",
+      "zh": "我有个惊喜给你。"
+    },
+    {
+      "start": 1629.46,
+      "end": 1631.22,
+      "en": "We have plenty of time.",
+      "zh": "我们时间很充裕。"
+    },
+    {
+      "start": 1631.22,
+      "end": 1633.22,
+      "en": "That means we have a lot of time.",
+      "zh": "意思是：我们有很多时间。"
+    },
+    {
+      "start": 1633.22,
+      "end": 1634.22,
+      "en": "No hurry.",
+      "zh": "不着急。"
+    },
+    {
+      "start": 1634.22,
+      "end": 1635.62,
+      "en": "And a hopeful one.",
+      "zh": "再来一个充满希望的短语。"
+    },
+    {
+      "start": 1635.62,
+      "end": 1637.54,
+      "en": "You have a bright future.",
+      "zh": "你前途光明。"
+    },
+    {
+      "start": 1637.54,
+      "end": 1639.5,
+      "en": "Finally some advice phrases.",
+      "zh": "最后是一些建议类的短语。"
+    },
+    {
+      "start": 1639.5,
+      "end": 1641.18,
+      "en": "You have to try this cake.",
+      "zh": "你一定要尝尝这个蛋糕。"
+    },
+    {
+      "start": 1641.18,
+      "end": 1642.42,
+      "en": "It's so good.",
+      "zh": "太好吃了。"
+    },
+    {
+      "start": 1642.42,
+      "end": 1645.34,
+      "en": "You should have a rest if someone looks tired.",
+      "zh": "如果某人看起来很累，你应该让他休息一下。"
+    },
+    {
+      "start": 1645.34,
+      "end": 1650.98,
+      "en": "the most important one for learners, you have to practice every day.",
+      "zh": "对学习者来说最重要的一点是，你必须每天练习。"
+    },
+    {
+      "start": 1650.98,
+      "end": 1652.94,
+      "en": "And we say, we have faith in you.",
+      "zh": "我们会说，我们对你有信心。"
+    },
+    {
+      "start": 1652.94,
+      "end": 1654.46,
+      "en": "We believe you can do it.",
+      "zh": "我们相信你能做到。"
+    },
+    {
+      "start": 1654.46,
+      "end": 1657.5,
+      "en": "Wow, we said so many phrases, Jack.",
+      "zh": "哇，我们说了这么多短语，杰克。"
+    },
+    {
+      "start": 1657.5,
+      "end": 1660.1,
+      "en": "We did, and we use them every single day.",
+      "zh": "是啊，而且我们每天都用它们。"
+    },
+    {
+      "start": 1660.1,
+      "end": 1665.46,
+      "en": "The key is to listen for these phrases in movies and conversations and try to use one",
+      "zh": "关键在于在电影和对话中留意这些短语，并尝试自己使用一两个。"
+    },
+    {
+      "start": 1665.46,
+      "end": 1667.1,
+      "en": "or two yourself.",
+      "zh": "从简单的开始，比如‘祝你有美好的一天’和‘我得走了’。"
+    },
+    {
+      "start": 1667.1,
+      "end": 1671.26,
+      "en": "Start with the easy ones, like, have a good day, and I have to go.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1671.26,
+      "end": 1672.26,
+      "en": "Exactly.",
+      "zh": "小步前进。"
+    },
+    {
+      "start": 1672.26,
+      "end": 1673.26,
+      "en": "Small steps.",
+      "zh": "你很快就会把它们都记在脑子里。"
+    },
+    {
+      "start": 1673.26,
+      "end": 1675.74,
+      "en": "You will have them all in your memory soon.",
+      "zh": "我觉得我们的观众今天学到了很多。"
+    },
+    {
+      "start": 1675.74,
+      "end": 1677.82,
+      "en": "I think our viewers have learned a lot today.",
+      "zh": "我也有同感。"
+    },
+    {
+      "start": 1677.82,
+      "end": 1679.94,
+      "en": "I have the same feeling.",
+      "zh": "让我们进入词汇复习环节。"
+    },
+    {
+      "start": 1679.94,
+      "end": 1683.02,
+      "en": "Let's move on to our vocabulary review.",
+      "zh": "既然我们练习了这么多句子，我想我们应该解释一些关键词和短语，那些有点特别的。"
+    },
+    {
+      "start": 1683.02,
+      "end": 1687.5,
+      "en": "Now that we've practiced so many sentences, I think we should explain some of the key",
+      "zh": "好主意，杰克。"
+    },
+    {
+      "start": 1687.5,
+      "end": 1691.58,
+      "en": "words and phrases, the ones that are a little special.",
+      "zh": "我们自然地过一遍吧，就像在聊天一样。"
+    },
+    {
+      "start": 1691.58,
+      "end": 1693.34,
+      "en": "That's a great idea, Jack.",
+      "zh": "你先来。"
+    },
+    {
+      "start": 1693.34,
+      "end": 1695.78,
+      "en": "Let's go through them naturally, like we're just talking.",
+      "zh": "好的。"
+    },
+    {
+      "start": 1695.78,
+      "end": 1696.78,
+      "en": "You start.",
+      "zh": "首先，人们经常说‘have got’。"
+    },
+    {
+      "start": 1696.78,
+      "end": 1697.78,
+      "en": "Okay.",
+      "zh": "它到底是什么意思？"
+    },
+    {
+      "start": 1697.78,
+      "end": 1700.78,
+      "en": "First, people often say, have got.",
+      "zh": "用得很多啊。啊，‘have got’。它的意思和表示拥有的‘have’完全一样。只是"
+    },
+    {
+      "start": 1700.78,
+      "end": 1702.42,
+      "en": "What does that really mean?",
+      "zh": "在日常英式英语中更常见。例如，‘I have got a new phone’和‘I have a new phone’"
+    },
+    {
+      "start": 1702.42,
+      "end": 1710.22,
+      "en": "use it a lot. Ah, have got. It means exactly the same as have for possession. It's just",
+      "zh": "这个用法很常见。啊，还有 have got。它的意思和表示拥有的 have 完全一样。它只是"
+    },
+    {
+      "start": 1710.22,
+      "end": 1716.14,
+      "en": "more common in everyday British speech. For example, I have got a new phone is the same",
+      "zh": "在日常英式英语中更常用。例如，I have got a new phone 和"
+    },
+    {
+      "start": 1716.14,
+      "end": 1724.66,
+      "en": "as I have a new phone. I see. So she has got blue eyes. We have got time. It's for things",
+      "zh": "因为我换了新手机。我明白了。所以她有蓝眼睛。我们有时间。这是用于表示所属或状态的。"
+    },
+    {
+      "start": 1724.66,
+      "end": 1732.38,
+      "en": "you own or states. Yes, but a little tip, we don't usually use have got in the past.",
+      "zh": "是的，不过一个小提示，我们通常不在过去时使用 have got。"
+    },
+    {
+      "start": 1732.38,
+      "end": 1734.72,
+      "en": "We don't say, I had got.",
+      "zh": "我们不说 I had got。"
+    },
+    {
+      "start": 1734.72,
+      "end": 1736.93,
+      "en": "We just say, I had.",
+      "zh": "我们只说 I had。"
+    },
+    {
+      "start": 1736.93,
+      "end": 1738.09,
+      "en": "Good tip.",
+      "zh": "好提示。"
+    },
+    {
+      "start": 1738.09,
+      "end": 1739.65,
+      "en": "Next one, have to.",
+      "zh": "下一个，have to。"
+    },
+    {
+      "start": 1739.65,
+      "end": 1741.33,
+      "en": "This is a big one.",
+      "zh": "这个很重要。"
+    },
+    {
+      "start": 1741.33,
+      "end": 1742.33,
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "start": 1742.33,
+      "end": 1745.73,
+      "en": "Have to expresses necessity or obligation.",
+      "zh": "Have to 表示必要或义务。"
+    },
+    {
+      "start": 1745.73,
+      "end": 1747.65,
+      "en": "It means something is necessary.",
+      "zh": "意思是某事是必要的。"
+    },
+    {
+      "start": 1747.65,
+      "end": 1749.57,
+      "en": "I have to finish my work.",
+      "zh": "我必须完成我的工作。"
+    },
+    {
+      "start": 1749.57,
+      "end": 1753.89,
+      "en": "It's like must, but more common for everyday rules and needs.",
+      "zh": "它像 must，但更常用于日常规则和需要。"
+    },
+    {
+      "start": 1753.89,
+      "end": 1759.17,
+      "en": "So if it's a rule, I say, you have to wear a seatbelt in the car.",
+      "zh": "所以如果是规定，我会说，在车里你必须系安全带。"
+    },
+    {
+      "start": 1759.17,
+      "end": 1760.33,
+      "en": "Exactly.",
+      "zh": "没错。"
+    },
+    {
+      "start": 1760.33,
+      "end": 1762.91,
+      "en": "And in the past, it becomes had to.",
+      "zh": "在过去时中，它变成 had to。"
+    },
+    {
+      "start": 1762.91,
+      "end": 1766.09,
+      "en": "Yesterday, I had to visit the doctor.",
+      "zh": "昨天，我不得不去看医生。"
+    },
+    {
+      "start": 1766.09,
+      "end": 1768.17,
+      "en": "And the negative is important.",
+      "zh": "否定形式也很重要。"
+    },
+    {
+      "start": 1768.17,
+      "end": 1771.21,
+      "en": "Don't have to means it's not necessary.",
+      "zh": "Don't have to 表示没有必要。"
+    },
+    {
+      "start": 1771.21,
+      "end": 1773.37,
+      "en": "You don't have to pay for water here.",
+      "zh": "你在这里不必为水付费。"
+    },
+    {
+      "start": 1773.37,
+      "end": 1774.37,
+      "en": "It's free.",
+      "zh": "水是免费的。"
+    },
+    {
+      "start": 1774.37,
+      "end": 1775.37,
+      "en": "Perfect.",
+      "zh": "完美。"
+    },
+    {
+      "start": 1775.37,
+      "end": 1779.45,
+      "en": "That's different from mustn't, which means it's forbidden.",
+      "zh": "这与 mustn't 不同，mustn't 表示禁止。"
+    },
+    {
+      "start": 1779.45,
+      "end": 1782.28,
+      "en": "Have to is about rules and need.",
+      "zh": "Have to 是关于规则和需求的。"
+    },
+    {
+      "start": 1782.28,
+      "end": 1785.0,
+      "en": "Now a fun one, have a look.",
+      "zh": "现在来一个有趣的，have a look。"
+    },
+    {
+      "start": 1785.0,
+      "end": 1786.08,
+      "en": "What does that mean?",
+      "zh": "那是什么意思？"
+    },
+    {
+      "start": 1786.08,
+      "end": 1787.64,
+      "en": "It sounds simple.",
+      "zh": "听起来很简单。"
+    },
+    {
+      "start": 1787.64,
+      "end": 1790.16,
+      "en": "Have a look is a very common phrase.",
+      "zh": "\"Have a look\" 是一个非常常用的短语。"
+    },
+    {
+      "start": 1790.16,
+      "end": 1794.0,
+      "en": "It means to look at something, usually quickly or casually.",
+      "zh": "它的意思是看某物，通常是快速或随意地看一眼。"
+    },
+    {
+      "start": 1794.0,
+      "end": 1795.84,
+      "en": "Can I have a look at your magazine?",
+      "zh": "我能看看你的杂志吗？"
+    },
+    {
+      "start": 1795.84,
+      "end": 1798.64,
+      "en": "It's softer than just saying, can I look?",
+      "zh": "它比直接说\"can I look\"更委婉。"
+    },
+    {
+      "start": 1798.64,
+      "end": 1803.32,
+      "en": "So if I can't find my keys, I say, I'll have a look in the kitchen.",
+      "zh": "所以如果我找不到钥匙，我会说，我去厨房看看。"
+    },
+    {
+      "start": 1803.32,
+      "end": 1804.44,
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "start": 1804.44,
+      "end": 1806.56,
+      "en": "And you can also say, take a look.",
+      "zh": "你也可以说\"take a look\"。"
+    },
+    {
+      "start": 1806.56,
+      "end": 1808.16,
+      "en": "They're very similar.",
+      "zh": "它们非常相似。"
+    },
+    {
+      "start": 1808.16,
+      "end": 1809.08,
+      "en": "Got it.",
+      "zh": "明白了。"
+    },
+    {
+      "start": 1809.08,
+      "end": 1811.44,
+      "en": "What about have a go?",
+      "zh": "那\"have a go\"呢？"
+    },
+    {
+      "start": 1811.44,
+      "end": 1815.4,
+      "en": "Have a go means to try something, to attempt it.",
+      "zh": "\"Have a go\"的意思是尝试某事，去试一试。"
+    },
+    {
+      "start": 1815.4,
+      "end": 1816.84,
+      "en": "That video game looks fun.",
+      "zh": "那个电子游戏看起来很有趣。"
+    },
+    {
+      "start": 1816.84,
+      "end": 1817.96,
+      "en": "Can I have a go?",
+      "zh": "我能玩一下吗？"
+    },
+    {
+      "start": 1817.96,
+      "end": 1819.68,
+      "en": "It's very encouraging.",
+      "zh": "这听起来很有鼓励性。"
+    },
+    {
+      "start": 1819.68,
+      "end": 1824.56,
+      "en": "So a teacher might say, don't be afraid, have a go at answering the question.",
+      "zh": "所以老师可能会说，别害怕，试着回答这个问题。"
+    },
+    {
+      "start": 1824.56,
+      "end": 1827.92,
+      "en": "Exactly, it's a supportive phrase.",
+      "zh": "没错，这是一个表示支持的短语。"
+    },
+    {
+      "start": 1827.92,
+      "end": 1829.64,
+      "en": "Let's talk about meals.",
+      "zh": "我们来谈谈用餐。"
+    },
+    {
+      "start": 1829.64,
+      "end": 1833.96,
+      "en": "We always say have breakfast, have lunch, have dinner.",
+      "zh": "我们总是说\"have breakfast\"（吃早餐），\"have lunch\"（吃午餐），\"have dinner\"（吃晚餐）。"
+    },
+    {
+      "start": 1833.96,
+      "end": 1835.46,
+      "en": "Why have?",
+      "zh": "为什么用\"have\"呢？"
+    },
+    {
+      "start": 1835.46,
+      "end": 1836.68,
+      "en": "Good question.",
+      "zh": "好问题。"
+    },
+    {
+      "start": 1836.68,
+      "end": 1839.8,
+      "en": "With meals, we use have as the standard verb.",
+      "zh": "在用餐方面，我们使用\"have\"作为标准动词。"
+    },
+    {
+      "start": 1839.8,
+      "end": 1841.68,
+      "en": "It means to eat that meal.",
+      "zh": "它的意思是吃那顿饭。"
+    },
+    {
+      "start": 1841.68,
+      "end": 1843.96,
+      "en": "I have breakfast at 7 a.m.",
+      "zh": "我早上7点吃早餐。"
+    },
+    {
+      "start": 1843.96,
+      "end": 1845.66,
+      "en": "Let's have dinner together.",
+      "zh": "我们一起吃晚餐吧。"
+    },
+    {
+      "start": 1845.66,
+      "end": 1851.58,
+      "en": "We don't usually say I eat dinner unless we want to be very specific about the action.",
+      "zh": "我们通常不说“我吃晚饭”，除非我们想特别强调这个动作。"
+    },
+    {
+      "start": 1851.58,
+      "end": 1853.98,
+      "en": "And for drinks, have a coffee?",
+      "zh": "对于饮料，比如喝咖啡？"
+    },
+    {
+      "start": 1853.98,
+      "end": 1855.1,
+      "en": "Yes!",
+      "zh": "对！"
+    },
+    {
+      "start": 1855.1,
+      "end": 1858.78,
+      "en": "Have a coffee, have a glass of water, it's the same idea.",
+      "zh": "喝咖啡、喝一杯水，道理是一样的。"
+    },
+    {
+      "start": 1858.78,
+      "end": 1861.86,
+      "en": "So have can mean to consume?",
+      "zh": "所以“have”可以表示“吃/喝”吗？"
+    },
+    {
+      "start": 1861.86,
+      "end": 1863.42,
+      "en": "In a way, yes.",
+      "zh": "从某种意义上说，是的。"
+    },
+    {
+      "start": 1863.42,
+      "end": 1867.54,
+      "en": "Now a very important social phrase, have someone over.",
+      "zh": "现在来学一个非常重要的社交短语：have someone over。"
+    },
+    {
+      "start": 1867.54,
+      "end": 1871.7,
+      "en": "Oh yes, we say we're having friends over tonight.",
+      "zh": "哦对，我们会说“我们今晚要请朋友来家里”。"
+    },
+    {
+      "start": 1871.7,
+      "end": 1877.7,
+      "en": "Right. Have over means to invite people to your home as guests. We had the neighbors over last",
+      "zh": "没错。“have over”意思是邀请别人到家里做客。比如我们上周末请了邻居来家里。"
+    },
+    {
+      "start": 1877.7,
+      "end": 1884.98,
+      "en": "weekend. That makes sense. It's different from visit. Visit is more general. Have over is specifically",
+      "zh": "这说得通。它和“visit”不同。“visit”更笼统，“have over”特指"
+    },
+    {
+      "start": 1884.98,
+      "end": 1892.1,
+      "en": "at your house. What about have a good time? We said it earlier. Have a good time means to enjoy",
+      "zh": "在你家里。那“have a good time”呢？我们之前提过。“have a good time”意思是"
+    },
+    {
+      "start": 1892.1,
+      "end": 1897.3,
+      "en": "yourself. It's a wish for enjoyment. I hope you have a good time at the concert. And the past",
+      "zh": "玩得开心。这是一种对享受的祝愿。比如“希望你在音乐会上玩得开心”。还有它的过去"
+    },
+    {
+      "start": 1897.3,
+      "end": 1899.42,
+      "en": "Last version, did you have a good time?",
+      "zh": "式，你问“你玩得开心吗？”"
+    },
+    {
+      "start": 1899.42,
+      "end": 1900.42,
+      "en": "Perfect.",
+      "zh": "完美。"
+    },
+    {
+      "start": 1900.42,
+      "end": 1901.82,
+      "en": "It's a set phrase.",
+      "zh": "这是一个固定搭配。"
+    },
+    {
+      "start": 1901.82,
+      "end": 1907.38,
+      "en": "Similarly, have fun is a very common goodbye when someone is going to do something enjoyable.",
+      "zh": "同样，“have fun”也是非常常见的告别语，当某人要去享受某事时。"
+    },
+    {
+      "start": 1907.38,
+      "end": 1910.18,
+      "en": "Okay, now a confusing one.",
+      "zh": "好的，现在来学一个容易混淆的。"
+    },
+    {
+      "start": 1910.18,
+      "end": 1914.22,
+      "en": "Have got to or gotta, like I have gotta go.",
+      "zh": "“have got to”或者口语中的“gotta”，比如“我非得走了”。"
+    },
+    {
+      "start": 1914.22,
+      "end": 1918.58,
+      "en": "Ah, have got to is a stronger form of have to.",
+      "zh": "啊，“have got to”是“have to”的更强形式。"
+    },
+    {
+      "start": 1918.58,
+      "end": 1921.14,
+      "en": "It's for strong necessity or a feeling.",
+      "zh": "它用于表达强烈的必要性或感受。"
+    },
+    {
+      "start": 1921.14,
+      "end": 1923.42,
+      "en": "I have got to see that new movie.",
+      "zh": "我非得去看那部新电影。"
+    },
+    {
+      "start": 1923.42,
+      "end": 1926.14,
+      "en": "It shows more excitement or urgency.",
+      "zh": "它表现出更多的兴奋或紧迫感。"
+    },
+    {
+      "start": 1926.14,
+      "end": 1928.9,
+      "en": "In fast speech, it becomes, I gotta go.",
+      "zh": "在快速说话时，它变成“我 gotta go”。"
+    },
+    {
+      "start": 1928.9,
+      "end": 1931.34,
+      "en": "So it's informal and emotional?",
+      "zh": "所以它是非正式且带有情感色彩的？"
+    },
+    {
+      "start": 1931.34,
+      "end": 1933.5,
+      "en": "Yes, very much.",
+      "zh": "是的，非常如此。"
+    },
+    {
+      "start": 1933.5,
+      "end": 1934.82,
+      "en": "It's for spoken English.",
+      "zh": "这是为了练习口语。"
+    },
+    {
+      "start": 1934.82,
+      "end": 1937.74,
+      "en": "You wouldn't write gotta in a formal letter.",
+      "zh": "你在正式信函里可不会写 gotta。"
+    },
+    {
+      "start": 1937.74,
+      "end": 1939.26,
+      "en": "Let's do a few more.",
+      "zh": "我们再练几个。"
+    },
+    {
+      "start": 1939.26,
+      "end": 1940.62,
+      "en": "Have a word with.",
+      "zh": "have a word with"
+    },
+    {
+      "start": 1940.62,
+      "end": 1941.9,
+      "en": "What does that mean?",
+      "zh": "这是什么意思？"
+    },
+    {
+      "start": 1941.9,
+      "end": 1946.54,
+      "en": "Have a word with means to talk to someone briefly, usually about something specific",
+      "zh": "have a word with 意思是简短地和某人谈话，通常是为了某件具体的事"
+    },
+    {
+      "start": 1946.54,
+      "end": 1948.5,
+      "en": "or sometimes a problem.",
+      "zh": "或者有时是为了某个问题。"
+    },
+    {
+      "start": 1948.5,
+      "end": 1951.9,
+      "en": "I need to have a word with my boss about my schedule.",
+      "zh": "我需要跟老板谈谈我的排班。"
+    },
+    {
+      "start": 1951.9,
+      "end": 1954.74,
+      "en": "So it's a short, serious talk?",
+      "zh": "所以是简短、严肃的谈话？"
+    },
+    {
+      "start": 1954.74,
+      "end": 1958.06,
+      "en": "Then yes, it implies the talk has a purpose.",
+      "zh": "没错，它暗示谈话是有目的的。"
+    },
+    {
+      "start": 1958.06,
+      "end": 1960.34,
+      "en": "Next, have in mind.",
+      "zh": "接下来是 have in mind。"
+    },
+    {
+      "start": 1960.34,
+      "end": 1964.9,
+      "en": "Have in mind means to be thinking of a specific idea or thing.",
+      "zh": "have in mind 意思是心里想着某个特定的想法或东西。"
+    },
+    {
+      "start": 1964.9,
+      "end": 1968.82,
+      "en": "What do you have in mind for dinner means what are you thinking about for dinner?",
+      "zh": "What do you have in mind for dinner 是什么意思？就是你想好晚餐吃什么了吗？"
+    },
+    {
+      "start": 1968.82,
+      "end": 1972.06,
+      "en": "Or I have a perfect present in mind for her.",
+      "zh": "或者：I have a perfect present in mind for her.（我心里已经为她想好了一个完美的礼物。）"
+    },
+    {
+      "start": 1972.06,
+      "end": 1973.06,
+      "en": "I see.",
+      "zh": "我明白了。"
+    },
+    {
+      "start": 1973.06,
+      "end": 1975.9,
+      "en": "It's about a thought or plan inside your head.",
+      "zh": "这是指脑子里的想法或计划。"
+    },
+    {
+      "start": 1975.9,
+      "end": 1980.06,
+      "en": "What about have on, like what do you have on tomorrow?",
+      "zh": "那 have on 呢？比如 what do you have on tomorrow？"
+    },
+    {
+      "start": 1980.06,
+      "end": 1981.58,
+      "en": "That's a great one.",
+      "zh": "这个例子举得好。"
+    },
+    {
+      "start": 1981.58,
+      "end": 1985.82,
+      "en": "Have on in that context means to have planned, to have scheduled.",
+      "zh": "在这种语境下，have on 意思是已计划好、已安排。"
+    },
+    {
+      "start": 1985.82,
+      "end": 1987.94,
+      "en": "I have a lot on this week.",
+      "zh": "I have a lot on this week.（我这周安排了很多事。）"
+    },
+    {
+      "start": 1987.94,
+      "end": 1991.5,
+      "en": "It means I'm busy, I have many appointments.",
+      "zh": "意思是我很忙，有很多预约。"
+    },
+    {
+      "start": 1991.5,
+      "end": 1996.66,
+      "en": "And for clothes, what do you have on can also mean what are you wearing?",
+      "zh": "至于衣服，what do you have on 也可以问你在穿什么？"
+    },
+    {
+      "start": 1996.66,
+      "end": 1997.66,
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "start": 1997.66,
+      "end": 1999.18,
+      "en": "English is funny.",
+      "zh": "英语真有趣。"
+    },
+    {
+      "start": 1999.18,
+      "end": 2000.58,
+      "en": "Context is everything.",
+      "zh": "语境就是一切。"
+    },
+    {
+      "start": 2000.58,
+      "end": 2002.9,
+      "en": "She has on a red dress.",
+      "zh": "她穿着一件红裙子。"
+    },
+    {
+      "start": 2002.9,
+      "end": 2004.46,
+      "en": "Means she is wearing it.",
+      "zh": "意思是她正穿着它。"
+    },
+    {
+      "start": 2004.46,
+      "end": 2007.22,
+      "en": "Here's a phrase with a different meaning.",
+      "zh": "这里有个短语意思不同。"
+    },
+    {
+      "start": 2007.22,
+      "end": 2008.74,
+      "en": "Have it in for someone.",
+      "zh": "对某人有意见。"
+    },
+    {
+      "start": 2008.74,
+      "end": 2010.82,
+      "en": "That sounds strange.",
+      "zh": "这听起来很奇怪。"
+    },
+    {
+      "start": 2010.82,
+      "end": 2016.74,
+      "en": "It does. Have it in for someone is an idiom. It means to be determined to criticize or",
+      "zh": "确实如此。\"对某人有意见\"是个习语。意思是决心批评或"
+    },
+    {
+      "start": 2016.74,
+      "end": 2022.5,
+      "en": "cause trouble for that person. I think the boss has it in for me. He always criticizes",
+      "zh": "给那个人找麻烦。我觉得老板对我有意见。他总是批评"
+    },
+    {
+      "start": 2022.5,
+      "end": 2023.5,
+      "en": "my work.",
+      "zh": "我的工作。"
+    },
+    {
+      "start": 2023.5,
+      "end": 2026.74,
+      "en": "So it's negative. It means to have a grudge.",
+      "zh": "所以这是负面的。意思是怀恨在心。"
+    },
+    {
+      "start": 2026.74,
+      "end": 2033.62,
+      "en": "Yes. Now a positive one. Have a way with. She has a way with animals. It means she's",
+      "zh": "没错。现在来个正面的。\"擅长于\"。她天生擅长与动物相处。意思是她"
+    },
+    {
+      "start": 2033.62,
+      "end": 2036.66,
+      "en": "naturally good at handling or understanding them.",
+      "zh": "天生就善于处理或理解它们。"
+    },
+    {
+      "start": 2036.66,
+      "end": 2041.46,
+      "en": "That's nice. He has a way with words. He speaks or writes well.",
+      "zh": "这很好。他擅长用词。他说话或写作很好。"
+    },
+    {
+      "start": 2041.46,
+      "end": 2045.96,
+      "en": "Let's explain have-back. Can I have my book back?",
+      "zh": "我们来解释一下\"要回\"。我能把我的书要回来吗？"
+    },
+    {
+      "start": 2045.96,
+      "end": 2049.26,
+      "en": "Have-back means to get something returned to you.",
+      "zh": "\"要回\"意思是把东西拿回来。"
+    },
+    {
+      "start": 2049.26,
+      "end": 2051.96,
+      "en": "I need to have my keys back by tomorrow.",
+      "zh": "我明天之前得把钥匙要回来。"
+    },
+    {
+      "start": 2051.96,
+      "end": 2055.36,
+      "en": "The structure is usually have-something-back.",
+      "zh": "结构通常是\"把某物要回来\"。"
+    },
+    {
+      "start": 2055.36,
+      "end": 2058.96,
+      "en": "Okay. And the last few, have-a-say.",
+      "zh": "好的。还有最后几个，\"发表意见\"。"
+    },
+    {
+      "start": 2058.96,
+      "end": 2064.86,
+      "en": "Have-a-say means to have the right or opportunity to give your opinion in a decision.",
+      "zh": "\"发表意见\"意思是有权利或机会在决定中发表你的看法。"
+    },
+    {
+      "start": 2064.86,
+      "end": 2067.74,
+      "en": "Everyone should have a say in where we go for dinner.",
+      "zh": "每个人在决定去哪里吃晚饭时都应该有发言权。"
+    },
+    {
+      "start": 2067.74,
+      "end": 2072.94,
+      "en": "So it's about having an opinion that matters and have a feeling.",
+      "zh": "所以这是关于拥有重要的意见，还有\"有感觉\"。"
+    },
+    {
+      "start": 2072.94,
+      "end": 2077.82,
+      "en": "Have a feeling means to suspect something, to have an intuition.",
+      "zh": "\"有感觉\"意思是怀疑某事，有直觉。"
+    },
+    {
+      "start": 2077.82,
+      "end": 2080.3,
+      "en": "I have a feeling it's going to rain.",
+      "zh": "我预感要下雨了。"
+    },
+    {
+      "start": 2080.3,
+      "end": 2083.34,
+      "en": "It's not a fact, just a thought in your gut.",
+      "zh": "这不是事实，只是你直觉里的想法。"
+    },
+    {
+      "start": 2083.34,
+      "end": 2087.5,
+      "en": "I use that a lot. I have a feeling this lesson is helping me.",
+      "zh": "我经常用这个。我预感这节课对我有帮助。"
+    },
+    {
+      "start": 2087.5,
+      "end": 2090.94,
+      "en": "Aw, thank you, Jack. I have a feeling you're right.",
+      "zh": "哦，谢谢你，杰克。我预感你是对的。"
+    },
+    {
+      "start": 2090.94,
+      "end": 2092.7,
+      "en": "We covered a lot, Emma.",
+      "zh": "我们讲了很多，艾玛。"
+    },
+    {
+      "start": 2092.7,
+      "end": 2100.54,
+      "en": "have got, have to, have a look, have a go, have breakfast, have over, have a good time,",
+      "zh": "have got, have to, have a look, have a go, have breakfast, have over, have a good time,"
+    },
+    {
+      "start": 2100.54,
+      "end": 2109.26,
+      "en": "have got to, have a word with, have in mind, have on, have it in for, have a way with, have back,",
+      "zh": "have got to, have a word with, have in mind, have on, have it in for, have a way with, have back,"
+    },
+    {
+      "start": 2109.26,
+      "end": 2115.74,
+      "en": "have a say, have a feeling. That's a wonderful list. And remember, you don't need to memorize them",
+      "zh": "have a say, have a feeling. 这真是一份精彩的列表。记住，你不需要一次性背下它们"
+    },
+    {
+      "start": 2115.74,
+      "end": 2122.06,
+      "en": "all at once. Just listen for them. When you hear have a look in a movie, think, ah, that means to",
+      "zh": "。只要听到它们就行。当你在电影里听到 have a look 时，想想，啊，那是意味着"
+    },
+    {
+      "start": 2122.06,
+      "end": 2128.06,
+      "en": "Yes. The best way is to have one phrase in your mind each day and try to use it.",
+      "zh": "是的。最好的方法是每天在心里记一个短语，并试着使用它。"
+    },
+    {
+      "start": 2128.06,
+      "end": 2131.06,
+      "en": "Perfect advice. You've become a great teacher yourself.",
+      "zh": "完美的建议。你自己也成了一位很棒的老师。"
+    },
+    {
+      "start": 2131.06,
+      "end": 2133.06,
+      "en": "I have you to thank for that.",
+      "zh": "这得归功于你。"
+    },
+    {
+      "start": 2133.06,
+      "end": 2137.06,
+      "en": "Shall we have a short break before the Repeat After Me section?",
+      "zh": "在‘跟我读’部分之前，我们要不要休息一下？"
+    },
+    {
+      "start": 2137.06,
+      "end": 2139.06,
+      "en": "I think we should. Let's have two minutes.",
+      "zh": "我觉得应该休息。我们休息两分钟吧。"
+    },
+    {
+      "start": 2139.06,
+      "end": 2145.06,
+      "en": "Now, it's your turn to speak. This part is very important. Please speak with us.",
+      "zh": "现在，轮到你们开口了。这部分非常重要。请和我们一起说。"
+    },
+    {
+      "start": 2145.06,
+      "end": 2148.06,
+      "en": "Don't worry about mistakes. Just try.",
+      "zh": "别担心犯错。尽管尝试。"
+    },
+    {
+      "start": 2148.06,
+      "end": 2149.06,
+      "en": "Try.",
+      "zh": "尝试。"
+    },
+    {
+      "start": 2149.06,
+      "end": 2152.26,
+      "en": "Yes, we will say some important and useful sentences.",
+      "zh": "是的，我们会说一些重要且实用的句子。"
+    },
+    {
+      "start": 2152.26,
+      "end": 2153.7,
+      "en": "You say them too.",
+      "zh": "你们也跟着说。"
+    },
+    {
+      "start": 2153.7,
+      "end": 2154.7,
+      "en": "Ready everyone?",
+      "zh": "大家准备好了吗？"
+    },
+    {
+      "start": 2154.7,
+      "end": 2158.06,
+      "en": "Let's start with the most basic and powerful one.",
+      "zh": "我们从最基本且最有力的一句开始。"
+    },
+    {
+      "start": 2158.06,
+      "end": 2161.54,
+      "en": "This is for things you own or things that are true.",
+      "zh": "这是用于表达你拥有的东西或真实存在的情况。"
+    },
+    {
+      "start": 2161.54,
+      "end": 2162.66,
+      "en": "Repeat after me.",
+      "zh": "跟我读。"
+    },
+    {
+      "start": 2162.66,
+      "end": 2164.1,
+      "en": "I have a dream.",
+      "zh": "我有一个梦想。"
+    },
+    {
+      "start": 2164.1,
+      "end": 2166.18,
+      "en": "I have a dream.",
+      "zh": "我有一个梦想。"
+    },
+    {
+      "start": 2166.18,
+      "end": 2169.58,
+      "en": "Yes, like Martin Luther King, but also for small things.",
+      "zh": "是的，像马丁·路德·金那样，但也适用于小事。"
+    },
+    {
+      "start": 2169.58,
+      "end": 2172.06,
+      "en": "I have a dream to travel.",
+      "zh": "我有一个旅行的梦想。"
+    },
+    {
+      "start": 2172.06,
+      "end": 2173.3,
+      "en": "Your turn, everyone.",
+      "zh": "轮到你们了，大家。"
+    },
+    {
+      "start": 2173.3,
+      "end": 2174.3,
+      "en": "Say it.",
+      "zh": "说出来。"
+    },
+    {
+      "start": 2174.3,
+      "end": 2176.06,
+      "en": "I have a dream.",
+      "zh": "我有一个梦想。"
+    },
+    {
+      "start": 2176.06,
+      "end": 2177.3,
+      "en": "Beautiful.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 2177.3,
+      "end": 2181.98,
+      "en": "Now for something happening right now or a very near plan.",
+      "zh": "现在来点正在发生的事或近期的计划。"
+    },
+    {
+      "start": 2181.98,
+      "end": 2182.98,
+      "en": "Repeat after me.",
+      "zh": "跟我读。"
+    },
+    {
+      "start": 2182.98,
+      "end": 2185.06,
+      "en": "I am having a good time.",
+      "zh": "我玩得很开心。"
+    },
+    {
+      "start": 2185.06,
+      "end": 2187.74,
+      "en": "I am having a good time.",
+      "zh": "我玩得很开心。"
+    },
+    {
+      "start": 2187.74,
+      "end": 2190.46,
+      "en": "We use this at a party with friends right now.",
+      "zh": "这句话适用于此刻正和朋友在聚会的场景。"
+    },
+    {
+      "start": 2190.46,
+      "end": 2192.78,
+      "en": "Okay, viewers, say it with feeling.",
+      "zh": "好的，观众朋友们，带着感情说出来。"
+    },
+    {
+      "start": 2192.78,
+      "end": 2195.58,
+      "en": "I am having a good time.",
+      "zh": "我玩得很开心。"
+    },
+    {
+      "start": 2195.58,
+      "end": 2196.74,
+      "en": "Wonderful.",
+      "zh": "精彩。"
+    },
+    {
+      "start": 2196.74,
+      "end": 2200.22,
+      "en": "Now let's connect the past to now.",
+      "zh": "现在我们把过去和现在联系起来。"
+    },
+    {
+      "start": 2200.22,
+      "end": 2205.22,
+      "en": "This is for experiences or things that started in the past and are still true.",
+      "zh": "这用于描述过去开始且至今仍然真实的情况或经历。"
+    },
+    {
+      "start": 2205.22,
+      "end": 2206.22,
+      "en": "Repeat after me.",
+      "zh": "跟我读。"
+    },
+    {
+      "start": 2206.22,
+      "end": 2208.5,
+      "en": "I have had a busy week.",
+      "zh": "我这周过得很忙。"
+    },
+    {
+      "start": 2208.5,
+      "end": 2211.14,
+      "en": "I have had a busy week.",
+      "zh": "我这周过得很忙。"
+    },
+    {
+      "start": 2211.14,
+      "end": 2214.42,
+      "en": "It means from Monday until now it was busy.",
+      "zh": "意思是周一到现在都很忙。"
+    },
+    {
+      "start": 2214.42,
+      "end": 2215.86,
+      "en": "It's present perfect.",
+      "zh": "这是现在完成时。"
+    },
+    {
+      "start": 2215.86,
+      "end": 2216.86,
+      "en": "Your turn.",
+      "zh": "轮到你了。"
+    },
+    {
+      "start": 2216.86,
+      "end": 2217.86,
+      "en": "Tell us about your week.",
+      "zh": "跟我们说说你这一周的情况。"
+    },
+    {
+      "start": 2217.86,
+      "end": 2220.26,
+      "en": "I have had a busy week.",
+      "zh": "我这周过得很忙。"
+    },
+    {
+      "start": 2220.26,
+      "end": 2221.26,
+      "en": "Good.",
+      "zh": "不错。"
+    },
+    {
+      "start": 2221.26,
+      "end": 2226.82,
+      "en": "Now, for a longer action that started in the past and continues, repeat after me.",
+      "zh": "现在，对于从过去开始并持续进行的较长动作，跟我读。"
+    },
+    {
+      "start": 2226.82,
+      "end": 2229.46,
+      "en": "I have been having a lot of fun.",
+      "zh": "我一直玩得很开心。"
+    },
+    {
+      "start": 2229.46,
+      "end": 2232.54,
+      "en": "I have been having a lot of fun.",
+      "zh": "我一直玩得很开心。"
+    },
+    {
+      "start": 2232.54,
+      "end": 2235.82,
+      "en": "This stresses the duration, the long time of fun.",
+      "zh": "这强调乐趣的持续时间，即开心的时间长。"
+    },
+    {
+      "start": 2235.82,
+      "end": 2236.82,
+      "en": "Let's hear you say it.",
+      "zh": "让我们听听你这么说。"
+    },
+    {
+      "start": 2236.82,
+      "end": 2239.82,
+      "en": "I have been having a lot of fun.",
+      "zh": "我最近玩得很开心。"
+    },
+    {
+      "start": 2239.82,
+      "end": 2241.02,
+      "en": "Excellent.",
+      "zh": "太棒了。"
+    },
+    {
+      "start": 2241.02,
+      "end": 2242.18,
+      "en": "Let's go to the past.",
+      "zh": "让我们回到过去时。"
+    },
+    {
+      "start": 2242.18,
+      "end": 2244.62,
+      "en": "A simple, finished action.",
+      "zh": "一个简单的、已完成的动作。"
+    },
+    {
+      "start": 2244.62,
+      "end": 2245.82,
+      "en": "Repeat after me.",
+      "zh": "跟我重复。"
+    },
+    {
+      "start": 2245.82,
+      "end": 2248.7,
+      "en": "I had a great idea yesterday.",
+      "zh": "我昨天有个好主意。"
+    },
+    {
+      "start": 2248.7,
+      "end": 2251.94,
+      "en": "I had a great idea yesterday.",
+      "zh": "我昨天有个好主意。"
+    },
+    {
+      "start": 2251.94,
+      "end": 2252.94,
+      "en": "Simple past.",
+      "zh": "一般过去时。"
+    },
+    {
+      "start": 2252.94,
+      "end": 2255.22,
+      "en": "Maybe you had the idea, and now it's finished.",
+      "zh": "也许你有了那个主意，现在它已经结束了。"
+    },
+    {
+      "start": 2255.22,
+      "end": 2257.94,
+      "en": "Okay, everyone, think of a past idea.",
+      "zh": "好的，大家，想一个过去的想法。"
+    },
+    {
+      "start": 2257.94,
+      "end": 2261.06,
+      "en": "I had a great idea yesterday.",
+      "zh": "我昨天有个好主意。"
+    },
+    {
+      "start": 2261.06,
+      "end": 2267.58,
+      "en": "Now for an action that was in progress at a specific past time. Repeat after me, I was",
+      "zh": "现在是一个在过去特定时间正在进行的动作。跟我重复，我"
+    },
+    {
+      "start": 2267.58,
+      "end": 2274.1,
+      "en": "having a shower when you called. I was having a shower when you called. This sets the scene.",
+      "zh": "你打电话来的时候我正在洗澡。你打电话来的时候我正在洗澡。这设定了场景。"
+    },
+    {
+      "start": 2274.1,
+      "end": 2280.38,
+      "en": "You were in the middle of showering. Your turn. I was having a shower when you called.",
+      "zh": "你当时正在洗澡中间。轮到你了。你打电话来的时候我正在洗澡。"
+    },
+    {
+      "start": 2280.38,
+      "end": 2287.7,
+      "en": "Perfect. Now the famous double had for the first of two past actions. Repeat after me,",
+      "zh": "完美。现在是两个过去动作中第一个动作的著名双重had。跟我重复，"
+    },
+    {
+      "start": 2287.7,
+      "end": 2293.14,
+      "en": "I had already had breakfast.",
+      "zh": "我已经吃过早餐了。"
+    },
+    {
+      "start": 2293.14,
+      "end": 2295.38,
+      "en": "It sounds funny, but it's correct.",
+      "zh": "听起来有点滑稽，但这是正确的。"
+    },
+    {
+      "start": 2295.38,
+      "end": 2299.14,
+      "en": "It means breakfast was finished before something else.",
+      "zh": "这意味着早餐在另一件事之前就已经完成了。"
+    },
+    {
+      "start": 2299.14,
+      "end": 2300.9,
+      "en": "Say it with me, everyone.",
+      "zh": "大家一起说。"
+    },
+    {
+      "start": 2300.9,
+      "end": 2303.78,
+      "en": "I had already had breakfast.",
+      "zh": "我已经吃过早餐了。"
+    },
+    {
+      "start": 2303.78,
+      "end": 2304.66,
+      "en": "Great.",
+      "zh": "很好。"
+    },
+    {
+      "start": 2304.66,
+      "end": 2306.42,
+      "en": "Now, future time.",
+      "zh": "现在，将来时间。"
+    },
+    {
+      "start": 2306.42,
+      "end": 2309.62,
+      "en": "A simple future fact or prediction.",
+      "zh": "一个简单的将来事实或预测。"
+    },
+    {
+      "start": 2309.62,
+      "end": 2311.22,
+      "en": "Repeat after me.",
+      "zh": "跟我重复。"
+    },
+    {
+      "start": 2311.22,
+      "end": 2313.86,
+      "en": "I will have more time tomorrow.",
+      "zh": "明天我会更有时间。"
+    },
+    {
+      "start": 2313.86,
+      "end": 2316.5,
+      "en": "I will have more time tomorrow.",
+      "zh": "明天我会更有时间。"
+    },
+    {
+      "start": 2316.5,
+      "end": 2324.26,
+      "en": "a hope, a plan, a prediction. Say it for your tomorrow. I will have more time tomorrow.",
+      "zh": "表达希望、计划或预测。对着你的明天说：明天我会更有时间。"
+    },
+    {
+      "start": 2324.26,
+      "end": 2330.74,
+      "en": "Now a future plan using going to. Repeat after me. I am going to have a vacation.",
+      "zh": "现在用‘be going to’表达未来的计划。跟我读：我打算去度假。"
+    },
+    {
+      "start": 2330.74,
+      "end": 2337.02,
+      "en": "I am going to have a vacation. This shows intention, a solid plan. Let's hear your",
+      "zh": "我打算去度假。这表示意图，一个确定的计划。让我们听听你的"
+    },
+    {
+      "start": 2337.02,
+      "end": 2341.18,
+      "en": "future plan. I am going to have a vacation.",
+      "zh": "未来计划。我打算去度假。"
+    },
+    {
+      "start": 2341.18,
+      "end": 2344.86,
+      "en": "Now a future action that will be in progress.",
+      "zh": "现在是一个将来进行时的动作。"
+    },
+    {
+      "start": 2344.86,
+      "end": 2346.06,
+      "en": "Repeat after me.",
+      "zh": "跟我读。"
+    },
+    {
+      "start": 2346.06,
+      "end": 2349.5,
+      "en": "This time tomorrow I will be having lunch.",
+      "zh": "明天的这个时候我正在吃午饭。"
+    },
+    {
+      "start": 2349.5,
+      "end": 2352.82,
+      "en": "This time tomorrow I will be having lunch.",
+      "zh": "明天的这个时候我正在吃午饭。"
+    },
+    {
+      "start": 2352.82,
+      "end": 2354.58,
+      "en": "It makes a picture in your mind.",
+      "zh": "这会在你脑海中形成一幅画面。"
+    },
+    {
+      "start": 2354.58,
+      "end": 2357.22,
+      "en": "You can see yourself eating lunch.",
+      "zh": "你可以看到自己正在吃午饭。"
+    },
+    {
+      "start": 2357.22,
+      "end": 2361.98,
+      "en": "Picture it and say, this time tomorrow I will be having lunch.",
+      "zh": "想象那个画面并说：明天的这个时候我正在吃午饭。"
+    },
+    {
+      "start": 2361.98,
+      "end": 2363.46,
+      "en": "They job everyone.",
+      "zh": "大家做得很好。"
+    },
+    {
+      "start": 2363.46,
+      "end": 2365.5,
+      "en": "Now let's mix in some questions.",
+      "zh": "现在我们来加入一些问句。"
+    },
+    {
+      "start": 2365.5,
+      "end": 2367.5,
+      "en": "A very common question.",
+      "zh": "一个非常常见的问句。"
+    },
+    {
+      "start": 2367.5,
+      "end": 2368.5,
+      "en": "Repeat after me.",
+      "zh": "跟我读。"
+    },
+    {
+      "start": 2368.5,
+      "end": 2369.82,
+      "en": "Do you have a pen?",
+      "zh": "你有钢笔吗？"
+    },
+    {
+      "start": 2369.82,
+      "end": 2371.18,
+      "en": "Do you have a pen?",
+      "zh": "你有钢笔吗？"
+    },
+    {
+      "start": 2371.18,
+      "end": 2372.7,
+      "en": "You need to borrow something.",
+      "zh": "你需要借点东西。"
+    },
+    {
+      "start": 2372.7,
+      "end": 2373.7,
+      "en": "Very useful.",
+      "zh": "非常实用。"
+    },
+    {
+      "start": 2373.7,
+      "end": 2374.7,
+      "en": "Your turn to ask.",
+      "zh": "轮到你了，问一问。"
+    },
+    {
+      "start": 2374.7,
+      "end": 2376.1,
+      "en": "Do you have a pen?",
+      "zh": "你有钢笔吗？"
+    },
+    {
+      "start": 2376.1,
+      "end": 2378.7,
+      "en": "Now a question about current actions.",
+      "zh": "现在是一个关于当前动作的问句。"
+    },
+    {
+      "start": 2378.7,
+      "end": 2379.8,
+      "en": "Repeat after me.",
+      "zh": "跟我读。"
+    },
+    {
+      "start": 2379.8,
+      "end": 2381.18,
+      "en": "Are you having trouble?",
+      "zh": "你遇到麻烦了吗？"
+    },
+    {
+      "start": 2381.18,
+      "end": 2382.58,
+      "en": "Are you having trouble?",
+      "zh": "你遇到麻烦了吗？"
+    },
+    {
+      "start": 2382.58,
+      "end": 2384.02,
+      "en": "You want to help someone.",
+      "zh": "你想帮助别人。"
+    },
+    {
+      "start": 2384.02,
+      "end": 2385.34,
+      "en": "Say it kindly.",
+      "zh": "要温和地说。"
+    },
+    {
+      "start": 2385.34,
+      "end": 2386.9,
+      "en": "Are you having trouble?",
+      "zh": "你遇到麻烦了吗？"
+    },
+    {
+      "start": 2386.9,
+      "end": 2389.26,
+      "en": "Now a question about experience.",
+      "zh": "现在来问一个关于经历的问题。"
+    },
+    {
+      "start": 2389.26,
+      "end": 2390.34,
+      "en": "Repeat after me.",
+      "zh": "跟我读。"
+    },
+    {
+      "start": 2390.34,
+      "end": 2392.54,
+      "en": "Have you ever had this problem?",
+      "zh": "你以前遇到过这个问题吗？"
+    },
+    {
+      "start": 2392.54,
+      "end": 2394.76,
+      "en": "Have you ever had this problem?",
+      "zh": "你以前遇到过这个问题吗？"
+    },
+    {
+      "start": 2394.76,
+      "end": 2397.9,
+      "en": "This is present perfect for in your life.",
+      "zh": "这是用于你人生经历的现在完成时。"
+    },
+    {
+      "start": 2397.9,
+      "end": 2399.06,
+      "en": "Ask this question.",
+      "zh": "问这个问题。"
+    },
+    {
+      "start": 2399.06,
+      "end": 2401.42,
+      "en": "Have you ever had this problem?",
+      "zh": "你以前遇到过这个问题吗？"
+    },
+    {
+      "start": 2401.42,
+      "end": 2403.02,
+      "en": "And a past question.",
+      "zh": "再来一个过去时的问题。"
+    },
+    {
+      "start": 2403.02,
+      "end": 2404.22,
+      "en": "Repeat after me.",
+      "zh": "跟我读。"
+    },
+    {
+      "start": 2404.22,
+      "end": 2405.78,
+      "en": "What did you have for dinner?",
+      "zh": "你晚饭吃了什么？"
+    },
+    {
+      "start": 2405.78,
+      "end": 2407.58,
+      "en": "What did you have for dinner?",
+      "zh": "你晚饭吃了什么？"
+    },
+    {
+      "start": 2407.58,
+      "end": 2408.82,
+      "en": "Simple past question.",
+      "zh": "一般过去时疑问句。"
+    },
+    {
+      "start": 2408.82,
+      "end": 2409.92,
+      "en": "You ask your friend.",
+      "zh": "你问你的朋友。"
+    },
+    {
+      "start": 2409.92,
+      "end": 2410.92,
+      "en": "Say it.",
+      "zh": "说出来。"
+    },
+    {
+      "start": 2410.92,
+      "end": 2412.38,
+      "en": "What did you have for dinner?",
+      "zh": "你晚饭吃了什么？"
+    },
+    {
+      "start": 2412.38,
+      "end": 2415.82,
+      "en": "Now let's practice some have to for necessity.",
+      "zh": "现在我们来练习表示“必须”的 have to。"
+    },
+    {
+      "start": 2415.82,
+      "end": 2416.82,
+      "en": "Repeat after me.",
+      "zh": "跟我读。"
+    },
+    {
+      "start": 2416.82,
+      "end": 2418.9,
+      "en": "I have to practice English.",
+      "zh": "我必须练习英语。"
+    },
+    {
+      "start": 2418.9,
+      "end": 2421.06,
+      "en": "I have to practice English.",
+      "zh": "我必须练习英语。"
+    },
+    {
+      "start": 2421.06,
+      "end": 2422.06,
+      "en": "It's necessary.",
+      "zh": "这是必要的。"
+    },
+    {
+      "start": 2422.06,
+      "end": 2423.3,
+      "en": "It's important.",
+      "zh": "这很重要。"
+    },
+    {
+      "start": 2423.3,
+      "end": 2424.58,
+      "en": "Say it for yourself.",
+      "zh": "你自己说一遍。"
+    },
+    {
+      "start": 2424.58,
+      "end": 2426.98,
+      "en": "I have to practice English.",
+      "zh": "我得练习英语。"
+    },
+    {
+      "start": 2426.98,
+      "end": 2431.86,
+      "en": "in the past. Repeat after me. I had to wait for a long time.",
+      "zh": "在过去。跟我读。我不得不等了很久。"
+    },
+    {
+      "start": 2431.86,
+      "end": 2439.1,
+      "en": "I had to wait for a long time. It was necessary in the past. Okay, everyone. I had to wait",
+      "zh": "我不得不等了很久。过去是必要的。好了，大家。我不得不等"
+    },
+    {
+      "start": 2439.1,
+      "end": 2445.02,
+      "en": "for a long time. Now a negative. Repeat after me. I don't have any plans.",
+      "zh": "了很久。现在来个否定句。跟我读。我没有任何计划。"
+    },
+    {
+      "start": 2445.02,
+      "end": 2451.82,
+      "en": "I don't have any plans. A relaxing day. Say it if your weekend is free. I don't have any",
+      "zh": "我没有任何计划。轻松的一天。如果你的周末有空，就说这句。我没有任何"
+    },
+    {
+      "start": 2451.82,
+      "end": 2457.78,
+      "en": "plans. And a negative and present perfect. Repeat after me. I haven't had any coffee",
+      "zh": "计划。再来一个现在完成时的否定句。跟我读。我今天还没喝咖啡。"
+    },
+    {
+      "start": 2457.78,
+      "end": 2464.26,
+      "en": "today. I haven't had any coffee today. Oh no, for me, that's a problem. Your turn.",
+      "zh": "我今天还没喝咖啡。哦不，对我来说，这是个问题。轮到你了。"
+    },
+    {
+      "start": 2464.26,
+      "end": 2471.26,
+      "en": "I haven't had any coffee today. Now let's do a longer sentence mixing tenses. Repeat",
+      "zh": "我今天还没喝咖啡。现在我们来做一个更长的句子，混合时态。跟我"
+    },
+    {
+      "start": 2471.26,
+      "end": 2478.12,
+      "en": "after me. I have had this car for years, but it is having problems now. I have had this",
+      "zh": "读。这辆车我开了好几年了，但现在它出问题了。我开了好几年"
+    },
+    {
+      "start": 2478.12,
+      "end": 2484.6,
+      "en": "car for years, but it is having problems now. Wow, that's a full story. Present perfect",
+      "zh": "这辆车了，但现在它出问题了。哇，这故事很完整。现在完成时"
+    },
+    {
+      "start": 2484.6,
+      "end": 2490.72,
+      "en": "and present continuous together. You can do it. I have had this car for years, but it",
+      "zh": "和现在进行时一起用。你可以做到的。这辆车我开了好几年了，但现在"
+    },
+    {
+      "start": 2490.72,
+      "end": 2492.8,
+      "en": "is having problems now.",
+      "zh": "它出问题了。"
+    },
+    {
+      "start": 2492.8,
+      "end": 2500.08,
+      "en": "One more challenge. A future perfect sentence. Repeat after me. By 2025, I will have had",
+      "zh": "再来一个挑战。将来完成时句子。跟我读。到2025年，我干这份工作"
+    },
+    {
+      "start": 2500.08,
+      "end": 2509.52,
+      "en": "this job for five years. By 2025, I will have had this job for five years. It talks about",
+      "zh": "就满五年了。到2025年，我干这份工作就满五年了。这是在说"
+    },
+    {
+      "start": 2509.52,
+      "end": 2518.96,
+      "en": "a future finish line. Try it. By 2025, I will have had this job for five years. Jack, you",
+      "zh": "未来的终点。试试看。到2025年，我干这份工作就满五年了。杰克，你"
+    },
+    {
+      "start": 2518.96,
+      "end": 2526.48,
+      "en": "are repeating so well. Thank you. And everyone at home, you are doing great. Please keep repeating.",
+      "zh": "重复得真好。谢谢。在家里的各位，你们也做得很棒。请继续重复。"
+    },
+    {
+      "start": 2526.48,
+      "end": 2530.1,
+      "en": "This is how your mouth and brain learn the rhythm.",
+      "zh": "这就是你的嘴巴和大脑学习节奏的方式。"
+    },
+    {
+      "start": 2530.1,
+      "end": 2532.44,
+      "en": "Let's end with some positive phrases.",
+      "zh": "让我们以一些积极的短语结束。"
+    },
+    {
+      "start": 2532.44,
+      "end": 2533.74,
+      "en": "Repeat after me.",
+      "zh": "跟我读。"
+    },
+    {
+      "start": 2533.74,
+      "end": 2536.18,
+      "en": "I have confidence in you.",
+      "zh": "我对你有信心。"
+    },
+    {
+      "start": 2536.18,
+      "end": 2538.54,
+      "en": "I have confidence in you.",
+      "zh": "我对你有信心。"
+    },
+    {
+      "start": 2538.54,
+      "end": 2540.14,
+      "en": "We say this to you.",
+      "zh": "我们对你说这句话。"
+    },
+    {
+      "start": 2540.14,
+      "end": 2542.98,
+      "en": "Now you say it to yourself or a friend.",
+      "zh": "现在你对自己或朋友说这句话。"
+    },
+    {
+      "start": 2542.98,
+      "end": 2545.24,
+      "en": "I have confidence in you.",
+      "zh": "我对你有信心。"
+    },
+    {
+      "start": 2545.24,
+      "end": 2547.54,
+      "en": "And finally, repeat after me.",
+      "zh": "最后，跟我一起重复。"
+    },
+    {
+      "start": 2547.54,
+      "end": 2549.94,
+      "en": "I have learned a lot today.",
+      "zh": "我今天学到了很多。"
+    },
+    {
+      "start": 2549.94,
+      "end": 2552.54,
+      "en": "I have learned a lot today.",
+      "zh": "我今天学到了很多。"
+    },
+    {
+      "start": 2552.54,
+      "end": 2555.26,
+      "en": "Present perfect for today's experience.",
+      "zh": "用现在完成时表达今天的收获。"
+    },
+    {
+      "start": 2555.26,
+      "end": 2557.3,
+      "en": "Say it and feel good.",
+      "zh": "说出来，感觉良好。"
+    },
+    {
+      "start": 2557.3,
+      "end": 2559.86,
+      "en": "I have learned a lot today.",
+      "zh": "我今天学到了很多。"
+    },
+    {
+      "start": 2559.86,
+      "end": 2561.66,
+      "en": "That was amazing, everyone.",
+      "zh": "太棒了，大家。"
+    },
+    {
+      "start": 2561.66,
+      "end": 2563.74,
+      "en": "You spoke so much English.",
+      "zh": "你们说了那么多英语。"
+    },
+    {
+      "start": 2563.74,
+      "end": 2565.62,
+      "en": "Really great job.",
+      "zh": "真的做得很好。"
+    },
+    {
+      "start": 2565.62,
+      "end": 2568.82,
+      "en": "You practiced present, past, future,",
+      "zh": "你们练习了现在时、过去时、将来时，"
+    },
+    {
+      "start": 2568.82,
+      "end": 2571.62,
+      "en": "questions, negatives, everything.",
+      "zh": "疑问句、否定句，什么都练了。"
+    },
+    {
+      "start": 2571.62,
+      "end": 2574.94,
+      "en": "Remember, the sound of your own voice speaking English",
+      "zh": "记住，你用英语说话的声音"
+    },
+    {
+      "start": 2574.94,
+      "end": 2576.3,
+      "en": "is powerful.",
+      "zh": "是有力量的。"
+    },
+    {
+      "start": 2576.3,
+      "end": 2577.7,
+      "en": "Do this every day.",
+      "zh": "每天都要这样做。"
+    },
+    {
+      "start": 2577.7,
+      "end": 2579.46,
+      "en": "Even just five minutes.",
+      "zh": "哪怕只有五分钟。"
+    },
+    {
+      "start": 2579.46,
+      "end": 2582.74,
+      "en": "Say three sentences from this video out loud.",
+      "zh": "大声说出这段视频里的三句话。"
+    },
+    {
+      "start": 2582.74,
+      "end": 2585.38,
+      "en": "you will have fantastic result.",
+      "zh": "你会取得惊人的效果。"
+    },
+    {
+      "start": 2585.38,
+      "end": 2589.3,
+      "en": "Wow, Emma, that was a long lesson, but I feel good.",
+      "zh": "哇，艾玛，这节课真长，但我感觉很好。"
+    },
+    {
+      "start": 2589.3,
+      "end": 2590.74,
+      "en": "Me too, Jack.",
+      "zh": "我也是，杰克。"
+    },
+    {
+      "start": 2590.74,
+      "end": 2592.82,
+      "en": "We talked about so much.",
+      "zh": "我们聊了那么多。"
+    },
+    {
+      "start": 2592.82,
+      "end": 2594.54,
+      "en": "Let's take a moment to look back.",
+      "zh": "让我们花点时间回顾一下。"
+    },
+    {
+      "start": 2594.54,
+      "end": 2597.78,
+      "en": "Today, our topic was the verb have.",
+      "zh": "今天，我们的主题是动词 have。"
+    },
+    {
+      "start": 2597.78,
+      "end": 2601.34,
+      "en": "Such a small word, but it has so many uses.",
+      "zh": "这么小的一个词，却有这么多的用法。"
+    },
+    {
+      "start": 2601.34,
+      "end": 2605.22,
+      "en": "We started with the present, have, having, have had,",
+      "zh": "我们从现在时开始，have, having, have had，"
+    },
+    {
+      "start": 2605.22,
+      "end": 2606.54,
+      "en": "have been having.",
+      "zh": "一直在用。"
+    },
+    {
+      "start": 2606.54,
+      "end": 2607.42,
+      "en": "That's right.",
+      "zh": "没错。"
+    },
+    {
+      "start": 2607.42,
+      "end": 2612.18,
+      "en": "Then we traveled to the past, had, was having, had had,",
+      "zh": "然后我们穿越到过去，用了 had, was having, had had,"
+    },
+    {
+      "start": 2612.18,
+      "end": 2613.9,
+      "en": "had been having.",
+      "zh": "had been having。"
+    },
+    {
+      "start": 2613.9,
+      "end": 2620.34,
+      "en": "And then we jumped to the future, will have, going to have, will be having, will have had,",
+      "zh": "接着我们又跳到未来，用了 will have, going to have, will be having, will have had,"
+    },
+    {
+      "start": 2620.34,
+      "end": 2622.1,
+      "en": "will have been having.",
+      "zh": "will have been having。"
+    },
+    {
+      "start": 2622.1,
+      "end": 2625.78,
+      "en": "My tongue is tired just saying them all.",
+      "zh": "光说这些我就快把舌头说累了。"
+    },
+    {
+      "start": 2625.78,
+      "end": 2626.78,
+      "en": "Mine too.",
+      "zh": "我也是。"
+    },
+    {
+      "start": 2626.78,
+      "end": 2627.94,
+      "en": "But you know what?",
+      "zh": "但你知道吗？"
+    },
+    {
+      "start": 2627.94,
+      "end": 2631.34,
+      "en": "You used them all perfectly in our conversations today.",
+      "zh": "今天我们的对话中，你把它们都用得恰到好处。"
+    },
+    {
+      "start": 2631.34,
+      "end": 2632.34,
+      "en": "Really?",
+      "zh": "真的吗？"
+    },
+    {
+      "start": 2632.34,
+      "end": 2633.34,
+      "en": "You think so?",
+      "zh": "你真这么认为？"
+    },
+    {
+      "start": 2633.34,
+      "end": 2634.5,
+      "en": "I know so.",
+      "zh": "我确定。"
+    },
+    {
+      "start": 2634.5,
+      "end": 2636.82,
+      "en": "You have improved so much.",
+      "zh": "你进步非常大。"
+    },
+    {
+      "start": 2636.82,
+      "end": 2639.9,
+      "en": "You have had a very successful study session.",
+      "zh": "你今天的学习非常成功。"
+    },
+    {
+      "start": 2639.9,
+      "end": 2640.9,
+      "en": "Thank you.",
+      "zh": "谢谢。"
+    },
+    {
+      "start": 2640.9,
+      "end": 2641.9,
+      "en": "That means a lot.",
+      "zh": "这对我意义重大。"
+    },
+    {
+      "start": 2641.9,
+      "end": 2644.78,
+      "en": "I think our viewers have been having a good study session, too.",
+      "zh": "我想我们的观众也度过了一段愉快的学习时光。"
+    },
+    {
+      "start": 2644.78,
+      "end": 2646.02,
+      "en": "I hope so.",
+      "zh": "我希望如此。"
+    },
+    {
+      "start": 2646.02,
+      "end": 2650.46,
+      "en": "To everyone watching, you practiced listening for a long time.",
+      "zh": "给所有观看的朋友，你们进行了长时间的听力练习。"
+    },
+    {
+      "start": 2650.46,
+      "end": 2653.3,
+      "en": "You learned new phrases, you repeated after us.",
+      "zh": "你们学习了新短语，还跟着我们重复。"
+    },
+    {
+      "start": 2653.3,
+      "end": 2655.18,
+      "en": "You even did a big quiz.",
+      "zh": "你们甚至完成了一次大型测验。"
+    },
+    {
+      "start": 2655.18,
+      "end": 2657.74,
+      "en": "That is a huge accomplishment.",
+      "zh": "这真是巨大的成就。"
+    },
+    {
+      "start": 2657.74,
+      "end": 2659.22,
+      "en": "A huge one.",
+      "zh": "非常了不起。"
+    },
+    {
+      "start": 2659.22,
+      "end": 2661.42,
+      "en": "You have to be proud of yourself.",
+      "zh": "你们应该为自己感到骄傲。"
+    },
+    {
+      "start": 2661.42,
+      "end": 2664.9,
+      "en": "Learning a language is not easy, but you are doing it.",
+      "zh": "学习一门语言并不容易，但你正在做到。"
+    },
+    {
+      "start": 2664.9,
+      "end": 2666.58,
+      "en": "Absolutely.",
+      "zh": "没错。"
+    },
+    {
+      "start": 2666.58,
+      "end": 2668.58,
+      "en": "Remember the most important rule.",
+      "zh": "记住最重要的规则。"
+    },
+    {
+      "start": 2668.58,
+      "end": 2671.98,
+      "en": "Practice a little English every single day.",
+      "zh": "每天练习一点英语。"
+    },
+    {
+      "start": 2671.98,
+      "end": 2673.26,
+      "en": "It's the best way.",
+      "zh": "这是最好的方法。"
+    },
+    {
+      "start": 2673.26,
+      "end": 2675.46,
+      "en": "You don't need to study for three hours.",
+      "zh": "你不需要学习三个小时。"
+    },
+    {
+      "start": 2675.46,
+      "end": 2679.02,
+      "en": "No, just five or ten minutes.",
+      "zh": "不用，只要五分钟或十分钟。"
+    },
+    {
+      "start": 2679.02,
+      "end": 2680.7,
+      "en": "Listen to one song in English.",
+      "zh": "听一首英文歌。"
+    },
+    {
+      "start": 2680.7,
+      "end": 2683.94,
+      "en": "Watch one short video, maybe another one of ours.",
+      "zh": "看一个短视频，也许是我们频道的另一个视频。"
+    },
+    {
+      "start": 2683.94,
+      "end": 2686.5,
+      "en": "Have one short conversation with a friend.",
+      "zh": "和朋友进行一次简短的对话。"
+    },
+    {
+      "start": 2686.5,
+      "end": 2688.62,
+      "en": "Even if it's just, hello, how are you?",
+      "zh": "哪怕只是说，你好，你好吗？"
+    },
+    {
+      "start": 2688.62,
+      "end": 2690.26,
+      "en": "I had a good day.",
+      "zh": "我今天过得很好。"
+    },
+    {
+      "start": 2690.26,
+      "end": 2691.26,
+      "en": "Perfect advice.",
+      "zh": "非常棒的建议。"
+    },
+    {
+      "start": 2691.26,
+      "end": 2693.58,
+      "en": "Small, consistent steps.",
+      "zh": "微小而持续的进步。"
+    },
+    {
+      "start": 2693.58,
+      "end": 2695.26,
+      "en": "That's how you build confidence.",
+      "zh": "这就是建立自信的方法。"
+    },
+    {
+      "start": 2695.26,
+      "end": 2697.58,
+      "en": "That's how you stop being afraid to speak.",
+      "zh": "这就是让你不再害怕开口说话的方法。"
+    },
+    {
+      "start": 2697.58,
+      "end": 2704.66,
+      "en": "Exactly. So please, be kind to yourself. If you forget, had had, it's okay. The important",
+      "zh": "没错。所以，请对自己宽容些。如果你忘了 had had，也没关系。重要的"
+    },
+    {
+      "start": 2704.66,
+      "end": 2707.98,
+      "en": "thing is to try. We have all been beginners.",
+      "zh": "是去尝试。我们都曾做过初学者。"
+    },
+    {
+      "start": 2707.98,
+      "end": 2714.14,
+      "en": "We really have. Now, before we say goodbye, we have our question of the day for the comments.",
+      "zh": "确实如此。现在，在告别之前，我们有一个今日问题留给评论区。"
+    },
+    {
+      "start": 2714.14,
+      "end": 2715.58,
+      "en": "Are you ready, Jack?",
+      "zh": "准备好了吗，杰克？"
+    },
+    {
+      "start": 2715.58,
+      "end": 2716.58,
+      "en": "Ready.",
+      "zh": "准备好了。"
+    },
+    {
+      "start": 2716.58,
+      "end": 2721.82,
+      "en": "Today's question is, what is one thing you have to do tomorrow?",
+      "zh": "今天的问题是：你明天必须做的一件事是什么？"
+    },
+    {
+      "start": 2721.82,
+      "end": 2723.68,
+      "en": "Oh, that's a good one.",
+      "zh": "哦，这个问题不错。"
+    },
+    {
+      "start": 2723.68,
+      "end": 2726.88,
+      "en": "So use have to to talk about an obligation.",
+      "zh": "所以，用 have to 来表达义务。"
+    },
+    {
+      "start": 2726.88,
+      "end": 2732.44,
+      "en": "For example, I have to go to the supermarket or I have to call my mother.",
+      "zh": "例如，我不得不去超市，或者我不得不给我妈妈打电话。"
+    },
+    {
+      "start": 2732.44,
+      "end": 2735.48,
+      "en": "Yes, write your sentence in the comments below.",
+      "zh": "好的，请在下面的评论区写下你的句子。"
+    },
+    {
+      "start": 2735.48,
+      "end": 2738.52,
+      "en": "We promise to read as many as we can.",
+      "zh": "我们承诺会尽可能多地阅读。"
+    },
+    {
+      "start": 2738.52,
+      "end": 2741.8,
+      "en": "We love to read your comments and see you practicing.",
+      "zh": "我们喜欢阅读你们的评论，看到大家在练习。"
+    },
+    {
+      "start": 2741.8,
+      "end": 2743.4,
+      "en": "It's the best part of our day.",
+      "zh": "这是我们一天中最美好的部分。"
+    },
+    {
+      "start": 2743.4,
+      "end": 2746.02,
+      "en": "We have a wonderful community here at TalkNora.",
+      "zh": "在 TalkNora，我们拥有一个很棒的社区。"
+    },
+    {
+      "start": 2746.02,
+      "end": 2747.52,
+      "en": "We really do.",
+      "zh": "确实如此。"
+    },
+    {
+      "start": 2747.52,
+      "end": 2752.52,
+      "en": "So please, if you found this lesson helpful, do two small things for us.",
+      "zh": "所以，如果你觉得这节课对你有帮助，请为我们做两件小事。"
+    },
+    {
+      "start": 2752.52,
+      "end": 2754.96,
+      "en": "First, give this video a thumbs up.",
+      "zh": "首先，给这个视频点个赞。"
+    },
+    {
+      "start": 2754.96,
+      "end": 2756.8,
+      "en": "It helps other learners find us.",
+      "zh": "这能帮助其他学习者找到我们。"
+    },
+    {
+      "start": 2756.8,
+      "end": 2763.52,
+      "en": "And second, if you haven't already, subscribe to our channel and hit the notification bell.",
+      "zh": "其次，如果你还没有订阅，请订阅我们的频道并点击通知铃铛。"
+    },
+    {
+      "start": 2763.52,
+      "end": 2766.72,
+      "en": "That way, you won't miss our next conversation.",
+      "zh": "这样你就不会错过我们的下一期对话。"
+    },
+    {
+      "start": 2766.72,
+      "end": 2771.44,
+      "en": "We are having new lessons every week, and we will have more fun topics for you.",
+      "zh": "我们每周都有新课，还会为你带来更多有趣的话题。"
+    },
+    {
+      "start": 2771.44,
+      "end": 2777.16,
+      "en": "Next time, we might talk about phrasal verbs, or how to tell a story in the past, or useful",
+      "zh": "下次，我们可能会聊动词短语，或者如何用过去时讲故事，或者实用的"
+    },
+    {
+      "start": 2777.16,
+      "end": 2779.76,
+      "en": "slaying. What do you think, Jack?",
+      "zh": "俚语。你觉得呢，杰克？"
+    },
+    {
+      "start": 2779.76,
+      "end": 2783.88,
+      "en": "I think we will have a great time no matter what. But we want to know what you want to",
+      "zh": "我觉得无论聊什么我们都会玩得很开心。但我们想知道你想学什么。"
+    },
+    {
+      "start": 2783.88,
+      "end": 2786.68,
+      "en": "learn. Write your topic ideas in the comments, too.",
+      "zh": "也请在评论区写下你的话题想法。"
+    },
+    {
+      "start": 2786.68,
+      "end": 2790.8,
+      "en": "Yes, we read them all. This channel is for you.",
+      "zh": "是的，我们都会看。这个频道是为你而设的。"
+    },
+    {
+      "start": 2790.8,
+      "end": 2795.76,
+      "en": "So from the bottom of our hearts, thank you. Thank you for your time, for your effort,",
+      "zh": "所以，从心底里感谢你们。感谢你的时间，感谢你的努力，"
+    },
+    {
+      "start": 2795.76,
+      "end": 2797.44,
+      "en": "and for learning with us.",
+      "zh": "感谢与我们一起学习。"
+    },
+    {
+      "start": 2797.44,
+      "end": 2802.32,
+      "en": "You have made us very happy today. Keep going. You can do this.",
+      "zh": "你今天让我们非常开心。继续加油，你能做到的。"
+    },
+    {
+      "start": 2802.32,
+      "end": 2807.08,
+      "en": "Remember, you have talent, you have potential, and now you have a little more English in",
+      "zh": "记住，你有天赋，你有潜力，现在你的生活中又多了一点英语。"
+    },
+    {
+      "start": 2807.08,
+      "end": 2808.08,
+      "en": "your life.",
+      "zh": "说得太好了。"
+    },
+    {
+      "start": 2808.08,
+      "end": 2809.08,
+      "en": "Beautifully said.",
+      "zh": "好吧，大家，该走了。"
+    },
+    {
+      "start": 2809.08,
+      "end": 2811.76,
+      "en": "Okay, everyone, it's time to go.",
+      "zh": "再见。"
+    },
+    {
+      "start": 2811.76,
+      "end": 2812.76,
+      "en": "Bye for now.",
+      "zh": "再见。"
+    },
+    {
+      "start": 2812.76,
+      "end": 2814.36,
+      "en": "Thank you for watching TalkNora.",
+      "zh": "感谢观看 TalkNora。"
+    },
+    {
+      "start": 2814.36,
+      "end": 2815.16,
+      "en": "See you next time.",
+      "zh": "下次见。"
+    }
+  ],
+  "expressions": [
+    {
+      "sentence": 10,
+      "en": "So, Jack, what do you have in your bag today?",
+      "zh": "杰克，你包里今天都装了些什么？",
+      "usage": "询问对方随身携带的物品",
+      "id": 1
+    },
+    {
+      "sentence": 13,
+      "en": "Do you have any plans for lunch?",
+      "zh": "你午饭有什么计划吗？",
+      "usage": "询问对方的近期安排",
+      "id": 2
+    },
+    {
+      "sentence": 14,
+      "en": "Yes, I do. I am having lunch with my sister later.",
+      "zh": "有的。我待会儿要和我妹妹一起吃午饭。",
+      "usage": "确认计划并使用进行时表将来",
+      "id": 3
+    },
+    {
+      "sentence": 43,
+      "en": "We use it for things we own or things that are generally true.",
+      "zh": "我们用它来描述拥有的东西或普遍的事实。",
+      "usage": "解释一般现在时 have 的用法",
+      "id": 4
+    },
+    {
+      "sentence": 51,
+      "en": "We use this for actions happening right now, or for plans in the near future.",
+      "zh": "我们用它来描述此刻正在发生的动作，或近期的计划。",
+      "usage": "解释现在进行时 have 的用法",
+      "id": 5
+    },
+    {
+      "sentence": 65,
+      "en": "I have had this watch since 2020.",
+      "zh": "我从2020年起就戴着这块表了。",
+      "usage": "使用现在完成时表达从过去持续到现在的状态",
+      "id": 6
+    },
+    {
+      "sentence": 78,
+      "en": "I have been having headaches all week.",
+      "zh": "我这一整周都一直头痛。",
+      "usage": "使用现在完成进行时强调动作持续的时长",
+      "id": 7
+    },
+    {
+      "sentence": 89,
+      "en": "Yesterday, I had a great idea.",
+      "zh": "昨天我有个很棒的主意。",
+      "usage": "使用一般过去时描述已完成的经历",
+      "id": 8
+    },
+    {
+      "sentence": 125,
+      "en": "I think you will have no problem with this lesson.",
+      "zh": "我觉得你在这节课上不会有任何问题。",
+      "usage": "使用一般将来时进行预测或陈述事实",
+      "id": 9
+    },
+    {
+      "sentence": 134,
+      "en": "This time tomorrow, I will be having a driving lesson.",
+      "zh": "明天这个时候，我正在上驾驶课。",
+      "usage": "使用将来进行时描述将来特定时刻正在进行的动作",
+      "id": 10
+    },
+    {
+      "sentence": 142,
+      "en": "By the time you arrive at 8 p.m., I will have had dinner.",
+      "zh": "等你8点到的时候，我已经吃完晚饭了。",
+      "usage": "使用将来完成时表达在将来某时间点之前已完成的动作",
+      "id": 11
+    },
+    {
+      "sentence": 474,
+      "en": "What do you have for breakfast?",
+      "zh": "你早餐吃什么？",
+      "usage": "询问日常饮食内容",
+      "id": 12
+    },
+    {
+      "sentence": 476,
+      "en": "At a restaurant, I'll have the fish.",
+      "zh": "我要点鱼。",
+      "usage": "在餐厅点餐时的标准表达",
+      "id": 13
+    },
+    {
+      "sentence": 480,
+      "en": "Do you have a minute?",
+      "zh": "你有空吗？",
+      "usage": "礼貌地询问对方是否有时间交谈",
+      "id": 14
+    },
+    {
+      "sentence": 491,
+      "en": "I have a surprise for you.",
+      "zh": "我给你准备了个惊喜。",
+      "usage": "告知对方有惊喜，营造期待感",
+      "id": 15
+    },
+    {
+      "sentence": 496,
+      "en": "You have a bright future.",
+      "zh": "你的未来一片光明。",
+      "usage": "鼓励他人，赞美其前途",
+      "id": 16
+    },
+    {
+      "sentence": 553,
+      "en": "Can I have a look at your magazine?",
+      "zh": "我能看看你的杂志吗？",
+      "usage": "礼貌地请求查看某物",
+      "id": 17
+    },
+    {
+      "sentence": 563,
+      "en": "Can I have a go?",
+      "zh": "我能试试吗？",
+      "usage": "请求尝试做某事，常用于游戏或挑战",
+      "id": 18
+    },
+    {
+      "sentence": 607,
+      "en": "I need to have a word with my boss about my schedule.",
+      "zh": "我需要和老板谈谈我的日程安排。",
+      "usage": "表示需要与某人进行简短且通常严肃的谈话",
+      "id": 19
+    }
+  ]
+}

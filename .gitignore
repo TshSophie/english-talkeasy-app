@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 音频体积较大，仅保留本地用于预览与部署，不纳入版本库
+output/app/audio/*.m4a
+
+# 打包产物与运行时残留
+*.zip
+*.tar.gz
+*.log
+.DS_Store
+Thumbs.db
+.workbuddy/
