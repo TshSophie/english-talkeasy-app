@@ -250,7 +250,7 @@ let D = null, S = [], E = [], curEp = 0, state = blankState();
 let cur = 0, loopOne = false, abStart = null, abEnd = null, rates = [0.6,0.8,1.0,1.2], rateIdx = 1, showZh = true;
 let exprIdx = 0, hintLevel = 0, checked = false, exprPlayEnd = null;
 let mediaRec = null, recChunks = [], voiceBlob = null, voiceUrl = null, voiceSec = 0, voiceUsed = false, voiceGen = 0;
-let recog = null, recognizing = false;
+let recog = null, recognizing = false, voiceStartedAt = 0, voiceEndedAt = 0;
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 
 function loadState(no){
@@ -360,9 +360,11 @@ $('prevEpBtn').onclick = () => loadEpisode(curEp-1);
 $('nextEpBtn').onclick = () => loadEpisode(curEp+1);
 
 function stopVoice(){
-  if (recog) { try { recog.stop(); } catch(e){} recog = null; }
-  if (mediaRec && mediaRec.state !== 'inactive') { try { mediaRec.stop(); } catch(e){} }
+  const r = recog; recog = null;
   recognizing = false;
+  voiceEndedAt = performance.now();
+  if (r) { try { r.stop(); } catch(e){} }
+  if (mediaRec && mediaRec.state !== 'inactive') { try { mediaRec.stop(); } catch(e){} }
   $('voiceBtn').textContent = '语音输入';
   $('voiceBtn').classList.remove('rec');
 }
@@ -419,6 +421,56 @@ $('voiceBtn').onclick = async () => {
   $('replayBtn').classList.add('hidden');
   $('answer').value = '';
   $('feedback').className = 'feedback';
+  voiceBlob = null; voiceSec = 0;
+  voiceStartedAt = performance.now(); voiceEndedAt = voiceStartedAt;
+
+  if (SR) {
+    // 必须在用户点击手势内同步启动，不能先 await getUserMedia，否则移动端会静默失败
+    try {
+      recog = new SR();
+      recog.lang = 'en-US';
+      recog.interimResults = true;
+      recog.continuous = false;
+      recognizing = true;
+      $('voiceBtn').textContent = '结束录音';
+      $('voiceBtn').classList.add('rec');
+      $('voiceTip').textContent = '正在听你说…（说完自动结束）';
+      recog.onresult = ev => {
+        let txt = '';
+        for (let i = 0; i < ev.results.length; i++) txt += ev.results[i][0].transcript;
+        $('answer').value = txt.trim();
+        if (ev.results[ev.results.length - 1].isFinal) stopVoice();
+      };
+      recog.onerror = ev => {
+        const tips = {
+          'not-allowed': '语音识别权限被拒绝，请允许麦克风权限',
+          'service-not-allowed': '浏览器语音服务被禁用',
+          'network': '浏览器语音识别服务网络不可用（手机/微信常见）',
+          'no-speech': '没有听到声音，请靠近麦克风再试',
+          'audio-capture': '未检测到麦克风'
+        };
+        $('voiceTip').textContent = (tips[ev.error] || '实时转写不可用') + '；可手动输入英文后点「对照检验」';
+        stopVoice();
+      };
+      recog.onend = () => {
+        if (!recognizing) return;
+        const hasTxt = !!$('answer').value.trim();
+        $('voiceTip').textContent = hasTxt ? '转写完成，点「对照检验」查看评分' : '未识别到语音，请重试或手动输入英文后点「对照检验」';
+        stopVoice();
+      };
+      recog.start();
+      setTimeout(() => {
+        if (gen === voiceGen && recognizing && !$('answer').value.trim())
+          $('voiceTip').textContent = '仍在等待识别结果，说完可点「结束录音」或手动输入';
+      }, 6000);
+      return;
+    } catch(err) {
+      $('voiceTip').textContent = '语音识别无法启动，改用录音模式（可回放并手动输入）';
+      stopVoice();
+    }
+  }
+
+  // 降级：仅录音，支持回放与手动输入后评分
   try {
     const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     recChunks = [];
@@ -428,39 +480,18 @@ $('voiceBtn').onclick = async () => {
       stream.getTracks().forEach(t => t.stop());
       if (gen !== voiceGen || !recChunks.length) return;
       voiceBlob = new Blob(recChunks, { type: mediaRec.mimeType || 'audio/webm' });
-      voiceSec = Math.max(0.1, (performance.now() - recStartedAt) / 1000);
+      voiceSec = Math.max(0.1, (performance.now() - voiceStartedAt) / 1000);
       voiceUrl = URL.createObjectURL(voiceBlob);
       $('replayBtn').classList.remove('hidden');
     };
-    var recStartedAt = performance.now();
     mediaRec.start();
+    recognizing = true;
+    $('voiceBtn').textContent = '结束录音';
+    $('voiceBtn').classList.add('rec');
+    $('voiceTip').textContent = '正在录音，说完点「结束录音」，再手动输入英文并点「对照检验」';
   } catch(err) {
-    $('voiceTip').textContent = '无法访问麦克风，请检查权限';
-    return;
-  }
-  recognizing = true;
-  $('voiceBtn').textContent = '结束录音';
-  $('voiceBtn').classList.add('rec');
-  $('voiceTip').textContent = '正在听你说…';
-  if (SR) {
-    recog = new SR();
-    recog.lang = 'en-US';
-    recog.interimResults = true;
-    recog.continuous = false;
-    recog.onresult = ev => {
-      let txt = '';
-      for (let i = 0; i < ev.results.length; i++) txt += ev.results[i][0].transcript;
-      $('answer').value = txt.trim();
-      if (ev.results[ev.results.length - 1].isFinal) stopVoice();
-    };
-    recog.onerror = ev => {
-      $('voiceTip').textContent = ev.error === 'not-allowed' ? '语音识别权限被拒绝' : '实时转写不可用，可手动输入后对照检验';
-      stopVoice();
-    };
-    recog.onend = () => { if (recognizing) stopVoice(); };
-    try { recog.start(); } catch(err) { stopVoice(); }
-  } else {
-    $('voiceTip').textContent = '正在录音，说完点「结束录音」后手动输入或对照原句';
+    $('voiceTip').textContent = '无法访问麦克风，请检查权限；可直接手动输入英文后对照检验';
+    recognizing = false;
   }
 };
 $('replayBtn').onclick = () => { if (voiceUrl) new Audio(voiceUrl).play(); };
@@ -489,6 +520,15 @@ async function analyzeVoice(blob, refWords){
   } catch(err) { return null; }
 }
 
+function estimateFluency(words, elapsedSec){
+  if (!words || !elapsedSec || elapsedSec < 0.5) return null;
+  const wpm = Math.round(words / (elapsedSec / 60));
+  const paceScore = wpm >= 85 && wpm <= 135 ? 100 : Math.max(40, 100 - Math.min(60, Math.abs(wpm - 110) * 0.8));
+  const fluency = Math.max(30, Math.round(paceScore - 5));
+  const paceLabel = wpm < 85 ? '偏慢' : wpm > 135 ? '偏快' : '适中';
+  return { wpm, pauses: 0, fluency, paceLabel, estimated: true };
+}
+
 function markWrong(id){ if (!state.wrong.includes(id)) { state.wrong.push(id); save(); } }
 function markMastered(id){ state.wrong = state.wrong.filter(x => x !== id); if (!state.mastered.includes(id)) state.mastered.push(id); save(); }
 $('checkBtn').onclick = async () => {
@@ -505,6 +545,10 @@ $('checkBtn').onclick = async () => {
     fluencyInfo = await analyzeVoice(voiceBlob, ref.length);
     if (fluencyInfo) total = Math.round(contentScore * 0.75 + fluencyInfo.fluency * 0.25);
   }
+  if (!fluencyInfo && voiceUsed && voiceEndedAt > voiceStartedAt) {
+    fluencyInfo = estimateFluency(ans.split(/\s+/).filter(Boolean).length, (voiceEndedAt - voiceStartedAt) / 1000);
+    if (fluencyInfo) total = Math.round(contentScore * 0.8 + fluencyInfo.fluency * 0.2);
+  }
   state.hits.push(total);
   if (total >= 80 || contentScore >= 80) markMastered(e.id); else markWrong(e.id);
   save();
@@ -513,7 +557,7 @@ $('checkBtn').onclick = async () => {
   $('feedback').className = 'feedback show ' + cls;
   $('feedback').innerHTML = `<div class="score"><span class="big">${total}</span><span class="unit">分 · ${label}</span></div>`
     + `<div class="subscore">内容准确度 ${contentScore} 分（命中 ${hit.length}/${ref.length}）`
-    + (fluencyInfo ? `<br>口语流利度 ${fluencyInfo.fluency} 分 · 语速约 ${fluencyInfo.wpm} 词/分（${fluencyInfo.paceLabel}）· 停顿 ${fluencyInfo.pauses} 次` : '<br>点「语音输入」可增加口语流利度评分')
+    + (fluencyInfo ? `<br>口语流利度 ${fluencyInfo.fluency} 分${fluencyInfo.estimated ? '（按语速估算）' : ''} · 语速约 ${fluencyInfo.wpm} 词/分（${fluencyInfo.paceLabel}）${fluencyInfo.estimated ? '' : ` · 停顿 ${fluencyInfo.pauses} 次`}` : '<br>点「语音输入」可增加口语流利度评分')
     + '</div>'
     + (miss.length ? `<div class="small" style="margin-top:6px">遗漏：<span class="miss">${esc(miss.join('、'))}</span></div>` : '')
     + `<div class="ref">参考：${esc(e.en)}</div>`;
