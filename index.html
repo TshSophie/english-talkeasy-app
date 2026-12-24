@@ -279,9 +279,8 @@ let D = null, S = [], E = [], curEp = 0, state = blankState();
 let cur = 0, loopOne = false, abStart = null, abEnd = null, rates = [1.0,0.8,1.2,0.6], rateIdx = 0, showZh = true;
 let exprIdx = 0, hintLevel = 0, checked = false, exprPlayEnd = null;
 let sleepMode = null, sleepTotal = 0, sleepRemainSec = 0, sleepRemainEp = 0, sleepTick = 0, sleepNotice = '';
-let micStream = null, mediaRec = null, recChunks = [], voiceBlob = null, voiceUrl = null, voiceSec = 0, voiceUsed = false, voiceGen = 0;
-let recog = null, recognizing = false, voiceStartedAt = 0, voiceEndedAt = 0, srDisabled = false;
-const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let mediaRec = null, recChunks = [], voiceBlob = null, voiceUrl = null, voiceSec = 0, voiceUsed = false, voiceGen = 0;
+let recognizing = false, voiceStartedAt = 0, voiceEndedAt = 0;
 
 function loadState(no){
   try { return Object.assign(blankState(), JSON.parse(localStorage.getItem(stateKey(no)) || '{}')); } catch(e){ return blankState(); }
@@ -450,10 +449,8 @@ $('prevEpBtn').onclick = () => loadEpisode(curEp-1);
 $('nextEpBtn').onclick = () => loadEpisode(curEp+1);
 
 function stopVoice(){
-  const r = recog; recog = null;
   if (recognizing) voiceEndedAt = performance.now();
   recognizing = false;
-  if (r) { try { r.stop(); } catch(e){} }
   if (mediaRec && mediaRec.state !== 'inactive') { try { mediaRec.stop(); } catch(e){} }
   $('voiceBtn').textContent = '语音输入';
   $('voiceBtn').classList.remove('rec');
@@ -464,19 +461,8 @@ function resetVoice(){
   voiceBlob = null; voiceSec = 0; voiceUsed = false;
   if (voiceUrl) { URL.revokeObjectURL(voiceUrl); voiceUrl = null; }
   $('replayBtn').classList.add('hidden');
-  $('voiceTip').textContent = '点「语音输入」开始录音，可回放并手动输入英文后对照检验';
+  $('voiceTip').textContent = '点「语音输入」录音可回放并评流利度；输入框可直接用手机输入法语音转文字';
 }
-// 麦克风流只申请一次并常驻本页，避免每次点击录音都重复弹出授权提醒
-async function getMicStream(){
-  if (micStream && micStream.getAudioTracks().some(t => t.readyState === 'live')) return micStream;
-  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw new Error('NO_MEDIA');
-  micStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
-  micStream.getAudioTracks().forEach(t => { t.onended = () => { micStream = null; }; });
-  return micStream;
-}
-window.addEventListener('pagehide', () => {
-  if (micStream) { micStream.getTracks().forEach(t => t.stop()); micStream = null; }
-});
 function showExpr(){
   const e = E[exprIdx]; if (!e) return;
   checked = false; hintLevel = 0;
@@ -515,108 +501,54 @@ $('playExprBtn').onclick = () => {
 };
 
 $('voiceBtn').onclick = async () => {
-  // 结束录音：同时停识别与录音，录音片段保留供回放
+  // 结束录音：立刻释放麦克风，避免占用手机输入法的语音输入
   if (recognizing) {
     stopVoice();
-    const hasTxt = !!$('answer').value.trim();
-    $('voiceTip').textContent = hasTxt ? '转写完成，可回放并点「对照检验」评分' : '录音完成，可回放；手动输入英文后点「对照检验」评分';
+    $('voiceTip').textContent = '录音完成，可回放；在输入框用手机输入法语音转文字或手动输入英文，再点「对照检验」';
     return;
   }
   voiceUsed = true;
   const gen = voiceGen;
   if (voiceUrl) { URL.revokeObjectURL(voiceUrl); voiceUrl = null; }
   $('replayBtn').classList.add('hidden');
-  $('answer').value = '';
   $('feedback').className = 'feedback';
   voiceBlob = null; voiceSec = 0;
   voiceStartedAt = performance.now(); voiceEndedAt = voiceStartedAt;
-  recognizing = true;
-  $('voiceBtn').textContent = '结束录音';
-  $('voiceBtn').classList.add('rec');
 
-  // 在点击手势内同步启动浏览器语音识别；若本会话已判定不可用则不再重复请求权限
-  let srErrored = false;
-  if (SR && !srDisabled) {
-    try {
-      recog = new SR();
-      recog.lang = 'en-US';
-      recog.interimResults = true;
-      recog.continuous = false;
-      recog.onresult = ev => {
-        if (gen !== voiceGen) return;
-        let txt = '';
-        for (let i = 0; i < ev.results.length; i++) txt += ev.results[i][0].transcript;
-        if (txt.trim()) $('answer').value = txt.trim();
-        if (ev.results[ev.results.length - 1].isFinal) {
-          stopVoice();
-          $('voiceTip').textContent = '转写完成，可回放并点「对照检验」评分';
-        } else if (txt.trim()) {
-          $('voiceTip').textContent = '已识别到文字，说完点「结束录音」';
-        }
-      };
-      recog.onerror = ev => {
-        srErrored = true;
-        const tips = {
-          'not-allowed': '语音识别权限被拒绝',
-          'service-not-allowed': '浏览器语音服务被禁用',
-          'network': '浏览器语音识别服务网络不可用（手机/微信常见）',
-          'no-speech': '没有听到声音，请靠近麦克风再试',
-          'audio-capture': '未检测到麦克风'
-        };
-        // 一次性禁用识别，避免每次点击录音都重复弹权限框；录音与回放仍继续
-        if (['not-allowed', 'service-not-allowed', 'network', 'audio-capture'].includes(ev.error)) srDisabled = true;
-        $('voiceTip').textContent = (tips[ev.error] || '实时转写不可用') + '；录音仍在进行，可回放并手动输入英文后对照检验';
-      };
-      recog.onend = () => {
-        if (!recognizing || gen !== voiceGen || srErrored) return;
-        if (!$('answer').value.trim())
-          $('voiceTip').textContent = '实时转写未返回文字，录音继续，说完点「结束录音」后可回放并手动输入';
-      };
-      recog.start();
-      // 部分手机浏览器识别既不返回结果也不报错，超时后一次性禁用识别，避免每次点击重新弹权限
-      setTimeout(() => {
-        if (gen !== voiceGen || !recognizing || !recog || srDisabled || srErrored || $('answer').value.trim()) return;
-        srDisabled = true;
-        try { recog.abort(); } catch(e){}
-        recog = null;
-        $('voiceTip').textContent = '实时转写无响应，已切换为录音模式；说完点「结束录音」，可回放并手动输入英文';
-      }, 6000);
-    } catch(err) {
-      srDisabled = true;
-      srErrored = true;
-    }
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined') {
+    $('voiceTip').textContent = '当前浏览器不支持录音，可直接在输入框用手机输入法语音转文字后对照检验';
+    return;
   }
-
-  // 无论识别是否可用，都启动录音（复用常驻麦克风流，支持回放与口语流利度评分）
   try {
-    const stream = await getMicStream();
-    if (gen !== voiceGen || !recognizing) return;
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+    if (gen !== voiceGen) { stream.getTracks().forEach(t => t.stop()); return; }
     recChunks = [];
     mediaRec = new MediaRecorder(stream);
     mediaRec.ondataavailable = ev => { if (ev.data && ev.data.size) recChunks.push(ev.data); };
     mediaRec.onstop = () => {
-      // 刻意不停止 stream 的 track，下次录音直接复用，不再弹出授权提醒
+      // 录完立即关闭麦克风轨道，输入法语音输入即可恢复使用
+      stream.getTracks().forEach(t => t.stop());
       if (gen !== voiceGen || !recChunks.length) return;
       voiceBlob = new Blob(recChunks, { type: mediaRec.mimeType || 'audio/webm' });
       voiceSec = Math.max(0.1, (performance.now() - voiceStartedAt) / 1000);
       voiceUrl = URL.createObjectURL(voiceBlob);
       $('replayBtn').classList.remove('hidden');
     };
+    recognizing = true;
+    $('voiceBtn').textContent = '结束录音';
+    $('voiceBtn').classList.add('rec');
     mediaRec.start();
-    if (!srErrored) $('voiceTip').textContent = (SR && !srDisabled)
-      ? '正在听你说…（说完点「结束录音」，支持转写与回放）'
-      : '正在录音…（说完点「结束录音」，可回放并手动输入英文）';
+    $('voiceTip').textContent = '正在录音，说完点「结束录音」；随后可用手机输入法语音转文字填入输入框';
   } catch(err) {
-    if (recog && recognizing) {
-      $('voiceTip').textContent = '无法录制回放（麦克风权限未授予），浏览器识别仍在进行';
-    } else {
-      recognizing = false;
-      $('voiceBtn').textContent = '语音输入';
-      $('voiceBtn').classList.remove('rec');
-      $('voiceTip').textContent = '无法访问麦克风，请检查权限；可直接手动输入英文后对照检验';
-    }
+    recognizing = false;
+    $('voiceBtn').textContent = '语音输入';
+    $('voiceBtn').classList.remove('rec');
+    $('voiceTip').textContent = '无法访问麦克风，请检查权限；可直接在输入框用手机输入法语音转文字后对照检验';
   }
 };
+window.addEventListener('pagehide', () => {
+  if (mediaRec && mediaRec.state !== 'inactive') { try { mediaRec.stop(); } catch(e){} }
+});
 $('replayBtn').onclick = () => {
   if (!voiceUrl) return;
   const a = new Audio(voiceUrl);
