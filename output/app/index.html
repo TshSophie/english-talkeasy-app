@@ -50,6 +50,8 @@ section.active{display:block}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 11px;font-size:12px;color:var(--sub);cursor:pointer}
 .chip.on{background:var(--blue-bg);border-color:var(--blue);color:var(--blue);font-weight:600}
+.sleep-panel{margin-top:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.sleep-panel .chips{margin-top:0}
 .lines{max-height:330px;overflow-y:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .line{padding:9px 12px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13px;line-height:1.5}
 .line:last-child{border-bottom:none}
@@ -127,11 +129,37 @@ input[type=search]:focus{outline:2px solid var(--blue-bg);border-color:var(--blu
         <button class="nav-btn" id="nextBtn" title="下一句">›</button>
       </div>
       <div class="chips">
-        <button class="chip on" id="rateBtn">0.8x</button>
+        <button class="chip on" id="rateBtn">1.0x</button>
         <button class="chip" id="loopBtn">单句循环</button>
         <button class="chip" id="abBtn">A-B 复读</button>
         <button class="chip on" id="subBtn">显示中文</button>
+        <button class="chip" id="sleepBtn">定时关闭</button>
       </div>
+      <div class="sleep-panel hidden" id="sleepPanel">
+        <div class="small" style="font-weight:600;margin-bottom:6px">按播放时长定时（暂停不计时，自动连播）</div>
+        <div class="chips">
+          <button class="chip" data-sleep="minutes:5">5 分钟</button>
+          <button class="chip" data-sleep="minutes:10">10 分钟</button>
+          <button class="chip" data-sleep="minutes:15">15 分钟</button>
+          <button class="chip" data-sleep="minutes:20">20 分钟</button>
+          <button class="chip" data-sleep="minutes:30">30 分钟</button>
+          <button class="chip" data-sleep="minutes:45">45 分钟</button>
+          <button class="chip" data-sleep="minutes:60">60 分钟</button>
+        </div>
+        <div class="small" style="font-weight:600;margin:10px 0 6px">按播放集数定时（播完自动连播下一集）</div>
+        <div class="chips">
+          <button class="chip" data-sleep="episodes:1">1 集</button>
+          <button class="chip" data-sleep="episodes:2">2 集</button>
+          <button class="chip" data-sleep="episodes:3">3 集</button>
+          <button class="chip" data-sleep="episodes:5">5 集</button>
+          <button class="chip" data-sleep="episodes:10">10 集</button>
+        </div>
+        <div class="row" style="margin-top:10px">
+          <button class="btn pill" id="sleepCancelBtn">取消定时</button>
+          <button class="btn pill" id="sleepCloseBtn">收起</button>
+        </div>
+      </div>
+      <div class="muted small" id="sleepStatus" style="margin-top:8px"></div>
       <div class="muted small" id="abTip" style="margin-top:8px"></div>
     </div>
     <div class="card" style="padding:12px">
@@ -248,8 +276,9 @@ const stateKey = no => 'slow_english_v2_ep' + no;
 const blankState = () => ({listened:[], mastered:[], wrong:[], hits:[]});
 
 let D = null, S = [], E = [], curEp = 0, state = blankState();
-let cur = 0, loopOne = false, abStart = null, abEnd = null, rates = [0.6,0.8,1.0,1.2], rateIdx = 1, showZh = true;
+let cur = 0, loopOne = false, abStart = null, abEnd = null, rates = [1.0,0.8,1.2,0.6], rateIdx = 0, showZh = true;
 let exprIdx = 0, hintLevel = 0, checked = false, exprPlayEnd = null;
+let sleepMode = null, sleepTotal = 0, sleepRemainSec = 0, sleepRemainEp = 0, sleepTick = 0, sleepNotice = '';
 let micStream = null, mediaRec = null, recChunks = [], voiceBlob = null, voiceUrl = null, voiceSec = 0, voiceUsed = false, voiceGen = 0;
 let recog = null, recognizing = false, voiceStartedAt = 0, voiceEndedAt = 0, srDisabled = false;
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -267,7 +296,7 @@ function loadScript(src){
   });
 }
 
-async function loadEpisode(no){
+async function loadEpisode(no, autoplay){
   if (no < 1 || no > CATALOG.length) return;
   audio.pause(); stopVoice(); exprPlayEnd = null;
   $('playExprBtn').textContent = '听原句';
@@ -281,9 +310,9 @@ async function loadEpisode(no){
   }
   D = window.LESSON_DATA;
   S = D.sentences || []; E = D.expressions || [];
-  cur = 0; exprIdx = 0; loopOne = false; abStart = abEnd = null; rateIdx = 1; showZh = true;
+  cur = 0; exprIdx = 0; loopOne = false; abStart = abEnd = null; rateIdx = 0; showZh = true;
   $('loopBtn').classList.remove('on'); $('abBtn').classList.remove('on'); $('abTip').textContent = '';
-  $('rateBtn').textContent = '0.8x'; $('subBtn').classList.add('on'); $('subBtn').textContent = '显示中文';
+  $('rateBtn').textContent = '1.0x'; $('subBtn').classList.add('on'); $('subBtn').textContent = '显示中文';
   audio.pause(); audio.src = D.audio || `audio/ep${String(no).padStart(2,'0')}.m4a`; audio.load();
   audio.playbackRate = rates[rateIdx];
   $('epLabel').textContent = `第 ${String(no).padStart(2,'0')} 集 · 逐句精听与复述`;
@@ -296,7 +325,9 @@ async function loadEpisode(no){
   renderList();
   if (S.length) showSentence(0);
   showExpr(); renderStats(); renderCatalog();
+  if (sleepMode) updateSleepUI();
   try { localStorage.setItem('slow_english_last_ep', String(no)); } catch(e){}
+  if (autoplay) audio.play().catch(() => { cancelSleep('自动连播被浏览器拦截，请点「播放」继续'); });
 }
 
 function renderList(){
@@ -326,7 +357,47 @@ function jumpTo(i, play){
   showSentence(i);
   if (play) audio.play();
 }
+function fmtMinSec(sec){
+  sec = Math.max(0, Math.ceil(sec));
+  return Math.floor(sec/60) + ':' + String(sec%60).padStart(2,'0');
+}
+function updateSleepUI(){
+  const btn = $('sleepBtn'), st = $('sleepStatus');
+  if (!sleepMode) { btn.textContent = '定时关闭'; btn.classList.remove('on'); st.textContent = sleepNotice; return; }
+  btn.classList.add('on');
+  if (sleepMode === 'minutes') {
+    btn.textContent = `定时 ${sleepTotal}分`;
+    st.textContent = `定时关闭：累计播放 ${sleepTotal} 分钟后停止（剩余 ${fmtMinSec(sleepRemainSec)}）· 暂停不计时，自动连播下一集`;
+  } else {
+    btn.textContent = `定时 ${sleepTotal}集`;
+    st.textContent = `定时关闭：再播完 ${sleepRemainEp} 集后停止（当前第 ${curEp} 集，自动连播）`;
+  }
+}
+function setSleep(mode, value){
+  sleepMode = mode; sleepTotal = value; sleepNotice = '';
+  sleepRemainSec = mode === 'minutes' ? value * 60 : 0;
+  sleepRemainEp = mode === 'episodes' ? value : 0;
+  sleepTick = performance.now();
+  $('sleepPanel').classList.add('hidden');
+  updateSleepUI();
+}
+function cancelSleep(notice){
+  sleepMode = null; sleepTotal = 0; sleepRemainSec = 0; sleepRemainEp = 0; sleepTick = 0;
+  sleepNotice = notice || '';
+  $('sleepPanel').classList.add('hidden');
+  updateSleepUI();
+}
+function sleepTickDelta(){
+  if (sleepMode !== 'minutes' || audio.paused || !sleepTick) return;
+  const now = performance.now();
+  sleepRemainSec -= (now - sleepTick) / 1000;
+  sleepTick = now;
+  if (sleepRemainSec <= 0) { audio.pause(); cancelSleep('定时结束，已停止播放'); return; }
+  updateSleepUI();
+}
+
 audio.ontimeupdate = () => {
+  sleepTickDelta();
   if (!S.length) return;
   const t = audio.currentTime;
   if (exprPlayEnd !== null) {
@@ -346,11 +417,29 @@ audio.ontimeupdate = () => {
   if (i !== cur) showSentence(i);
 };
 $('playBtn').onclick = () => { if (!S.length) return; if (audio.paused) { if (abStart!==null && audio.currentTime>=S[abEnd].end) jumpTo(abStart,false); audio.play(); } else audio.pause(); };
-audio.onplay = () => $('playBtn').textContent = '暂停';
-audio.onpause = () => $('playBtn').textContent = '播放';
+audio.onplay = () => { $('playBtn').textContent = '暂停'; sleepTick = performance.now(); };
+audio.onpause = () => { $('playBtn').textContent = '播放'; sleepTick = 0; };
+audio.onended = () => {
+  if (exprPlayEnd !== null) { exprPlayEnd = null; $('playExprBtn').textContent = '听原句'; return; }
+  if (!sleepMode) return;
+  if (sleepMode === 'episodes') {
+    sleepRemainEp--;
+    if (sleepRemainEp <= 0) { cancelSleep('已播完设定的集数，定时关闭'); return; }
+    updateSleepUI();
+  }
+  if (curEp < CATALOG.length) loadEpisode(curEp + 1, true);
+  else cancelSleep('已是最后一集，定时关闭');
+};
 $('prevBtn').onclick = () => jumpTo(Math.max(0,cur-1), !audio.paused);
 $('nextBtn').onclick = () => jumpTo(Math.min(S.length-1,cur+1), !audio.paused);
 $('rateBtn').onclick = () => { rateIdx = (rateIdx+1)%rates.length; audio.playbackRate = rates[rateIdx]; $('rateBtn').textContent = rates[rateIdx].toFixed(1) + 'x'; };
+$('sleepBtn').onclick = () => $('sleepPanel').classList.toggle('hidden');
+$('sleepPanel').querySelectorAll('[data-sleep]').forEach(el => el.onclick = () => {
+  const [mode, val] = el.dataset.sleep.split(':');
+  setSleep(mode, +val);
+});
+$('sleepCancelBtn').onclick = () => cancelSleep('已取消定时');
+$('sleepCloseBtn').onclick = () => $('sleepPanel').classList.add('hidden');
 $('loopBtn').onclick = () => { loopOne = !loopOne; $('loopBtn').classList.toggle('on', loopOne); };
 $('abBtn').onclick = () => {
   if (abStart === null) { abStart = cur; abEnd = Math.min(S.length-1, cur+4); $('abBtn').classList.add('on'); $('abTip').textContent = `A-B 复读：第 ${abStart+1}–${abEnd+1} 句，再次点击取消`; }

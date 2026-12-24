@@ -1,5 +1,5 @@
 // 纯静态离线缓存：应用外壳 + 按需缓存的课程数据与音频
-const CACHE = 'slow-english-static-v5';
+const CACHE = 'slow-english-static-v6';
 const SHELL = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png', './icon-180.png', './data/catalog.js'];
 
 self.addEventListener('install', e => {
